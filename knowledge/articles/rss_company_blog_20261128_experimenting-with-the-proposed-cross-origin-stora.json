@@ -1,0 +1,32 @@
+{
+  "id": "rss-company-blog-20261128-052",
+  "title": "Experimenting with the proposed Cross-Origin Storage API in Transformers.js",
+  "source_url": "https://huggingface.co/blog/cross-origin-storage",
+  "source_platform": "rss_company_blog",
+  "summary": "本文介绍了在 Transformers.js 中实验性使用拟议的跨域存储 API（Cross-Origin Storage API）的工作。Transformers.js 是 Hugging Face 推出的在浏览器中运行机器学习模型的 JavaScript 库，而跨域存储 API 旨在解决浏览器中模型缓存与跨域资源共享的难题。传统上，浏览器存储（如 IndexedDB、Cache API）受同源策略限制，导致在不同域名下重复下载模型，浪费带宽并影响用户体验。该实验通过新的 API 提案，允许网站在用户授权后跨域共享模型文件缓存，从而显著减少加载时间与网络请求。文章详细描述了实现方式、潜在的安全与隐私考量，以及初步的性能收益。这项工作值得关注，因为它为 Web AI 应用的性能优化提供了新思路，并可能推动浏览器存储标准的演进，使机器学习模型在 Web 端的部署更加高效。",
+  "tags": [
+    "Web AI",
+    "Browser Storage",
+    "Transformers.js",
+    "Cross-Origin"
+  ],
+  "author": null,
+  "published_at": "2026-11-28T16:39:30Z",
+  "collected_at": "2026-11-28T16:43:49Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "跨域存储 API 允许浏览器跨域共享模型缓存，减少重复下载，提升 Web AI 应用加载速度。",
+      "该实验基于 Transformers.js，展示了在真实场景中集成新存储提案的可行性。",
+      "安全与隐私是核心挑战，需要用户授权和细粒度访问控制。",
+      "若标准化，将推动 Web 端机器学习模型部署的效率革新。"
+    ],
+    "tech_category": "research",
+    "audience": "developer"
+  },
+  "version": 1
+}

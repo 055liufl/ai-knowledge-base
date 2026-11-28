@@ -1,0 +1,32 @@
+{
+  "id": "rss-company-blog-20261128-020",
+  "title": "Run fast, private agents on-device with LFM2.5-24B-A2B",
+  "source_url": "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
+  "source_platform": "rss_company_blog",
+  "summary": "Liquid AI 在 Hugging Face 博客发布了 LFM2.5-24B-A2B 模型，主打在本地设备上运行快速、私密的智能体（agent）。该模型名称中的 24B-A2B 暗示其采用总参数约 240 亿、激活参数约 20 亿的稀疏架构（类似 MoE 或 Liquid AI 此前的混合专家/稀疏激活设计），从而在保持较强能力的同时大幅降低推理算力需求，使端侧部署成为可能。其核心卖点是隐私：所有推理在本地完成，数据不出设备，适合对数据敏感的个人与企业场景；同时强调速度，面向实时交互式 agent 工作流。该发布值得关注的原因在于：端侧 agent 是当前 LLM 落地的重要方向，而稀疏激活架构是平衡模型能力与设备算力的关键路径；Liquid AI 作为非 Transformer 架构（LFM 系列）的代表厂商，其新模型也为架构创新提供了实证参考。不过博客正文内容有限，具体基准测试、量化方案与硬件要求仍需查阅模型卡与论文。",
+  "tags": [
+    "端侧模型",
+    "Agent",
+    "稀疏激活",
+    "隐私计算"
+  ],
+  "author": null,
+  "published_at": "2026-11-28T16:39:30Z",
+  "collected_at": "2026-11-28T16:42:16Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "24B-A2B 的稀疏激活设计以约 20 亿激活参数换取 240 亿总参数的能力，是端侧 agent 在算力与效果间取得平衡的关键",
+      "本地推理带来数据不出设备的隐私优势，契合企业及个人敏感场景的 agent 部署需求",
+      "端侧 agent 正成为 LLM 落地的重要方向，对实时性与隐私的双重要求推动稀疏/高效架构演进",
+      "Liquid AI 的非 Transformer 架构路线为模型架构创新提供了除主流 Transformer 外的实证参考"
+    ],
+    "tech_category": "model",
+    "audience": "developer"
+  },
+  "version": 1
+}

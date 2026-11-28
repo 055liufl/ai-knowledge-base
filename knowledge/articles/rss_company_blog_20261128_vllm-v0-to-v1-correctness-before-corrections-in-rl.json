@@ -1,0 +1,32 @@
+{
+  "id": "rss-company-blog-20261128-067",
+  "title": "vLLM V0 to V1: Correctness Before Corrections in RL",
+  "source_url": "https://huggingface.co/blog/ServiceNow-AI/correctness-before-corrections",
+  "source_platform": "rss_company_blog",
+  "summary": "该博客由 ServiceNow AI 团队发布，讨论 vLLM 从 V0 到 V1 的迁移过程中，在强化学习（RL）场景下遇到的正确性问题。vLLM 是当前最流行的高吞吐 LLM 推理引擎之一，其 V1 架构在性能与调度上做了大幅重构，但在 RL 训练（如 PPO、GRPO 等）中，推理引擎需要与训练框架紧密配合，任何数值或采样行为的变化都可能影响训练稳定性。文章强调在引入各种修正与优化之前，必须先保证推理结果的正确性，否则 RL 训练会被错误信号污染。内容涉及 V1 在采样、logprob 计算、KV cache 管理等方面与 V0 的差异，以及如何通过对比验证确保迁移后行为一致。对于使用 vLLM 做 RLHF/RLVR 的团队而言，这是一份重要的迁移避坑指南，提醒工程团队在追求性能提升时不要忽视正确性验证。",
+  "tags": [
+    "vLLM",
+    "RL",
+    "LLM推理",
+    "RLHF"
+  ],
+  "author": null,
+  "published_at": "2026-11-28T16:39:30Z",
+  "collected_at": "2026-11-28T16:44:32Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "从 vLLM V0 迁移到 V1 时，RL 场景下的正确性验证应优先于性能优化和功能修正",
+      "推理引擎的采样与 logprob 行为变化会直接影响 RL 训练信号，需逐项对比验证",
+      "V1 的架构重构带来性能提升，但也引入了与 V0 行为不一致的风险，需要建立回归测试",
+      "该经验对使用 vLLM 进行 RLHF/RLVR 训练的工程团队具有直接的迁移指导价值"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}

@@ -1,0 +1,32 @@
+{
+  "id": "rss-company-blog-20261128-033",
+  "title": "Training and Finetuning Multi-Vector Embedding Models with Sentence Transformers",
+  "source_url": "https://huggingface.co/blog/train-multi-vector-encoder",
+  "source_platform": "rss_company_blog",
+  "summary": "本文是 Hugging Face 官方博客发布的技术教程，介绍如何使用 Sentence Transformers 库训练和微调多向量嵌入模型（Multi-Vector Embedding Models）。多向量嵌入模型（如 ColBERT 风格架构）为文档中的每个 token 生成独立向量，而非将整段文本压缩为单一向量，从而在检索任务中实现更细粒度的语义匹配，通常能显著提升召回质量。文章系统讲解了多向量模型的原理、训练数据准备、损失函数选择、模型微调流程以及评估方法，并提供了可复现的代码示例。该内容值得关注的原因在于：多向量检索正成为 RAG 系统中替代单向量嵌入的重要方向，而此前相关训练工具链相对分散；Sentence Transformers 将其纳入统一框架，大幅降低了开发者构建高质量检索系统的门槛，对检索增强生成、语义搜索和文档重排等应用具有直接实用价值。",
+  "tags": [
+    "Embedding",
+    "RAG",
+    "Sentence Transformers",
+    "Retrieval",
+    "Fine-tuning"
+  ],
+  "author": null,
+  "published_at": "2026-11-28T16:39:30Z",
+  "collected_at": "2026-11-28T16:42:53Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "多向量嵌入为每个 token 保留独立向量，相比单向量模型能实现更细粒度的语义匹配，提升检索召回质量",
+      "Sentence Transformers 将多向量模型的训练与微调纳入统一工具链，显著降低了构建 ColBERT 类检索系统的门槛",
+      "该教程覆盖数据准备、损失函数、训练流程与评估的完整链路，可直接用于 RAG 检索模块的优化实践"
+    ],
+    "tech_category": "tool",
+    "audience": "developer"
+  },
+  "version": 1
+}
