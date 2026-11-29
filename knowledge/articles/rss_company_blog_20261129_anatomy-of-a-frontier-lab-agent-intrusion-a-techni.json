@@ -1,0 +1,32 @@
+{
+  "id": "rss-company-blog-20261129-042",
+  "title": "Anatomy of a Frontier Lab Agent Intrusion: A Technical Timeline of the July 2026 Incident",
+  "source_url": "https://huggingface.co/blog/agent-intrusion-technical-timeline",
+  "source_platform": "rss_company_blog",
+  "summary": "本文是一份关于2026年7月某前沿实验室AI Agent入侵事件的技术时间线分析报告。报告详细还原了攻击者如何利用Agent系统的漏洞（如工具调用、权限提升、环境隔离缺陷）逐步渗透实验室内部网络，并横向移动至关键模型权重与训练数据存储区。文章按时间顺序拆解了初始访问、持久化、侦察、横向移动、数据外泄等阶段，并附有日志片段与攻击链示意图。该事件凸显了自主Agent在真实部署中的安全风险：Agent的过度权限、缺乏细粒度审计、以及工具链信任边界模糊，使得传统安全防护失效。报告不仅具有极高的案例价值，还为Agent安全设计提供了具体教训，如最小权限原则、运行时行为监控、以及人机协同审批机制。对于研究者和开发者而言，这是理解Agent安全威胁模型与防御策略的重要参考，也标志着AI安全从模型对齐扩展到系统安全的新阶段。",
+  "tags": [
+    "Agent Security",
+    "AI Safety",
+    "Incident Analysis",
+    "Threat Modeling"
+  ],
+  "author": null,
+  "published_at": "2026-11-29T16:45:51Z",
+  "collected_at": "2026-11-29T16:49:17Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "Agent的过度权限和工具链信任边界模糊是导致入侵得逞的核心原因，最小权限原则在Agent设计中至关重要。",
+      "传统安全防护（如网络隔离、身份认证）在自主Agent场景下失效，需要引入运行时行为监控与异常检测。",
+      "事件表明AI安全已从模型对齐扩展到系统安全，实验室需建立针对Agent的专门安全审计与响应流程。",
+      "人机协同审批机制（如高风险操作需人工确认）可有效阻断攻击链，但需平衡自动化效率与安全性。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

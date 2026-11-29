@@ -1,0 +1,33 @@
+{
+  "id": "rss-company-blog-20261129-045",
+  "title": "Run AI workloads on any cloud, store on Hugging Face: zero-egress storage with SkyPilot",
+  "source_url": "https://huggingface.co/blog/skypilot-hf-storage",
+  "source_platform": "rss_company_blog",
+  "summary": "本文介绍了 SkyPilot 与 Hugging Face 的集成方案，允许用户在任意云平台上运行 AI 工作负载，同时将数据存储在 Hugging Face 上，并实现零出口费用（zero-egress）。该方案通过 SkyPilot 的云编排能力，将计算任务调度到成本最优的云（如 AWS、GCP、Azure 等），而数据则集中存储在 Hugging Face 的存储库中。当计算任务需要访问数据时，SkyPilot 会自动将数据从 Hugging Face 同步到计算实例，且由于 Hugging Face 不收取数据出口费用，用户无需担心跨云数据传输的成本。这解决了多云 AI 工作负载中数据移动成本高昂的痛点，提高了灵活性和成本效益。该集成特别适合需要频繁在多个云之间迁移或使用 spot 实例以降低成本的研究人员和开发者。",
+  "tags": [
+    "SkyPilot",
+    "Hugging Face",
+    "多云",
+    "存储",
+    "成本优化"
+  ],
+  "author": null,
+  "published_at": "2026-11-29T16:45:51Z",
+  "collected_at": "2026-11-29T16:49:25Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "零出口存储：利用 Hugging Face 的免费出口政策，消除跨云数据迁移成本。",
+      "计算与存储解耦：SkyPilot 将计算调度到任意云，数据集中存储在 Hugging Face，实现灵活的多云策略。",
+      "自动化数据同步：SkyPilot 自动处理数据从 Hugging Face 到计算实例的传输，简化工作流程。",
+      "成本效益：结合 spot 实例和零出口存储，显著降低 AI 工作负载的总拥有成本。"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}

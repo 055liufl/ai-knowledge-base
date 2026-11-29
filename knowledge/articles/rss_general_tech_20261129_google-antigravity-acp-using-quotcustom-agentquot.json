@@ -1,0 +1,31 @@
+{
+  "id": "rss-general-tech-20261129-001",
+  "title": "Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token",
+  "source_url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+  "source_platform": "rss_general_tech",
+  "summary": "该内容指向 Google Antigravity CLI 项目的一个 GitHub Issue（#1890），用户反馈在使用 ACP（Agent Client Protocol）并配置 \"custom-agent\" 时，每个 token 的配额消耗量达到正常情况的 4 倍。Antigravity 是 Google 推出的 AI 编程代理工具，ACP 是其用于连接外部自定义代理的协议层。该问题属于计费与资源消耗层面的缺陷：当用户通过 ACP 接入自定义 agent 时，系统可能对同一请求进行了重复计费或未正确合并 token 统计，导致配额被快速耗尽。对于依赖该工具进行日常开发的团队而言，这会直接抬高使用成本并影响可用性。虽然该 Issue 本身只是用户报告而非官方修复说明，但它揭示了 AI 编程代理在扩展协议与配额计量之间的集成风险，值得关注 Antigravity 生态的开发者留意，并在使用 custom-agent 时监控配额消耗。",
+  "tags": [
+    "Agent",
+    "AI Coding",
+    "ACP",
+    "配额计费"
+  ],
+  "author": null,
+  "published_at": "2026-11-29T16:45:46Z",
+  "collected_at": "2026-11-29T16:46:43Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "通过 ACP 接入 custom-agent 时 token 配额消耗为正常的 4 倍，存在重复计费或统计缺陷",
+      "该问题直接影响 AI 编程代理的使用成本，使用自定义代理的团队需监控配额",
+      "反映了代理扩展协议与配额计量系统集成时的典型风险点"
+    ],
+    "tech_category": "tool",
+    "audience": "developer"
+  },
+  "version": 1
+}

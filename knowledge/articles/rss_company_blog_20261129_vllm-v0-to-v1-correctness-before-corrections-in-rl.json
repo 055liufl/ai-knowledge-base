@@ -1,0 +1,31 @@
+{
+  "id": "rss-company-blog-20261129-067",
+  "title": "vLLM V0 to V1: Correctness Before Corrections in RL",
+  "source_url": "https://huggingface.co/blog/ServiceNow-AI/correctness-before-corrections",
+  "source_platform": "rss_company_blog",
+  "summary": "该博客由 ServiceNow AI 团队发布，讨论 vLLM 从 V0 架构迁移到 V1 架构过程中在强化学习（RL）场景下遇到的正确性问题。vLLM 是当前主流的高吞吐 LLM 推理引擎，被广泛用于 RLHF/RLVR 等训练流程中的 rollout 生成。文章强调在引入各种修正性优化之前，必须先保证推理结果的正确性，否则 RL 训练会被错误奖励信号污染。内容涉及 V1 引擎在调度、KV cache 管理、采样行为等方面与 V0 的差异，以及这些差异如何影响 RL 训练中的 logprob 一致性和可复现性。对于使用 vLLM 做 RL 训练或推理服务的开发者具有较高参考价值，提醒在升级引擎时需做严格的正确性验证。",
+  "tags": [
+    "vLLM",
+    "RL",
+    "推理引擎",
+    "LLM"
+  ],
+  "author": null,
+  "published_at": "2026-11-29T16:45:51Z",
+  "collected_at": "2026-11-29T16:50:26Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "在 RL 训练中，推理引擎的正确性优先于性能优化，错误的 logprob 会直接污染奖励信号",
+      "vLLM V0 到 V1 的架构变更会改变采样与调度行为，升级时需做逐项正确性对比验证",
+      "rollout 生成的可复现性对 RL 实验至关重要，引擎版本差异可能导致训练结果不可比"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}

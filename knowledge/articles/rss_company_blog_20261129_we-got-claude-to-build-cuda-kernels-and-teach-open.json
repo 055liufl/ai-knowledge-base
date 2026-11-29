@@ -1,0 +1,33 @@
+{
+  "id": "rss-company-blog-20261129-099",
+  "title": "We Got Claude to Build CUDA Kernels and teach open models!",
+  "source_url": "https://huggingface.co/blog/upskill",
+  "source_platform": "rss_company_blog",
+  "summary": "本文介绍了 Hugging Face 的一项实验：利用 Claude 模型自动生成 CUDA 内核，并将这些内核用于教导开源模型（如 Code Llama）学习 GPU 编程。该方法通过让 Claude 生成高质量的 CUDA 代码，构建了一个包含问题描述、代码和解释的数据集，进而微调开源模型，使其获得编写 CUDA 内核的能力。这项工作的价值在于探索了使用强闭源模型生成训练数据来提升弱开源模型性能的可行路径，降低了 GPU 编程的门槛，并为代码生成领域的知识蒸馏提供了新思路。实验表明，经过微调的开源模型在 CUDA 内核生成任务上表现显著提升，甚至能解决一些未见过的编程问题。该研究对开发者、研究者以及希望利用 AI 辅助高性能计算编程的团队具有重要参考意义。",
+  "tags": [
+    "CUDA",
+    "代码生成",
+    "知识蒸馏",
+    "LLM",
+    "GPU编程"
+  ],
+  "author": null,
+  "published_at": "2026-11-29T16:45:51Z",
+  "collected_at": "2026-11-29T16:51:51Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "利用强闭源模型（Claude）生成高质量 CUDA 代码数据，可有效微调开源模型，提升其 GPU 编程能力。",
+      "该方法为代码生成领域的知识蒸馏提供了可复用的范式，尤其适用于缺乏标注数据的专业领域。",
+      "微调后的开源模型在 CUDA 内核生成任务上表现显著提升，并能泛化到未见问题。",
+      "该工作降低了 CUDA 编程门槛，有望推动 AI 辅助高性能计算的发展。"
+    ],
+    "tech_category": "research",
+    "audience": "developer"
+  },
+  "version": 1
+}

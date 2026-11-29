@@ -1,0 +1,31 @@
+{
+  "id": "rss-company-blog-20261129-085",
+  "title": "Introducing Storage Buckets on the Hugging Face Hub",
+  "source_url": "https://huggingface.co/blog/storage-buckets",
+  "source_platform": "rss_company_blog",
+  "summary": "Hugging Face Hub 推出了 Storage Buckets 功能，这是一种新的存储原语，旨在为 AI 工作流提供更灵活、可扩展的对象存储。与现有的模型、数据集和空间仓库不同，Storage Buckets 是通用的 S3 兼容存储桶，用户可以通过熟悉的 API（如 boto3）或 Hugging Face 的 CLI 和 Python 库进行访问。该功能解决了 AI 开发中常见的存储需求，例如存储中间训练检查点、大型原始数据文件、日志或任何非结构化数据，而无需将其包装成特定的仓库类型。Storage Buckets 支持细粒度的访问控制、版本管理和生命周期策略，并与 Hub 的权限系统集成。对于开发者而言，这意味着可以在同一个平台上无缝管理代码、模型和任意数据，简化了 MLOps 流程。该功能的推出进一步巩固了 Hugging Face 作为 AI 开发中心平台的地位，使其从单纯的模型托管扩展为全面的 AI 资产存储与协作平台。",
+  "tags": [
+    "Hugging Face",
+    "存储",
+    "MLOps",
+    "云存储"
+  ],
+  "author": null,
+  "published_at": "2026-11-29T16:45:51Z",
+  "collected_at": "2026-11-29T16:51:15Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "Storage Buckets 提供 S3 兼容的通用对象存储，填补了 Hub 在非结构化数据存储方面的空白。",
+      "与现有仓库类型相比，Buckets 更灵活，适合存储检查点、日志等中间产物，简化 AI 工作流。",
+      "集成 Hub 的权限和版本管理，使团队能在统一平台管理所有 AI 资产，提升协作效率。"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}
