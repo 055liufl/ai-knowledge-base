@@ -1,0 +1,31 @@
+{
+  "id": "rss-company-blog-20261130-045",
+  "title": "Native-speed vLLM transformers modeling backend",
+  "source_url": "https://huggingface.co/blog/native-speed-vllm-transformers-backend",
+  "source_platform": "rss_company_blog",
+  "summary": "本文介绍了 vLLM 项目新增的 transformers 建模后端，该后端允许用户直接使用 Hugging Face Transformers 的模型定义，同时保持 vLLM 的高性能推理能力。传统上，vLLM 需要为每个模型架构单独实现优化过的注意力机制和算子，这导致新模型支持滞后且维护成本高。新后端通过将 Transformers 模型转换为 vLLM 可执行的格式，实现了原生速度的推理，无需重写模型代码。这一改进显著降低了新模型集成的门槛，使研究者和开发者能够更快地在生产环境中部署最新模型，同时享受 vLLM 的连续批处理、PagedAttention 等优化。该工作由 vLLM 团队与 Hugging Face 合作完成，标志着推理框架与模型库之间更紧密的集成，有望加速大模型从研究到应用的转化。",
+  "tags": [
+    "vLLM",
+    "Transformers",
+    "推理优化",
+    "模型部署"
+  ],
+  "author": null,
+  "published_at": "2026-11-30T20:52:57Z",
+  "collected_at": "2026-11-30T20:56:45Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "新后端允许直接使用 Transformers 模型定义，无需为 vLLM 重写模型代码，大幅降低新模型集成成本。",
+      "通过保持原生速度，vLLM 在提供灵活性的同时不牺牲推理性能，兼顾了易用性与效率。",
+      "该集成加速了最新模型从研究到生产的部署流程，对 LLM 应用生态有重要推动作用。"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}

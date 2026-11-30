@@ -1,0 +1,31 @@
+{
+  "id": "rss-company-blog-20261130-068",
+  "title": "vLLM V0 to V1: Correctness Before Corrections in RL",
+  "source_url": "https://huggingface.co/blog/ServiceNow-AI/correctness-before-corrections",
+  "source_platform": "rss_company_blog",
+  "summary": "该博客由 ServiceNow AI 团队发布，探讨了 vLLM 从 V0 架构迁移到 V1 架构过程中，在强化学习（RL）场景下遇到的正确性问题。vLLM 是当前主流的高吞吐 LLM 推理引擎，其 V1 版本对调度器、KV Cache 管理和执行引擎进行了重构，以提升性能和可扩展性。然而，在 RL 训练流程中，推理引擎需要与训练框架紧密配合，生成 rollout 样本并计算奖励，任何数值或逻辑上的偏差都会被放大，导致训练不稳定甚至崩溃。文章强调在引入新特性或优化之前，必须优先保证引擎在 RL 工作负载下的数值正确性和行为一致性，并分享了迁移过程中定位和修复正确性问题的经验。对于使用 vLLM 进行 RLHF/RLVR 等训练的开发者而言，这是一份重要的实践警示，提醒团队在升级推理后端时建立严格的正确性验证流程，避免因底层引擎变更引入难以排查的训练问题。",
+  "tags": [
+    "vLLM",
+    "RL",
+    "推理引擎",
+    "LLM"
+  ],
+  "author": null,
+  "published_at": "2026-11-30T20:52:57Z",
+  "collected_at": "2026-11-30T20:57:56Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "在 RL 训练中，推理引擎的数值正确性比性能优化更关键，任何偏差都会被训练过程放大。",
+      "vLLM V1 的架构重构改变了调度与缓存行为，迁移时需建立针对 RL 工作负载的正确性验证。",
+      "升级推理后端应遵循“先正确、后优化”的原则，避免引入难以排查的训练不稳定问题。"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}

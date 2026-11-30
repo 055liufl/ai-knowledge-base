@@ -1,0 +1,32 @@
+{
+  "id": "rss-general-tech-20261130-002",
+  "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+  "source_url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+  "source_platform": "rss_general_tech",
+  "summary": "DoorDash 工程团队发表博客，分享其如何将 LLM 搜索成本降低 98% 同时保持准确率。他们通过优化查询理解流程，采用更小的模型、缓存和智能路由策略，显著减少了昂贵 LLM 调用。该案例展示了在生产环境中平衡 LLM 性能与成本的有效方法，对面临类似成本压力的团队具有重要参考价值。",
+  "tags": [
+    "LLM",
+    "成本优化",
+    "搜索",
+    "生产实践"
+  ],
+  "author": null,
+  "published_at": "2026-11-30T20:52:52Z",
+  "collected_at": "2026-11-30T20:53:54Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "通过模型蒸馏和智能路由，用小型模型替代大型 LLM 处理简单查询，大幅降低成本",
+      "引入语义缓存层，对重复或相似查询复用结果，减少不必要的 LLM 调用",
+      "优化提示词和输出格式，降低每次调用的 token 消耗，同时保持准确性",
+      "建立端到端的评估体系，确保成本优化不牺牲用户体验"
+    ],
+    "tech_category": "application",
+    "audience": "developer"
+  },
+  "version": 1
+}

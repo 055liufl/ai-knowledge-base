@@ -1,0 +1,32 @@
+{
+  "id": "rss-company-blog-20261130-090",
+  "title": "Mixture of Experts (MoEs) in Transformers",
+  "source_url": "https://huggingface.co/blog/moe-transformers",
+  "source_platform": "rss_company_blog",
+  "summary": "本文是 Hugging Face 博客上关于 Transformer 模型中混合专家（MoE）技术的介绍性文章。文章系统阐述了 MoE 的基本原理：通过门控网络将输入动态路由到多个专家子网络，从而在保持计算成本可控的同时大幅增加模型参数量。内容涵盖了 MoE 的核心组件（专家、门控、路由策略）、常见变体（如稀疏 MoE、Top-k 路由）、训练挑战（负载均衡、通信开销）以及实际应用案例（如 Switch Transformer、GShard）。文章还讨论了 MoE 在扩展模型规模方面的优势与局限性，并提供了在 Transformers 库中实现 MoE 的实践指导。该文值得关注，因为 MoE 已成为构建超大规模语言模型的主流架构之一，能够以较低推理成本实现高性能，对研究者和开发者理解现代大模型设计具有重要参考价值。",
+  "tags": [
+    "MoE",
+    "Transformer",
+    "LLM",
+    "模型架构"
+  ],
+  "author": null,
+  "published_at": "2026-11-30T20:52:57Z",
+  "collected_at": "2026-11-30T20:59:01Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "MoE 通过稀疏激活专家子网络，在增加模型参数量的同时保持计算效率，是扩展大模型的关键技术。",
+      "门控网络和路由策略（如 Top-k 路由）的设计直接影响模型性能与训练稳定性。",
+      "负载均衡和通信开销是 MoE 训练中的主要挑战，需要专门的技术（如辅助损失）来缓解。",
+      "Hugging Face 博客提供了在 Transformers 生态中应用 MoE 的实践指导，降低了技术门槛。"
+    ],
+    "tech_category": "research",
+    "audience": "developer"
+  },
+  "version": 1
+}

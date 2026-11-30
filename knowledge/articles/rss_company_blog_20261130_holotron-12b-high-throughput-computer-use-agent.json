@@ -1,0 +1,32 @@
+{
+  "id": "rss-company-blog-20261130-085",
+  "title": "Holotron-12B - High Throughput Computer Use Agent",
+  "source_url": "https://huggingface.co/blog/Hcompany/holotron-12b",
+  "source_platform": "rss_company_blog",
+  "summary": "Holotron-12B 是 Hcompany 在 Hugging Face 上发布的一个 12B 参数计算机使用代理（Computer Use Agent）模型，主打高吞吐量。所谓计算机使用代理，是指能够像人一样操作图形界面（点击、输入、滚动、读取屏幕）来完成任务的 AI 系统，是当前 Agent 方向的重要分支。该模型的核心卖点在于「High Throughput」——即在大规模并发场景下仍能保持较高的推理效率与任务完成率，这直接关系到 CUA 能否从演示走向生产部署。相比单任务演示型代理，高吞吐意味着更低的单位任务成本和更好的可扩展性，适合批量自动化、RPA 替代、网页操作自动化等场景。12B 的规模在效果与部署成本之间取得平衡，可在单卡或少量 GPU 上运行，降低了企业落地门槛。值得关注的原因在于：CUA 领域此前多聚焦于能力上限（如 OSWorld 等基准的准确率），而工程化落地长期受制于延迟与成本，Holotron-12B 明确以吞吐量为优化目标，代表了从「能做什么」向「能规模化做多少」的转向，对开发者评估实际部署可行性具有参考价值。",
+  "tags": [
+    "Agent",
+    "Computer Use",
+    "VLM",
+    "Inference"
+  ],
+  "author": null,
+  "published_at": "2026-11-30T20:52:57Z",
+  "collected_at": "2026-11-30T20:58:47Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "计算机使用代理的竞争焦点正从单任务准确率转向高并发下的吞吐效率，这是走向生产部署的关键指标",
+      "12B 参数规模在能力与部署成本间取得平衡，适合单卡或少量 GPU 落地，降低企业采用门槛",
+      "高吞吐 CUA 可直接服务于批量网页自动化、RPA 替代等场景，单位任务成本显著下降",
+      "评估此类模型时应同时关注并发吞吐与任务成功率，而非仅看基准准确率"
+    ],
+    "tech_category": "model",
+    "audience": "developer"
+  },
+  "version": 1
+}
