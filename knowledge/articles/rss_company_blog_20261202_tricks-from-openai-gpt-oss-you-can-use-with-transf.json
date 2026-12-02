@@ -1,0 +1,32 @@
+{
+  "id": "rss-company-blog-20261202-136",
+  "title": "Tricks from OpenAI gpt-oss YOU 🫵 can use with transformers",
+  "source_url": "https://huggingface.co/blog/faster-transformers",
+  "source_platform": "rss_company_blog",
+  "summary": "本文介绍了如何利用 Hugging Face Transformers 库中的优化技巧来加速 OpenAI 的 gpt-oss 模型推理。文章重点展示了通过调整注意力实现、使用内存高效注意力、量化以及编译等技巧，可以显著提升模型在推理时的吞吐量和降低延迟。这些技巧不仅适用于 gpt-oss，也可推广到其他类似架构的模型。对于希望在生产环境中部署大型语言模型的开发者来说，本文提供了实用的性能优化指南，有助于在有限硬件资源下实现更高效的推理。",
+  "tags": [
+    "Transformers",
+    "推理优化",
+    "gpt-oss",
+    "性能调优"
+  ],
+  "author": null,
+  "published_at": "2026-12-02T05:27:18Z",
+  "collected_at": "2026-12-02T05:36:05Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "通过启用内存高效注意力（如 Flash Attention）可以大幅减少显存占用并提升推理速度。",
+      "使用 8 位或 4 位量化能在几乎不损失精度的情况下降低模型内存需求，适合资源受限环境。",
+      "利用 torch.compile 对模型进行编译优化，可以进一步加速推理过程。",
+      "这些优化技巧具有通用性，可应用于其他基于 Transformer 架构的大模型。"
+    ],
+    "tech_category": "tool",
+    "audience": "developer"
+  },
+  "version": 1
+}

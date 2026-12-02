@@ -1,0 +1,33 @@
+{
+  "id": "rss-general-tech-20261202-018",
+  "title": "Building fine-grained version control for agents with Rust and Durable Objects",
+  "source_url": "https://delta.dev/blog/fine-grained-version-control-for-agents",
+  "source_platform": "rss_general_tech",
+  "summary": "该内容介绍 Delta 团队如何用 Rust 和 Cloudflare Durable Objects 为 AI Agent 构建细粒度版本控制系统。传统 Git 面向人类协作，以文件为最小追踪单位，而 Agent 运行时会产生大量高频、细小的状态变更（如工具调用、中间推理、上下文更新），文件级版本控制难以精确回溯与复现。文章提出以操作/事件为粒度的版本模型，利用 Rust 的高性能与内存安全处理差异计算和状态序列化，借助 Durable Objects 的强一致性和单点协调能力为每个 Agent 会话维护有序、可持久化的变更日志，从而实现精确回滚、分支实验和审计追踪。该方案值得关注，因为 Agent 的可观测性、可复现性和调试正成为生产落地的关键瓶颈，细粒度版本控制为 Agent 工程化提供了新的基础设施思路，也展示了边缘计算平台承载有状态 Agent 服务的可行性。",
+  "tags": [
+    "Agent",
+    "版本控制",
+    "Rust",
+    "Durable Objects",
+    "可观测性"
+  ],
+  "author": null,
+  "published_at": "2026-12-02T05:27:15Z",
+  "collected_at": "2026-12-02T05:29:00Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "Agent 的状态变更频率和粒度远高于人类代码提交，传统文件级 Git 模型不足以支撑精确回溯与复现",
+      "以操作/事件为单位的细粒度版本日志，可同时服务于回滚、分支实验和审计追踪",
+      "Rust 负责高性能差异计算与序列化，Durable Objects 提供强一致的单会话协调与持久化，二者组合适合有状态 Agent 基础设施",
+      "Agent 可观测性与可复现性正成为生产落地的关键瓶颈，版本控制是值得投入的工程方向"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}

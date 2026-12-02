@@ -1,0 +1,31 @@
+{
+  "id": "rss-company-blog-20261202-068",
+  "title": "vLLM V0 to V1: Correctness Before Corrections in RL",
+  "source_url": "https://huggingface.co/blog/ServiceNow-AI/correctness-before-corrections",
+  "source_platform": "rss_company_blog",
+  "summary": "该博客由 ServiceNow AI 团队撰写，记录了将 vLLM 从 V0 迁移到 V1 过程中在强化学习（RL）场景下遇到的一类关键问题：在追求性能修正之前，必须先保证正确性。vLLM 是当前主流的高吞吐 LLM 推理引擎，其 V1 架构对调度、KV cache 管理和执行路径做了大幅重构，这些改动在常规推理下表现良好，但在 RL 训练（如 PPO/GRPO 的 rollout 阶段）中会因采样、logprob 计算与权重同步的细微差异而引入不易察觉的正确性偏差。文章强调，在 RL 中推理引擎的输出直接作为训练信号，任何数值或行为上的不一致都会被放大为策略退化，因此团队选择先建立严格的正确性验证基线（对比 V0 与 V1 的 token 级输出、logprob 一致性、采样分布等），再在此基础上做性能优化。该内容对使用 vLLM 做 RLHF/RLVR 的工程团队具有直接参考价值，也揭示了推理引擎版本升级在训练闭环中容易被忽视的风险点。",
+  "tags": [
+    "vLLM",
+    "RL",
+    "LLM Inference",
+    "RLHF"
+  ],
+  "author": null,
+  "published_at": "2026-12-02T05:27:18Z",
+  "collected_at": "2026-12-02T05:32:37Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "在 RL 场景中推理引擎的输出即训练信号，V0 到 V1 的架构重构必须先通过 token 级与 logprob 级正确性验证，再做性能调优",
+      "vLLM V1 的调度与 KV cache 改动在常规推理下不易暴露问题，但在 rollout 采样与权重同步路径上可能引入被放大的数值偏差",
+      "建议团队建立 V0/V1 输出一致性的回归基线，将正确性检查纳入推理引擎升级流程"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}

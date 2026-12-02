@@ -1,0 +1,30 @@
+{
+  "id": "rss-general-tech-20261202-006",
+  "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+  "source_url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+  "source_platform": "rss_general_tech",
+  "summary": "本文对比了 Claude 和 GPT 的提示缓存机制，重点分析了缓存过期时间对成本的影响。Claude 的提示缓存有效期为 5 分钟，而 GPT 为 30 分钟。文章指出，在交互式应用或需要暂停的场景中，较短的缓存时间可能导致缓存频繁失效，从而增加 API 调用成本。通过具体示例，作者展示了不同使用模式下两者的成本差异，并讨论了如何根据应用特点选择合适的模型。该分析对开发者优化 LLM 应用成本具有实际参考价值，尤其适用于需要权衡响应速度与费用的场景。",
+  "tags": [
+    "LLM",
+    "Prompt Caching",
+    "Cost Optimization"
+  ],
+  "author": null,
+  "published_at": "2026-12-02T05:27:13Z",
+  "collected_at": "2026-12-02T05:28:29Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "Claude 的提示缓存仅 5 分钟，而 GPT 为 30 分钟，缓存有效期差异直接影响频繁暂停场景的成本。",
+      "对于交互式应用，较短的缓存时间可能导致重复计算，增加 API 费用。",
+      "开发者应根据应用的使用模式（如对话间隔）选择模型，以平衡成本与性能。"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}

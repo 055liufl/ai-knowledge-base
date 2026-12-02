@@ -1,0 +1,32 @@
+{
+  "id": "rss-company-blog-20261202-128",
+  "title": "Accelerating Qwen3-8B Agent on Intel® Core™ Ultra with Depth-Pruned Draft Models",
+  "source_url": "https://huggingface.co/blog/intel-qwen3-agent",
+  "source_platform": "rss_company_blog",
+  "summary": "本文介绍了在英特尔酷睿Ultra处理器上，通过深度剪枝的草稿模型加速Qwen3-8B智能体推理的方法。Qwen3-8B作为智能体核心模型，在本地设备上推理速度受限，而英特尔提出的深度剪枝草稿模型技术，利用推测解码（speculative decoding）原理，使用一个更小、更快的草稿模型来预测多个token，再由主模型验证，从而显著提升推理速度。该草稿模型通过对原始模型进行深度剪枝（减少层数）得到，保持了与主模型相同的tokenizer和输出分布，确保兼容性。文章详细展示了在英特尔酷睿Ultra上的实现步骤、性能测试结果（如吞吐量提升、延迟降低），并讨论了该技术对边缘AI和智能体应用的推动作用。这项工作值得关注，因为它降低了大型语言模型在本地设备上部署的门槛，为实时智能体应用提供了可行方案，同时展示了硬件与算法协同优化的潜力。",
+  "tags": [
+    "Speculative Decoding",
+    "Model Pruning",
+    "Edge AI",
+    "LLM Inference"
+  ],
+  "author": null,
+  "published_at": "2026-12-02T05:27:18Z",
+  "collected_at": "2026-12-02T05:35:40Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "深度剪枝的草稿模型与推测解码结合，能有效加速Qwen3-8B智能体在英特尔酷睿Ultra上的推理。",
+      "草稿模型通过减少层数实现轻量化，同时保持与主模型相同的tokenizer和输出分布，确保兼容性。",
+      "该技术显著提升本地设备上LLM智能体的响应速度，为边缘AI应用提供实用方案。",
+      "硬件与算法协同优化是推动LLM在终端设备部署的关键路径。"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}

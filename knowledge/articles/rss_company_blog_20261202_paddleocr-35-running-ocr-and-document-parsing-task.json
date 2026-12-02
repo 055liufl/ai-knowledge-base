@@ -1,0 +1,32 @@
+{
+  "id": "rss-company-blog-20261202-066",
+  "title": "PaddleOCR 3.5: Running OCR and Document Parsing Tasks with a Transformers Backend",
+  "source_url": "https://huggingface.co/blog/PaddlePaddle/paddleocr-transformers",
+  "source_platform": "rss_company_blog",
+  "summary": "PaddleOCR 3.5 是百度飞桨团队推出的 OCR 与文档解析工具新版本，其核心更新是引入 Transformers 后端，使模型可以直接通过 Hugging Face Transformers 生态加载和运行。此前 PaddleOCR 依赖 PaddlePaddle 框架，用户需要安装飞桨运行时才能使用；新版本通过 Transformers 后端解耦了框架依赖，让习惯 PyTorch/Transformers 的开发者能够以统一接口调用 PP-OCRv5、PP-StructureV3 等模型，完成文字识别、版面分析、表格识别和文档结构化解析等任务。这一改动显著降低了使用门槛，也便于模型与 Hugging Face 上的其他视觉、多模态模型组合集成。值得关注的原因在于：OCR 与文档解析是 RAG、智能文档处理、票据识别等落地场景的基础能力，而 PaddleOCR 长期在中文及多语种识别精度上表现领先；接入 Transformers 生态意味着更广的社区覆盖、更简单的部署路径和更强的互操作性，对构建文档 AI 流水线的开发者具有实际价值。",
+  "tags": [
+    "OCR",
+    "Transformers",
+    "Document Parsing",
+    "PaddleOCR"
+  ],
+  "author": null,
+  "published_at": "2026-12-02T05:27:18Z",
+  "collected_at": "2026-12-02T05:32:31Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "PaddleOCR 3.5 通过 Transformers 后端摆脱了对 PaddlePaddle 运行时的强依赖，降低了 PyTorch 生态用户的使用门槛",
+      "统一接口可覆盖文字识别、版面分析、表格识别与文档结构化解析，适合作为 RAG 和智能文档处理流水线的基础组件",
+      "接入 Hugging Face 生态提升了模型的可发现性与互操作性，便于与其他视觉和多模态模型组合使用",
+      "PaddleOCR 在中文及多语种场景的精度优势得以保留，同时部署路径更加简化"
+    ],
+    "tech_category": "tool",
+    "audience": "developer"
+  },
+  "version": 1
+}

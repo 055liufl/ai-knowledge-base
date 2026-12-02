@@ -1,0 +1,33 @@
+{
+  "id": "rss-company-blog-20261202-018",
+  "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
+  "source_url": "https://huggingface.co/blog/microsoft/thinkingbox-training",
+  "source_platform": "rss_company_blog",
+  "summary": "该内容来自 Hugging Face 博客（微软发布），介绍 ThinkingBox 框架：将数据库操作的评分机制转化为强化学习（RL）奖励信号，用于对智能体（Agent）进行后训练（post-training）。核心思路是把数据库任务的正确性、执行结果等可验证指标设计成奖励函数，让 Agent 在 RL 训练中学会更可靠地生成和执行数据库查询与操作，从而提升其在结构化数据场景下的任务完成能力。值得关注的原因在于：一方面，它展示了如何利用可自动验证的环境（数据库）构建高质量 RL 训练信号，缓解了 LLM Agent 训练中奖励稀疏、难以评估的痛点；另一方面，它把后训练范式从通用对话扩展到数据库这类企业级、强结果导向的任务上，对构建数据分析和数据库运维类 Agent 具有直接参考价值。内容面向开发者与研究者，兼具工程实践与方法论意义。",
+  "tags": [
+    "Agent",
+    "RL",
+    "Post-Training",
+    "Database",
+    "LLM"
+  ],
+  "author": null,
+  "published_at": "2026-12-02T05:27:18Z",
+  "collected_at": "2026-12-02T05:29:58Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "将数据库评分结果转化为可自动计算的 RL 奖励，解决了 Agent 训练中奖励信号难以获取的问题",
+      "可验证的执行环境（数据库）为后训练提供了密集、客观的反馈，比人工标注更可扩展",
+      "该方法把 Agent 后训练从通用对话扩展到数据库操作等强结果导向的企业级任务",
+      "ThinkingBox 框架为构建数据分析与数据库运维类 Agent 提供了可复用的训练范式"
+    ],
+    "tech_category": "research",
+    "audience": "developer"
+  },
+  "version": 1
+}
