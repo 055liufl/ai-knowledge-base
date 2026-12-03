@@ -1,0 +1,32 @@
+{
+  "id": "rss-company-blog-20261203-038",
+  "title": "Multi-Vector (Late Interaction) Embedding Models with Sentence Transformers",
+  "source_url": "https://huggingface.co/blog/multi-vector-encoder",
+  "source_platform": "rss_company_blog",
+  "summary": "本文介绍了如何在 Sentence Transformers 库中使用多向量（延迟交互）嵌入模型。多向量模型（如 ColBERT）为每个 token 生成独立的嵌入向量，并在查询时通过延迟交互机制计算相似度，从而在检索任务中实现比传统单向量模型更细粒度的语义匹配。文章详细说明了这类模型的工作原理、在 Sentence Transformers 中的实现方式（包括模型加载、编码和评分），以及如何利用它们构建高效的检索系统。该内容值得关注，因为它降低了使用先进检索模型的门槛，为开发者提供了开箱即用的工具，有望提升 RAG 等应用的检索质量。",
+  "tags": [
+    "Embedding",
+    "Retrieval",
+    "Sentence Transformers",
+    "ColBERT",
+    "Late Interaction"
+  ],
+  "author": null,
+  "published_at": "2026-12-03T09:52:29Z",
+  "collected_at": "2026-12-03T09:55:25Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "多向量模型为每个 token 生成嵌入，通过延迟交互实现更细粒度的语义匹配，优于单向量模型。",
+      "Sentence Transformers 库提供了便捷的接口来使用多向量模型，简化了开发和部署流程。",
+      "这类模型特别适合需要高精度检索的场景，如 RAG 和语义搜索，能有效提升召回质量。"
+    ],
+    "tech_category": "tool",
+    "audience": "developer"
+  },
+  "version": 1
+}

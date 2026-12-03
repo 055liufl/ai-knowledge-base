@@ -1,0 +1,31 @@
+{
+  "id": "rss-company-blog-20261203-068",
+  "title": "vLLM V0 to V1: Correctness Before Corrections in RL",
+  "source_url": "https://huggingface.co/blog/ServiceNow-AI/correctness-before-corrections",
+  "source_platform": "rss_company_blog",
+  "summary": "本文是 ServiceNow AI 团队在 Hugging Face 上发布的博客，探讨了将 vLLM 从 V0 升级到 V1 过程中，在强化学习（RL）场景下确保正确性的经验。文章强调，在应用各种修正（如性能优化或功能扩展）之前，必须首先保证基础推理的正确性。vLLM 作为高效的大语言模型推理引擎，其版本迭代可能引入行为变化，而 RL 训练对推理结果的精确性极为敏感，微小的偏差都可能导致训练不稳定或策略退化。作者分享了在迁移过程中遇到的正确性问题、诊断方法以及如何通过系统化测试和验证来确保 V1 版本在 RL 工作流中的可靠性。该内容对于使用 vLLM 进行 RL 微调的研究者和工程师具有重要参考价值，提醒大家在追求新特性时不要忽视基础正确性，并提供了可借鉴的实践方案。",
+  "tags": [
+    "vLLM",
+    "RL",
+    "推理引擎",
+    "正确性"
+  ],
+  "author": null,
+  "published_at": "2026-12-03T09:52:29Z",
+  "collected_at": "2026-12-03T09:56:33Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "在 RL 训练中，推理引擎的正确性比性能优化更为关键，任何细微偏差都可能影响训练稳定性。",
+      "vLLM 从 V0 升级到 V1 时，需要系统化验证输出一致性，避免因版本变化引入隐蔽错误。",
+      "建议在应用修正或优化前，先建立完善的正确性测试基线，确保基础功能可靠。"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}

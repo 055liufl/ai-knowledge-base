@@ -1,0 +1,33 @@
+{
+  "id": "rss-company-blog-20261203-058",
+  "title": "How an Agent Built a 3D Paris Gallery by Chaining Two Hugging Face Spaces",
+  "source_url": "https://huggingface.co/blog/mishig/spaces-agents-md",
+  "source_platform": "rss_company_blog",
+  "summary": "这篇文章展示了如何通过链式调用两个 Hugging Face Spaces 构建一个 3D 巴黎画廊的智能体应用。文章的核心在于演示一种组合式 AI 工作流：智能体先调用一个 Space 生成 3D 内容（如场景或模型），再调用另一个 Space 完成渲染或交互展示，从而以较低成本快速搭建出可用的 3D 应用。这种“Space 链式调用”模式降低了 3D 内容创作的门槛，开发者无需从零训练模型或搭建复杂管线，只需编排现有托管服务即可。文章值得关注的原因在于：它体现了当前 AI 应用开发从“单模型调用”向“多服务编排”演进的趋势，展示了 Hugging Face Spaces 作为可组合 AI 基础设施的潜力，并为智能体（Agent）如何协调异构工具提供了具体范例。对于希望快速验证 3D/多模态创意的开发者而言，这是一种高性价比的实践路径，同时也揭示了链式调用在延迟、错误传播和状态管理方面的工程挑战。",
+  "tags": [
+    "Agent",
+    "3D",
+    "Hugging Face Spaces",
+    "多模态",
+    "工作流编排"
+  ],
+  "author": null,
+  "published_at": "2026-12-03T09:52:29Z",
+  "collected_at": "2026-12-03T09:56:10Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "通过链式调用多个 Hugging Face Spaces，智能体可以组合出单个模型无法完成的复杂 3D 应用，体现“编排优于重造”的开发思路。",
+      "该模式降低了 3D 内容创作与展示的门槛，开发者无需自建模型管线即可快速验证创意。",
+      "链式调用带来延迟叠加、错误传播和中间状态管理等工程挑战，需要在智能体设计中妥善处理。",
+      "Hugging Face Spaces 正从模型演示平台演变为可组合的 AI 基础设施，为 Agent 提供工具调用生态。"
+    ],
+    "tech_category": "application",
+    "audience": "developer"
+  },
+  "version": 1
+}

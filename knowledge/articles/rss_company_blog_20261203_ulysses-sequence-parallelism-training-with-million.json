@@ -1,0 +1,30 @@
+{
+  "id": "rss-company-blog-20261203-087",
+  "title": "Ulysses Sequence Parallelism: Training with Million-Token Contexts",
+  "source_url": "https://huggingface.co/blog/ulysses-sp",
+  "source_platform": "rss_company_blog",
+  "summary": "Ulysses Sequence Parallelism 是一种用于训练百万级 token 上下文模型的技术，由 Hugging Face 博客介绍。它通过将长序列分割到多个 GPU 上并行处理，解决了长上下文训练中的内存和计算瓶颈。该方法在保持模型精度的同时，显著提升了训练效率，使得在现有硬件上训练百万 token 级别的模型成为可能。该技术对于需要处理超长文本的任务（如长文档理解、代码生成、多轮对话）具有重要意义，为大规模语言模型的长上下文能力提供了实用的工程解决方案。",
+  "tags": [
+    "Sequence Parallelism",
+    "Long Context",
+    "Distributed Training"
+  ],
+  "author": null,
+  "published_at": "2026-12-03T09:52:29Z",
+  "collected_at": "2026-12-03T09:57:16Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "Ulysses 通过序列并行将长序列切分到多个设备，有效降低单卡内存压力。",
+      "该技术支持百万 token 级别的上下文训练，扩展了模型处理长文本的能力。",
+      "实现相对简单，可与现有训练框架集成，具有较高的工程实用价值。"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}

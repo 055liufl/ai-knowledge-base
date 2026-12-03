@@ -1,0 +1,31 @@
+{
+  "id": "rss-general-tech-20261203-003",
+  "title": "Agent harnesses need their eBPF",
+  "source_url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+  "source_platform": "rss_general_tech",
+  "summary": "该文章提出一个前瞻性观点：AI Agent 运行框架（Agent harnesses）需要类似 eBPF 的内核级可观测与管控机制。当前 Agent 框架（如 LangChain、AutoGPT 等）在用户态运行，对工具调用、文件访问、网络请求等行为的监控依赖应用层埋点，存在覆盖不全、易被绕过、开销大等问题。作者类比 eBPF 在 Linux 内核中实现安全、低开销、可编程的观测与拦截能力，主张为 Agent 运行时构建同类的底层钩子层，以统一追踪 Agent 的决策链、工具调用与资源访问，实现细粒度权限控制、行为审计与异常检测。文章属于架构设想类内容，技术深度有限，但切中了 Agent 安全与可观测性这一快速增长的需求，对基础设施与平台开发者有启发价值。",
+  "tags": [
+    "Agent",
+    "eBPF",
+    "可观测性",
+    "安全"
+  ],
+  "author": null,
+  "published_at": "2026-12-03T09:52:25Z",
+  "collected_at": "2026-12-03T09:53:20Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "Agent 框架目前依赖应用层埋点做观测，覆盖不全且易被绕过，需要内核级钩子层",
+      "eBPF 的安全、低开销、可编程特性可作为 Agent 运行时管控机制的参照模型",
+      "底层钩子层可统一实现 Agent 行为审计、细粒度权限控制与异常检测"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}
