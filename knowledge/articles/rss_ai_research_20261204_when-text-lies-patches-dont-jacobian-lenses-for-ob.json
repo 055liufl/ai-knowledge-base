@@ -1,0 +1,30 @@
+{
+  "id": "rss-ai-research-20261204-132",
+  "title": "When Text Lies, Patches Don't: Jacobian Lenses for Object Hallucination Detection in Multimodal LLMs",
+  "source_url": "https://arxiv.org/abs/2612.04517",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文针对多模态大语言模型（MLLMs）在描述视觉场景时容易幻觉出不存在物体的问题，提出了一种基于雅可比透镜（Jacobian Lenses）的检测方法。现有方法通过检查中间隐藏状态来验证生成物体是否得到视觉证据支持，但在应用于视觉令牌时往往失效，因为视觉令牌通常被压缩或聚合，导致表示透镜无法有效工作。作者提出雅可比透镜，利用雅可比矩阵将视觉令牌的表示映射到与文本令牌可比较的空间，从而更可靠地检测物体幻觉。该工作值得关注，因为它直接解决了MLLMs可信部署中的关键挑战——幻觉检测，并提供了对视觉令牌表示分析的新视角，有望提升多模态模型的安全性和可靠性。",
+  "tags": [
+    "MLLM",
+    "Hallucination Detection",
+    "Representation Analysis"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:46:14Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "现有表示透镜方法在视觉令牌上失效，因为视觉令牌通常被压缩或聚合，难以直接验证视觉证据支持。",
+      "雅可比透镜通过雅可比矩阵将视觉令牌表示映射到与文本令牌可比的空间，实现更有效的物体幻觉检测。",
+      "该工作为多模态大语言模型的幻觉检测提供了新的表示分析工具，有助于提升模型可信度。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

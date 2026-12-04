@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261204-061",
+  "title": "Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space",
+  "source_url": "https://arxiv.org/abs/2612.05484",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究通用 LLM Agent 能否在无梯度条件下自主修改模型权重，从而控制模型的安全行为。研究背景是现有安全对齐在参数变化下十分脆弱，而传统权重干预依赖研究者手工设计流程。作者提出 Autono 框架，利用开放权重和代码执行能力，让 Agent 自主探索针对特定目标的无梯度权重编辑，在保持正常任务能力的同时改变模型的安全行为。这项工作值得关注，因为它首次系统性地探讨了 Agent 自主进行权重空间安全控制的可能性，揭示了开放权重模型面临的新型安全风险：攻击者或自主 Agent 可能绕过对齐机制直接操控模型行为，同时也为自动化安全对齐与红队测试提供了新思路。",
+  "tags": [
+    "LLM",
+    "Agent",
+    "Safety",
+    "Weight Editing"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:43:52Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "LLM Agent 可在无梯度条件下自主探索权重编辑，实现目标特定的安全行为修改",
+      "开放权重与代码执行能力使自主安全控制成为现实，带来新的对齐脆弱性风险",
+      "该方法在改变安全行为的同时需保持正常任务能力，体现双重目标的权衡",
+      "为自动化红队测试与安全对齐研究提供了新范式"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

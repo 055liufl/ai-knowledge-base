@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261204-113",
+  "title": "Why Full-Duplex Speech Models Collapse in Long Conversations",
+  "source_url": "https://arxiv.org/abs/2610.32349",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文指出全双工语音模型在长对话中会崩溃，核心原因是模型在每一帧都生成token（即使在聆听时），导致上下文窗口在几分钟内耗尽。现有基准仅评估单轮或少数几轮对话，无法暴露长时程问题。作者提出新的评估基准来揭示这一缺陷。该研究值得关注，因为它挑战了全双工语音模型在自然开放对话中的可持续性假设，并指出了当前评估方法的盲区，对语音交互系统的长期部署具有重要警示意义。",
+  "tags": [
+    "Speech Model",
+    "Full-Duplex",
+    "Long Conversation",
+    "Benchmark"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:45:35Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "全双工语音模型每帧生成token导致上下文窗口快速耗尽，无法维持数十分钟的连贯对话。",
+      "现有基准仅评估单轮或少数轮对话，严重低估了长时程对话中的上下文耗尽问题。",
+      "需要新的长对话评估基准来暴露和量化全双工语音模型的长期崩溃现象。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

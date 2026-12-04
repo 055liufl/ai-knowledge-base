@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261204-138",
+  "title": "The Illusion of Test-Time Reasoning in Multimodal Retrieval",
+  "source_url": "https://arxiv.org/abs/2612.04601",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文系统性地审视了多模态检索中「推理嵌入器」（reasoning embedders）的实际效果。这类模型在生成多模态嵌入前会先产生思维链，并在 MMEB-V2、RMIR 等基准上宣称取得显著提升，但代价是高昂的训练与推理成本。作者选取五个开源推理嵌入器，在 MMEB-V2 全部任务上对比每个检查点「启用推理」与「禁用推理」的表现，发现所谓增益其实很小，且主要集中在视频检索与时刻检索（Moment Retrieval）两类任务上，其他任务上的提升并不显著。这一发现对当前多模态检索领域普遍采用的「测试时推理」范式提出了质疑，指出基准分数提升可能被误读为推理能力的贡献，而实际收益有限且分布不均。该工作提醒研究者和工程师在引入思维链式嵌入前应审慎评估成本收益比，并为后续更严谨的消融实验设计提供了参考。",
+  "tags": [
+    "Multimodal Retrieval",
+    "Reasoning",
+    "Embedding",
+    "Benchmark Evaluation"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:46:26Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "推理嵌入器在 MMEB-V2 上的增益整体很小，且高度集中在视频与时刻检索任务",
+      "基准分数提升容易被误归因于测试时推理能力，需通过同检查点开关推理的严格消融来验证",
+      "思维链式多模态嵌入带来显著训练与推理成本，实际收益与成本并不匹配"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

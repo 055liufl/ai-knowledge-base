@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261204-010",
+  "title": "Which Read Supplied That Reply? Auditing Shared and Cached MCP Work",
+  "source_url": "https://arxiv.org/abs/2612.04590",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文关注 MCP（Model Context Protocol）工具调用中的审计溯源问题：当助手向工具请求报告时，返回结果虽然正确，但无法区分该结果是工具实际读取文件、复用了其他正在读取同一文件的请求，还是直接返回了旧缓存。作者将一次工具调用拆分为三个角色——发起工作的请求、实际执行工作的调用、接收结果的请求——并系统测量了已发布的 MCP 应用与追踪工具对这些角色的记录情况。该研究值得关注，因为 MCP 正成为 LLM 与外部工具交互的事实标准，而共享调用与缓存复用会模糊数据来源，给合规审计、调试排障和安全追责带来隐患。论文首次将 MCP 工作流中的“谁读了什么、谁拿到了什么”形式化，并给出可操作的审计维度，对构建可信 Agent 基础设施具有直接参考价值。",
+  "tags": [
+    "MCP",
+    "Audit",
+    "Agent",
+    "Observability"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:42:11Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "MCP 工具返回正确结果不等于来源可追溯，共享调用与缓存复用会造成审计盲区",
+      "应将请求发起、实际执行、结果接收三个角色分离记录，作为审计的基本粒度",
+      "现有 MCP 应用与追踪工具对这些角色的记录普遍不完整，可信 Agent 基础设施仍有明显缺口"
+    ],
+    "tech_category": "research",
+    "audience": "developer"
+  },
+  "version": 1
+}

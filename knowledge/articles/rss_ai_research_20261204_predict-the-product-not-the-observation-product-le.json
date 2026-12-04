@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261204-028",
+  "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
+  "source_url": "https://arxiv.org/abs/2612.04946",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出面向编程智能体的「产品级世界模型」概念，指出当前智能体世界模型普遍预测下一步观测（next observation），但在编程场景中观测往往无法反映程序行为的实质变化——例如一次代码编辑无论是否修复 bug 都返回相同的确认信息，本地测试结果也可能与官方评测结果不一致。作者据此主张编程智能体的世界模型应预测「产品」（即代码修改后的真实行为与最终结果），而非表面观测。该工作切中了 LLM 编程智能体在规划与学习中的核心痛点：奖励信号与观测反馈的稀疏性和不可靠性，若产品级预测成立，可显著提升智能体在代码修复、测试生成等任务上的决策质量与学习效率，对智能体世界模型研究与实际编码工具落地均有参考价值。",
+  "tags": [
+    "Coding Agent",
+    "World Model",
+    "LLM Agent",
+    "Code Generation"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:42:47Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "编程智能体的观测反馈常与程序真实行为脱节，仅预测下一观测不足以支撑有效规划",
+      "世界模型应预测代码修改后的产品级结果（真实行为/最终评测），而非表面确认信息",
+      "本地测试与官方结果的不一致是编程智能体学习信号不可靠的关键来源",
+      "该视角为编程智能体的奖励建模与规划提供了新的建模方向"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

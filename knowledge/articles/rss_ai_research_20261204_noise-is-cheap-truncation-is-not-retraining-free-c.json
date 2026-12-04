@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261204-128",
+  "title": "Noise Is Cheap, Truncation Is Not: Retraining-Free Compression and Edge Deployment of a Transformer-to-Gradient-Boosting Emergency Triage Model under a Non-Inferiority Rule",
+  "source_url": "https://arxiv.org/abs/2612.04455",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究临床自然语言处理模型在真实医院硬件上的部署问题，以法语急诊分诊模型为案例：模型使用微调的FlauBERT编码器提取[CLS]嵌入，与十个结构化变量拼接后输入XGBoost分类头。研究指出，临床NLP模型通常只验证决策质量，而忽略延迟、内存和能耗等运行时成本，这决定了模型能否在资源有限的医院设备上运行。作者提出在非劣效性规则下，对Transformer到梯度提升的流水线进行免重训练压缩与边缘部署，核心发现是噪声廉价而截断代价高昂，即通过注入噪声等方式压缩可能比直接截断更安全。该工作为医疗AI的落地部署提供了实用的压缩与评估框架，值得关注。",
+  "tags": [
+    "Clinical NLP",
+    "Model Compression",
+    "Edge Deployment",
+    "XGBoost",
+    "FlauBERT"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:46:06Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "临床NLP模型评估需同时考虑决策质量和运行时成本（延迟、内存、能耗），后者决定模型能否在真实医院硬件上部署。",
+      "免重训练压缩中，噪声注入比直接截断更安全，截断可能显著损害模型性能。",
+      "在非劣效性规则下，可对Transformer到梯度提升的混合流水线进行有效压缩并部署到边缘设备。"
+    ],
+    "tech_category": "application",
+    "audience": "developer"
+  },
+  "version": 1
+}

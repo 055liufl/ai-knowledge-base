@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261204-020",
+  "title": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
+  "source_url": "https://arxiv.org/abs/2612.04831",
+  "source_platform": "rss_ai_research",
+  "summary": "LongMemOS 是一个面向企业级 AI 智能体的确定性长期记忆操作系统，采用 Rust 编写为单一可执行文件，核心创新在于写入路径完全零 LLM 调用。现有智能体记忆管线通常在写入时调用 LLM 和稠密嵌入来抽取事实或重写摘要，带来每轮推理成本、端点耦合与溯源信息丢失等问题。LongMemOS 通过确定性机制在写入阶段避免 LLM 参与，从而降低推理开销、消除对外部模型端点的依赖，并保留完整的数据来源与版本追溯能力，适合需要跨多会话维护演进事实、隐式偏好与策略修订的长周期企业场景。该工作将记忆管理从模型推理中解耦，以系统级工程手段提升记忆的可靠性、可审计性与成本效率，对企业智能体的生产化部署具有直接参考价值，也代表了智能体记忆基础设施向确定性、低耦合方向演进的一个新思路。",
+  "tags": [
+    "Agent Memory",
+    "Enterprise AI",
+    "Rust",
+    "Deterministic Systems"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:42:31Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "写入路径零 LLM 调用可显著降低每轮推理成本，并消除对模型端点的运行时耦合",
+      "确定性记忆机制保留了完整溯源信息，避免摘要重写导致的事实漂移与来源丢失",
+      "以 Rust 单可执行文件交付，便于企业环境部署与审计，适合长周期多会话智能体场景",
+      "将记忆管理从模型推理中解耦，是智能体基础设施向可靠、可审计方向演进的重要思路"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}

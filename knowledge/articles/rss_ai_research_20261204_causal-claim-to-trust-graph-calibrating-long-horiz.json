@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261204-019",
+  "title": "Causal Claim-to-Trust Graph: Calibrating Long-Horizon Trust from Claim-Level Failure Provenance",
+  "source_url": "https://arxiv.org/abs/2612.04824",
+  "source_platform": "rss_ai_research",
+  "summary": "本文提出了一种名为“因果声明到信任图”（Causal Claim-to-Trust Graph）的方法，用于在长期运行的LLM智能体系统中校准监督者对子智能体的信任。在长周期任务中，监督者会反复使用相同的专业子智能体，因此对每个子智能体的信任是一种持续状态。然而，当推荐被拒绝时，监督者通常只知道智能体出错了，却无法区分错误原因：可能是上下文缺失、工具故障、任务路由错误，或是真正的推理弱点。每种原因对未来信任的影响不同。该方法旨在从声明级别的失败溯源中推断失败原因，并据此校准长期信任，从而提升多智能体系统的可靠性和可解释性。该工作值得关注，因为它解决了LLM智能体长期部署中的关键信任管理问题，为多智能体协作的故障归因和信任动态建模提供了新思路。",
+  "tags": [
+    "LLM Agent",
+    "Trust Calibration",
+    "Failure Attribution",
+    "Multi-Agent Systems"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:42:28Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "长期运行的LLM智能体系统中，监督者对子智能体的信任是持续状态，需要动态校准。",
+      "失败原因多种多样（上下文缺失、工具故障、路由错误、推理弱点），仅知道“出错”不足以更新信任。",
+      "声明级别的失败溯源可以区分不同失败原因，从而为信任校准提供因果依据。",
+      "该方法有望提升多智能体系统的可靠性和可解释性，支持更精细的信任管理。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

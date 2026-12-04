@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261204-135",
+  "title": "What Standard Evaluation Misses in Small-Model RLVR: Evidence from 30 Countdown Training Runs",
+  "source_url": "https://arxiv.org/abs/2612.04560",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文通过30次Countdown训练实验（Qwen2.5-1.5B-Instruct模型，PPO、GRPO和DAPO-style三种方法各10个随机种子），系统考察了标准评估指标（验证准确率和常规提示基准）在小型模型RLVR（可验证奖励强化学习）中遗漏的关键信息。研究发现，尽管平均Countdown准确率从训练前不足5%提升至36.9%-40.4%，但同一方法不同随机种子间的结果差异最高可达52个百分点，表明标准评估严重低估了训练的不稳定性与方差。该工作值得关注，因为它揭示了当前RLVR评估范式的盲区，提醒研究者和开发者不能仅依赖平均准确率判断方法优劣，而需关注种子级波动、训练稳定性及评估的统计严谨性，对小型模型强化学习训练的可复现性和可靠性评估具有重要警示意义。",
+  "tags": [
+    "RLVR",
+    "强化学习",
+    "小模型",
+    "评估方法",
+    "训练稳定性"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:46:20Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "标准评估仅报告平均准确率，掩盖了同一方法不同随机种子间高达52个百分点的巨大方差，可能误导方法选择。",
+      "小型模型RLVR训练结果对随机种子高度敏感，单一运行或平均指标不足以反映真实性能分布。",
+      "需要引入方差、稳定性及种子级评估指标，以更全面地衡量RLVR方法的有效性与可复现性。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261204-121",
+  "title": "Verifier-Guided Repair of LLM-Generated TLA+ Specifications: A Skill-Mediated Agentic Loop for NASA DDMR-26",
+  "source_url": "https://arxiv.org/abs/2612.04376",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出了一种面向 NASA DDMR-26 任务的验证器引导修复工作流，用于改进 LLM 生成的 TLA+ 形式化规范。LLM 虽能从自然语言需求草拟形式化规范，但草稿只有在模型检查器可执行且编码属性成立时才有用。作者设计了一个有界的、验证器引导的代理循环：TLC 模型检查器作为验证门控，失败的规范会利用 TLC 诊断信息和一个可复用的修复技能重新生成一次，而通过的规范则跳过修复。该方法将验证器反馈与技能介导的代理机制结合，提升了 LLM 生成形式化规范的可用性，对形式化方法与 LLM 结合的研究具有参考价值。",
+  "tags": [
+    "LLM",
+    "形式化验证",
+    "TLA+",
+    "Agent",
+    "程序修复"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:45:52Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "TLC 模型检查器作为验证门控，可有效筛选 LLM 生成的 TLA+ 规范并驱动修复循环。",
+      "利用 TLC 诊断信息与可复用修复技能进行单次重新生成，是一种有界且高效的代理修复策略。",
+      "该工作展示了验证器引导的代理循环在形式化规范生成中的潜力，尤其适用于航天等安全关键领域。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

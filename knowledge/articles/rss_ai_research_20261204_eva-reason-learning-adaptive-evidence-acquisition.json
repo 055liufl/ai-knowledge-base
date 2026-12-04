@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261204-102",
+  "title": "EVA-Reason: Learning Adaptive Evidence Acquisition for Neuroimaging Reasoning",
+  "source_url": "https://arxiv.org/abs/2612.06066",
+  "source_platform": "rss_ai_research",
+  "summary": "EVA-Reason 是一篇关于神经影像推理的 arXiv 论文，揭示了强多模态模型在直接回答困难 MRI 问题时表现不佳的根本原因并非预测信号不足。作者通过受控实验发现，端到端 CNN 达到 0.962 的平衡准确率，Qwen2.5-VL 投影后线性探针达到 0.897，而直接生成仅处于随机水平（0.333），语言侧微调后也仅提升至 0.743。这表明模型内部已编码足够信息，但缺乏有效的证据获取与推理机制。论文提出学习自适应证据获取的方法来弥合这一差距，对多模态医学推理和视觉-语言模型的可解释性研究具有重要启示。",
+  "tags": [
+    "Multimodal",
+    "Medical Imaging",
+    "Reasoning",
+    "VLM"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:45:14Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "多模态模型在神经影像推理上的失败并非源于缺乏预测信号，内部表征已包含足够信息",
+      "直接生成与线性探针之间存在显著性能差距，说明瓶颈在于证据获取与推理机制而非感知能力",
+      "语言侧微调只能部分缓解问题，需要专门的自适应证据获取策略",
+      "该发现对医学影像领域的多模态模型设计具有普遍方法论意义"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

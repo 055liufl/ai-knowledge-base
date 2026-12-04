@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261204-042",
+  "title": "Similarity Is Not Recurrence: Self-Normalized Occupancy Routing for Continual Offline Navigation",
+  "source_url": "https://arxiv.org/abs/2612.05201",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文针对持续离线强化学习（Continual Offline RL）中的核心问题——新数据集到来时，应复用已有策略容量还是分配新容量——提出了一种无需在线交互或轨迹回放的决策方法。作者指出，行为亲和度（behavioral affinity）虽可指导该决策，但共享的相似度尺度常将可迁移行为与任务重复混淆。为此，论文提出自归一化占用路由（Self-Normalized Occupancy Routing, OccRoute），一种无参数边界规则，通过自归一化占用度量来区分可迁移行为与任务重复，从而在持续离线导航场景中实现更合理的策略容量分配。该工作值得关注，因为它为持续离线RL提供了一种轻量、无需额外训练的容量管理机制，有望提升多任务/持续学习场景下的样本效率与策略复用能力。",
+  "tags": [
+    "Continual Learning",
+    "Offline RL",
+    "Navigation",
+    "Transfer Learning"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:43:16Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "持续离线RL中，复用策略容量与分配新容量的决策可基于行为亲和度，但共享相似度尺度会混淆可迁移行为与任务重复。",
+      "OccRoute 是一种无参数边界规则，通过自归一化占用度量来区分可迁移行为与任务重复，无需在线交互或轨迹回放。",
+      "该方法为持续离线导航中的策略容量管理提供了一种轻量级解决方案，有望提升多任务持续学习中的样本效率。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

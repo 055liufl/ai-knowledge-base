@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261204-047",
+  "title": "Model-Dependent Input Perturbation for Softmax Regression: Per-Query Differential Privacy and Random In-Context Learning",
+  "source_url": "https://arxiv.org/abs/2612.05277",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究大语言模型中的上下文学习（ICL）与输入差分隐私（DP）问题，指出二者共同的理论基础是注意力机制与 softmax 回归。现有工作对输入端的 DP 机制研究不足，且 ICL 相关研究通常忽略随机性。作者提出模型依赖的输入扰动方法（Model-Dependent Input Perturbation, MDIP），在输入扰动与输出 logits 扰动之间建立联系，并证明二者在特定条件下等价，从而为 softmax 回归场景提供逐查询（per-query）的差分隐私保证，同时将随机性纳入 ICL 分析框架，提出随机上下文学习（Random In-Context Learning）视角。该工作值得关注的原因在于：它把隐私保护与 ICL 理论统一到 softmax 回归这一基础结构上，为 LLM 推理阶段的隐私机制设计提供了可证明的分析工具，也为理解 ICL 中随机性的作用提供了新的理论切入点，对隐私敏感场景下的模型部署与理论研究均有参考价值。",
+  "tags": [
+    "Differential Privacy",
+    "In-Context Learning",
+    "Softmax Regression",
+    "LLM"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:43:25Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "提出 MDIP 方法，将输入端扰动与输出 logits 扰动建立等价联系，为 softmax 回归提供逐查询差分隐私保证",
+      "指出现有 ICL 研究普遍忽略随机性，提出随机上下文学习视角以更完整地刻画 ICL 行为",
+      "将输入差分隐私与 ICL 统一到注意力与 softmax 回归的理论框架下，为 LLM 隐私机制设计提供可证明的分析工具"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

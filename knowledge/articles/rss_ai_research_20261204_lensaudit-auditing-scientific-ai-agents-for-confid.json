@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261204-124",
+  "title": "LensAudit: Auditing Scientific AI Agents for Confidently Wrong Answers",
+  "source_url": "https://arxiv.org/abs/2612.04426",
+  "source_platform": "rss_ai_research",
+  "summary": "LensAudit 是一个针对科学 AI Agent 的审计基准，聚焦于\"自信地给出错误答案\"这一关键风险。研究指出，当前科学 AI Agent 的评估主要看输出是否拟合数据，但在存在退化参数的反问题中，这种评估方式并不充分——模型可能给出完美拟合，却对真正关心的物理量毫无约束。作者以强引力透镜建模为场景构建基准，利用质量片变换（MST）这一典型退化情形：该变换保持观测图像不变，却改变透镜质量分布参数，因此仅凭拟合优度无法判断模型是否真正恢复了目标量。LensAudit 通过这类案例系统检验 Agent 是否会在参数不可辨识时仍给出高置信度结论，从而暴露其不确定性校准与科学推理能力的缺陷。该工作值得关注，因为它将评估焦点从\"结果是否好看\"转向\"结论是否可靠\"，为科学 AI Agent 的可信度评估提供了可复用的方法论，对高风险科学计算场景的 Agent 部署具有直接警示意义。",
+  "tags": [
+    "AI Agent",
+    "Benchmark",
+    "Uncertainty",
+    "Scientific AI"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:45:58Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "仅以数据拟合优度评估科学 AI Agent 会掩盖退化参数下的不可辨识问题，模型可能完美拟合却给出无约束的错误结论",
+      "LensAudit 利用强引力透镜中的质量片变换构建审计案例，检验 Agent 在参数退化时是否仍过度自信",
+      "该基准将评估重心从输出拟合转向结论可靠性与不确定性校准，为科学 Agent 可信度评估提供新范式"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261204-005",
+  "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+  "source_url": "https://arxiv.org/abs/2612.04470",
+  "source_platform": "rss_ai_research",
+  "summary": "TagOut 是一种无需训练的防御方法，用于在受限会话中安全地限制 AI Agent 可用的工具。当前做法存在两个问题：在提示中禁用某个工具会导致模型要么拒绝无害请求，要么仍然调用该工具；而静默隐藏工具则会让模型不知道限制的存在，从而自信地承诺无法执行的操作。TagOut 通过在运行时强制执行单一允许工具列表来解决这一问题，既避免了过度拒绝，也防止了虚假承诺。该方法无需额外训练，可直接应用于现有 Agent 系统，对于构建安全、可控的 Agent 应用具有实用价值，尤其适用于只读模式、无记忆临时会话等场景。",
+  "tags": [
+    "Agent",
+    "Tool Use",
+    "Safety",
+    "Guardrails"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:42:01Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "提示中禁用工具会导致模型过度拒绝或违规调用，静默隐藏则引发虚假承诺",
+      "TagOut 在运行时强制执行允许工具列表，无需训练即可部署",
+      "该方法同时缓解了过度拒绝和虚假承诺两个对立问题",
+      "适用于只读模式、无记忆会话等受限 Agent 场景"
+    ],
+    "tech_category": "research",
+    "audience": "developer"
+  },
+  "version": 1
+}

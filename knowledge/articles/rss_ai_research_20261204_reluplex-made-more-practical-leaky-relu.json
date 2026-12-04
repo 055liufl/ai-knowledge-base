@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261204-127",
+  "title": "Reluplex made more practical: Leaky ReLU",
+  "source_url": "https://arxiv.org/abs/2612.04451",
+  "source_platform": "rss_ai_research",
+  "summary": "本文提出对Reluplex算法的扩展，使其支持Leaky ReLU激活函数，从而提升神经网络形式化验证的实用性。Reluplex是首个专门针对ReLU激活函数DNN的高效验证算法，但实际网络中常使用Leaky ReLU等变体，导致原算法无法直接应用。作者通过修改Reluplex的线性算术求解与分支策略，将Leaky ReLU的负斜率部分纳入约束系统，保持算法完备性。该工作值得关注，因为它扩大了形式化验证的适用范围，使更多真实部署的DNN（如使用Leaky ReLU的模型）能够获得输出安全保证，对安全关键领域（自动驾驶、医疗AI）的可靠性验证有直接推动。",
+  "tags": [
+    "Formal Verification",
+    "DNN",
+    "Reluplex",
+    "Leaky ReLU",
+    "Safety"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:46:04Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "Reluplex原算法仅支持ReLU，扩展至Leaky ReLU需处理负斜率带来的非凸约束，保持求解完备性。",
+      "Leaky ReLU在真实DNN中广泛使用，支持其验证能显著提升形式化方法的实用价值。",
+      "该扩展为安全关键领域DNN的部署提供了更通用的输出保证工具。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

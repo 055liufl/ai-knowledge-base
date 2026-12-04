@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261204-055",
+  "title": "Counterexample-Aware Influence Routing for Budgeted LLM Reasoning",
+  "source_url": "https://arxiv.org/abs/2612.05356",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出 CAIR（Counterexample-Aware Influence Routing），一种面向预算受限场景的 LLM 测试时推理算法。现有测试时推理方法通常通过采样更多完整解或反复重写整条思维链来消耗额外算力，但当最终答案仅由少数中间论断主导时，这种分配方式存在明显浪费。CAIR 将草稿解表示为有向无环的论断图（claim graph），估计每个论断出错的概率及其下游影响，并据此将有限的计算预算路由到最关键的论断上进行验证或修正。该工作值得关注之处在于：它把测试时计算分配从粗粒度的整链重写，推进到细粒度的论断级定位，有望在相同 token 预算下显著提升推理准确率与效率，对推理模型的部署成本控制具有直接价值。",
+  "tags": [
+    "LLM Reasoning",
+    "Test-time Compute",
+    "Claim Graph",
+    "Inference Efficiency"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:43:41Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "测试时算力应按论断级影响而非整链重写来分配，避免在非关键步骤上浪费预算",
+      "将草稿解建模为有向无环论断图，可同时量化单点错误概率与下游传播影响",
+      "该方法在固定预算下有望提升推理准确率，并降低推理模型的部署成本"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

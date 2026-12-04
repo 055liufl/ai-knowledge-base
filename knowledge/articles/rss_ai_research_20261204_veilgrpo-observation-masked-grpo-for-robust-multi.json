@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261204-062",
+  "title": "VeilGRPO: Observation-Masked GRPO for Robust Multi-Turn LLM Agents",
+  "source_url": "https://arxiv.org/abs/2612.05497",
+  "source_platform": "rss_ai_research",
+  "summary": "VeilGRPO 是一篇来自 arXiv 的技术论文，针对多轮 LLM Agent 在工具调用场景中面临的历史工具结果被省略、截断或压缩的问题，提出了一种新的训练方法。传统 GRPO 训练基于完整观测进行优化，无法适应这些不完整观测条件。VeilGRPO 的核心创新在于：在采样完整上下文轨迹后，于更新阶段随机掩码输入的工具观测，并将紧随其后的响应从损失计算中排除，且无需额外的环境交互。该方法旨在提升 Agent 在观测不完整情况下的鲁棒性，使其决策不依赖于完整历史信息。该工作值得关注，因为它直接解决了多轮 Agent 实际部署中常见的观测缺失问题，且方法轻量、无需额外环境交互，具有较高的实用价值。",
+  "tags": [
+    "LLM",
+    "Agent",
+    "GRPO",
+    "强化学习"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:43:54Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "多轮 Agent 中工具结果的省略、截断或压缩会改变决策依据，而标准 GRPO 在完整观测下训练无法应对这些条件。",
+      "VeilGRPO 在更新阶段随机掩码工具观测并排除紧随其后的响应损失，无需额外环境交互即可提升鲁棒性。",
+      "该方法为训练对不完整观测具有鲁棒性的 LLM Agent 提供了一种轻量且有效的强化学习策略。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

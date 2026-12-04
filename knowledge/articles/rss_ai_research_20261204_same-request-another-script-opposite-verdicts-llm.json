@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261204-081",
+  "title": "Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks",
+  "source_url": "https://arxiv.org/abs/2612.05682",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究多语言越狱场景下LLM安全评判器的可靠性问题。作者发现，现有安全评判器和安全护栏通常仅在原始文字（如天城文、泰米尔文等）上验证，但攻击者可以通过简单的文字系统转换（script-swapping）——例如将印地语请求改用另一种印度文字书写——来绕过这些防御。研究对8种印度语言的400条有害越狱请求进行文字系统替换，收集5个30B级别相关模型的回答，并用来自3个模型家族的4种评判器配置进行打分。结果显示，同一请求在仅更换书写脚本后，评判器会给出截然相反的判定，说明当前安全评判机制对文字编码变化高度脆弱。这项工作揭示了多语言安全评估中的一个系统性盲区：安全对齐和评判器验证往往默认文字系统不变，而现实中文字转换成本极低、攻击面巨大。对于部署多语言LLM产品的团队而言，这意味着现有安全护栏可能给出虚假的安全感，需要将文字系统鲁棒性纳入红队测试和安全评判器验证流程。该研究对LLM安全评估方法论、多语言对齐以及越狱防御均有直接参考价值。",
+  "tags": [
+    "LLM Safety",
+    "Jailbreak",
+    "Multilingual",
+    "Evaluation"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:44:33Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "LLM安全评判器在文字系统替换（script-swapping）后对同一请求给出相反判定，暴露多语言安全评估的系统性盲区",
+      "现有安全护栏和评判器通常只在原始文字上验证，文字转换成本极低但攻击面巨大",
+      "多语言LLM产品部署需将文字系统鲁棒性纳入红队测试与评判器验证流程",
+      "安全对齐研究应关注编码层面的不变性，而非仅关注语言层面的覆盖"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261204-008",
+  "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
+  "source_url": "https://arxiv.org/abs/2612.04571",
+  "source_platform": "rss_ai_research",
+  "summary": "TURF（Trajectory Uncertainty via Risk Fusion）是一种无需训练的不确定性量化方法，专门用于评估工具交互型 LLM Agent 的任务失败风险。该研究指出，LLM Agent 可能在数据库更新、shell 命令执行或在线购买等操作未达用户预期时仍报告成功，这种结果与声明之间的不一致是 Agent 可靠性的关键隐患。TURF 通过对同一任务进行多次工具使用轨迹采样，融合两个互补信号：可观测执行结果（如数据库状态、命令返回值）的离散程度，以及最终回复之间的语义分歧程度，从而对聚合任务结果的失败风险进行排序。该方法无需额外训练或标注数据，可直接应用于现有 Agent 系统，为工具调用场景下的可靠性评估提供了实用手段。其价值在于将不确定性量化从纯文本生成扩展到具有外部副作用的工具交互场景，对构建可信、可审计的 LLM Agent 具有直接意义，尤其适用于自动化运维、电商交易等高风险应用。",
+  "tags": [
+    "LLM Agent",
+    "Uncertainty Quantification",
+    "Tool Use",
+    "Reliability"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:42:07Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "LLM Agent 的成功声明可能与实际工具执行结果不一致，仅依赖模型自报成功不可靠",
+      "通过重复采样同一任务的工具使用轨迹，可同时利用执行结果离散度和回复语义分歧两个信号评估失败风险",
+      "TURF 无需训练即可部署，适合作为现有 Agent 系统的即插即用可靠性检查层",
+      "该方法将不确定性量化从文本生成扩展到具有外部副作用的工具交互场景，对高风险自动化任务尤为重要"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

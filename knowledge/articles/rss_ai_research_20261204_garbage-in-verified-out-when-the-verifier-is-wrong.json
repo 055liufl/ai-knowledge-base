@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261204-036",
+  "title": "Garbage In, Verified Out When the Verifier Is Wrong",
+  "source_url": "https://arxiv.org/abs/2612.05155",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文通过一个回顾性案例研究，揭示了基于验证器的AI系统设计中的关键缺陷：当验证器本身出错时，整个“提议-验证”流程会失效。研究聚焦于一个修复家庭出行调查记录的流水线，其中验证器因数据加载缺陷而错误计算出行速度——它从非行程距离的列中读取数据。这一案例表明，即使验证器看似独立且可靠，其底层数据或逻辑错误仍可能导致系统接受错误答案，从而破坏“垃圾进，验证出”的假设。该工作值得关注，因为它挑战了当前广泛采用的LLM+验证器架构的可靠性假设，提醒研究者和开发者必须对验证器本身进行严格审计，而非盲目信任。论文为AI系统安全与鲁棒性提供了实证警示，尤其对依赖外部检查器的应用（如代码生成、事实核查）具有重要参考价值。",
+  "tags": [
+    "LLM",
+    "Verifier",
+    "Reliability",
+    "Case Study"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:43:04Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "验证器并非绝对可靠，其自身的数据或逻辑缺陷会导致整个系统接受错误输出。",
+      "案例中数据加载缺陷使验证器从错误列计算速度，暴露了验证器实现中的隐蔽风险。",
+      "对LLM+验证器架构的信任需建立在对验证器进行独立审计和测试的基础上。",
+      "该研究提醒开发者，在部署验证器前应验证其输入数据的正确性和计算逻辑的鲁棒性。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

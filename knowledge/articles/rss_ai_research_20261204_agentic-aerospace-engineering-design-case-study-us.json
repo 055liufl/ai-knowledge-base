@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261204-014",
+  "title": "Agentic Aerospace Engineering Design Case Study Using GenAI Workbench",
+  "source_url": "https://arxiv.org/abs/2612.04639",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出 GenAI Workbench（GAIW），一个面向航空航天工程设计的 LLM 智能体评测工作台。GAIW 将智能体拆分为 planner、generator、critic、runner 四种角色，在火箭设计场景中执行三项独立评分的任务：无辅助远地点预测、设计生成，以及修复预置的稳定性故障。论文的核心批评是：现有 LLM 智能体评测通常只报告分数，却很少说明任务难度和预算消耗，导致结果难以横向比较。GAIW 通过明确任务需求度量与预算记录，试图建立更可复现、更可解释的智能体工程评测范式。该工作值得关注，因为它把智能体评测从“刷分”推进到“可审计的工程任务”，对 LLM 在真实工程闭环中的能力边界给出了更诚实的刻画，也为后续智能体基准设计提供了可借鉴的任务分解与成本核算思路。",
+  "tags": [
+    "LLM Agent",
+    "Benchmark",
+    "Engineering Design",
+    "Evaluation"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:42:19Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "现有 LLM 智能体评测普遍缺少任务难度与预算的显式度量，导致分数不可比",
+      "将智能体拆分为 planner/generator/critic/runner 多角色，并在火箭设计任务上分别评分，可更细粒度地定位能力短板",
+      "工程闭环任务（预测、生成、修复）比单一问答更能反映智能体的真实可用性",
+      "显式记录仿真预算与任务需求，是智能体基准走向可复现、可审计的关键一步"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261204-103",
+  "title": "Scaling Neural Network Verification with Distributed $\\alpha\\beta$-CROWN",
+  "source_url": "https://arxiv.org/abs/2612.06067",
+  "source_platform": "rss_ai_research",
+  "summary": "本文提出分布式 αβ-CROWN，旨在解决神经网络形式化验证中难以利用多 GPU 加速的瓶颈。当前最先进的验证器（如 αβ-CROWN）在困难问题上仍需数小时至数天，核心组件（边界传播和分支定界）难以扩展：边界传播产生的线性边界远大于网络本身，分支定界则存在大量串行依赖。该工作通过分布式算法设计，将验证任务分解到多 GPU 上并行执行，从而显著缩短验证时间。这项研究值得关注，因为形式化验证是安全关键 AI 系统（如自动驾驶、医疗）部署的重要保障，而分布式加速有望使原本不可行的验证任务变得实用，推动验证技术从实验室走向工业级应用。",
+  "tags": [
+    "Neural Network Verification",
+    "Distributed Computing",
+    "GPU Acceleration",
+    "Branch and Bound"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:45:16Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "现有神经网络验证器无法有效利用多 GPU，导致困难验证问题耗时数小时至数天。",
+      "边界传播产生的线性边界远大于网络本身，是分布式扩展的主要挑战之一。",
+      "分支定界的串行特性限制了并行化，需要设计新的分布式算法。",
+      "分布式 αβ-CROWN 有望将形式化验证加速到实用水平，推动安全关键 AI 部署。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

@@ -1,0 +1,32 @@
+{
+  "id": "rss-general-tech-20261204-007",
+  "title": "Post-quantum key exchange in Tailscale v1.106",
+  "source_url": "https://tailscale.com/blog/pqc-key-exchange",
+  "source_platform": "rss_general_tech",
+  "summary": "Tailscale v1.106 版本引入了后量子密钥交换（Post-quantum key exchange）功能，这是其安全通信协议的重要升级。该功能采用混合密钥交换机制，将传统的椭圆曲线密钥交换与后量子算法（如 ML-KEM）相结合，确保即使未来量子计算机能够破解传统加密，历史通信数据仍保持安全。Tailscale 作为基于 WireGuard 的零信任网络解决方案，此次更新标志着后量子密码学从理论走向实际生产环境，为整个 VPN 和网络安全行业树立了标杆。值得关注的原因在于：量子计算威胁日益迫近，而 Tailscale 的广泛用户基础使得后量子加密技术首次大规模落地，同时其混合方案兼顾了兼容性与安全性，为其他厂商提供了可借鉴的工程实践。",
+  "tags": [
+    "Post-Quantum",
+    "Cryptography",
+    "VPN",
+    "WireGuard",
+    "Security"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:33Z",
+  "collected_at": "2026-12-04T16:41:27Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "Tailscale 采用混合密钥交换（传统 ECC + 后量子 ML-KEM）实现向后兼容，并抵御量子计算威胁。",
+      "该更新使 Tailscale 成为首批在生产环境中部署后量子加密的商用网络产品之一，具有行业示范效应。",
+      "后量子密钥交换可保护历史通信数据免受“先存储后解密”攻击，对长期敏感数据尤为重要。"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}

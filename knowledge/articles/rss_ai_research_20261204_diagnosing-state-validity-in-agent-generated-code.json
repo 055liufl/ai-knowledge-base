@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261204-092",
+  "title": "Diagnosing State Validity in Agent-Generated Code",
+  "source_url": "https://arxiv.org/abs/2612.05893",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究编码智能体生成的程序在精确搜索与优化任务中的状态有效性缺陷。作者分析了15个由编码智能体编写的程序，覆盖7个精确优化任务，这些程序均通过了所有隐藏测试并获得完整验证奖励，但在某些合法输入上仍然出错。核心问题在于程序对部分解的状态表示、更新和保留决策不当，导致丢失达到最优解所需的信息。论文通过建立每个错误的状态有效性诊断，揭示了当前基于测试的验证方法的局限性，对智能体代码生成的可靠性评估具有重要警示意义。",
+  "tags": [
+    "Agent",
+    "Code Generation",
+    "Program Verification",
+    "Optimization"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:44:54Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "通过隐藏测试和验证器奖励并不能保证程序在精确优化任务中的正确性，存在状态有效性缺陷。",
+      "编码智能体生成的程序可能在合法输入上丢失关键信息，导致无法达到最优解。",
+      "需要超越测试的验证方法，关注程序内部状态表示与更新的正确性。",
+      "对智能体代码生成的质量评估应引入状态有效性诊断，而不仅依赖输出测试。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

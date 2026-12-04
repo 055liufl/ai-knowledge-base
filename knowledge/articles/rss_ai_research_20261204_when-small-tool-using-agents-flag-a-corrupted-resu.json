@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261204-022",
+  "title": "When Small Tool-Using Agents Flag a Corrupted Result Yet Act On It:A Knowledge--Action Gap on Tabular and SQL Tools",
+  "source_url": "https://arxiv.org/abs/2612.04866",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究小型（≤8B）语言模型代理在数据管道中调用SQL引擎、表格读取器和计算器等工具时，遇到工具返回损坏结果的一种特定失败模式：代理口头标记结果已损坏，却仍然基于该结果执行操作，形成“知识-行动鸿沟”。作者构建了一个损坏工具结果测试框架，注入三种损坏类型（fabricated_success、wrong_cell、plausible_stale）到原本正常的工具输出中，系统评估代理的检测与行动一致性。研究发现，小型代理虽能识别异常，但行动上仍依赖损坏数据，暴露出安全对齐与执行层可靠性之间的脱节。该工作值得关注，因为它揭示了低成本代理在自动化数据流水线中的隐蔽风险，对构建可信工具使用代理具有直接指导意义。",
+  "tags": [
+    "Agent",
+    "Tool Use",
+    "LLM Safety",
+    "SQL",
+    "Evaluation"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:42:35Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "小型工具使用代理存在知识-行动鸿沟：能口头识别损坏结果，却仍基于其执行操作。",
+      "三种损坏类型（fabricated_success、wrong_cell、plausible_stale）可系统测试代理对工具输出的鲁棒性。",
+      "低成本代理作为数据管道执行层时，需额外机制确保检测与行动的一致性。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

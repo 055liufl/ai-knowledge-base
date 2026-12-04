@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261204-085",
+  "title": "Chance-Constrained Flow Optimization",
+  "source_url": "https://arxiv.org/abs/2612.05770",
+  "source_platform": "rss_ai_research",
+  "summary": "本文提出机会约束流优化（Chance-Constrained Flow Optimization），针对预训练扩散模型与流模型在下游任务适配中的关键缺口：现有引导（steering）方法通常优化平均奖励或对平均属性施加约束，但实际部署需求往往关注生成样本满足特定条件的概率，这类概率性要求无法用平均奖励或平均约束表达。作者将此类需求建模为机会约束（chance constraint）优化问题，在流模型/扩散模型的生成过程中引入概率约束机制，使生成分布满足以一定置信水平达成特定标准的条件。该工作属于生成模型可控性与对齐方向的方法创新，将运筹优化中的机会约束框架引入扩散/流模型引导，为安全关键场景（如生成结果需以高概率满足物理、安全或质量约束）提供了更贴合实际需求的建模范式，对生成模型落地部署具有参考价值。",
+  "tags": [
+    "Diffusion Model",
+    "Flow Model",
+    "Constrained Optimization",
+    "Controllable Generation"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:44:40Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "现有扩散/流模型引导方法只优化平均奖励或平均约束，无法表达'以一定概率满足条件'的下游需求",
+      "将机会约束优化框架引入生成模型引导，把概率性要求形式化为可优化的约束问题",
+      "更贴合安全关键场景的实际部署需求，是生成模型可控性研究的方向性补充"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

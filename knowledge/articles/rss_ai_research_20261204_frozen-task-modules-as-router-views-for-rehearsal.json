@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261204-053",
+  "title": "Frozen Task Modules as Router Views for Rehearsal-Free Class-Incremental Learning",
+  "source_url": "https://arxiv.org/abs/2612.05306",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究无回放（rehearsal-free）类增量学习场景下，基于冻结Transformer与每任务一个模块的适配方法。作者指出此类方法存在两个核心问题：一是路由边界问题，错误的任务分配会直接排除真实类别，实验表明在解析学习器中，使用真实任务标签时逐任务低秩适配可提升准确率最多10.33个百分点，但在预测路由下提升不超过1.61个百分点；二是任务特定分类头之间不可比较，导致跨任务决策困难。论文提出将冻结的任务模块作为路由视图（Router Views）来缓解上述问题，从而在不存储旧数据的前提下提升增量学习性能。该工作揭示了路由精度对模块化增量学习的关键制约，对持续学习与参数高效微调的结合具有参考价值。",
+  "tags": [
+    "Class-Incremental Learning",
+    "Parameter-Efficient Fine-Tuning",
+    "Transformer",
+    "Routing"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:43:37Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "逐任务低秩适配的收益高度依赖路由准确性，预测路由下增益从10.33个百分点骤降至1.61个百分点",
+      "任务特定分类头之间缺乏可比性是无回放增量学习的重要瓶颈",
+      "将冻结任务模块视为路由视图，为缓解路由错误与头部不可比问题提供了新思路"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

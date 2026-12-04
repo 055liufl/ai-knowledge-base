@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261204-074",
+  "title": "See, Plan, Act: Aligning Task Progress and Action Execution in GUI Reinforcement Learning",
+  "source_url": "https://arxiv.org/abs/2612.05569",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文针对GUI智能体在长程任务中强化学习训练的核心痛点提出改进。现有基于结果奖励的GRPO方法存在两个问题：在成功的轨迹中可能强化错误动作，在失败的轨迹中可能惩罚有用步骤；同时，同一组内终端奖励相同会导致优势值为零，使学习信号消失。虽然步级过程奖励能提供更细粒度反馈，但引入辅助模型会带来额外训练开销。论文提出'See, Plan, Act'框架，旨在对齐任务进度与动作执行，通过更精细的进度感知与规划机制改善GUI强化学习的信用分配问题。该工作值得关注，因为GUI智能体是当前Agent研究的热点方向，而长程任务中的稀疏奖励与信用分配是制约其实际落地的关键瓶颈，该研究为提升GUI智能体训练效率和可靠性提供了新思路。",
+  "tags": [
+    "GUI Agent",
+    "Reinforcement Learning",
+    "GRPO",
+    "Credit Assignment"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:44:18Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "基于结果奖励的GRPO在长程GUI任务中会强化成功轨迹里的错误动作，并惩罚失败轨迹中的有用步骤",
+      "同一rollout组内终端奖励相同会导致优势值为零，使策略梯度学习信号失效",
+      "步级过程奖励虽能提供更细粒度反馈，但依赖辅助模型会显著增加训练开销",
+      "通过对齐任务进度与动作执行，可改善长程GUI任务中的信用分配问题"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

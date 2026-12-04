@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261204-137",
+  "title": "OrganizeIt: Compiling Generated Images into Tidy Tabletop Arrangements",
+  "source_url": "https://arxiv.org/abs/2612.04581",
+  "source_platform": "rss_ai_research",
+  "summary": "OrganizeIt 是一个面向开放式桌面整理任务的机器人框架，利用视觉与常识先验将杂乱场景转化为整洁布局。系统输入为 RGB-D 观测和简短指令（如“整理一下”），通过视觉语言模型（VLM）推断整理意图并生成逐物体的组织计划，再由图像生成器渲染出整洁的预览图，最终由机器人执行整理动作。该工作的核心创新在于将图像生成作为中间表示，把抽象的组织意图转化为可执行的像素级预览，从而桥接高层语义规划与低层机器人操作。然而，摘要指出预览图以像素形式承诺布局而非直接给出动作，这带来了从生成图像到实际物理排列的转换挑战。该研究值得关注，因为它探索了生成模型在机器人任务规划中的新角色，展示了 VLM 与图像生成器协同完成开放-ended 物理整理的可能性，对具身智能和机器人操作领域具有启发意义。",
+  "tags": [
+    "VLM",
+    "Image Generation",
+    "Robotics",
+    "Embodied AI"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:46:24Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "利用图像生成器将 VLM 推断的整理计划渲染为整洁预览图，作为高层语义与低层执行之间的中间表示。",
+      "系统仅需简短指令和 RGB-D 观测即可完成开放式桌面整理，降低了对详细任务规范的依赖。",
+      "预览图以像素形式承诺布局而非直接输出动作，如何从生成图像可靠地推导物理排列是核心挑战。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

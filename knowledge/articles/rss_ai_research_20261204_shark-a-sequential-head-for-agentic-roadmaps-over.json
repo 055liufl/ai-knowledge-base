@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261204-043",
+  "title": "SHARK: A Sequential Head for Agentic Roadmaps over Evolving ToolKits",
+  "source_url": "https://arxiv.org/abs/2612.05225",
+  "source_platform": "rss_ai_research",
+  "summary": "SHARK 提出了一种面向函数调用 LLM 智能体的顺序头（Sequential Head）方法，用于在动态演化的工具包上生成可执行的路线图。现有规划器通常与执行器分开训练，导致生成的计划结构上有效但目标模型难以执行；同时工具包在部署后不断变化，规划器更新往往需要重训练、回放或增长文本记忆。SHARK 以执行器为 grounding，通过顺序头直接生成与执行器兼容的规划，并支持工具包演化后的高效适配。该工作值得关注，因为它解决了智能体规划与执行脱节的核心痛点，并提升了工具集动态变化场景下的可维护性，对构建实用函数调用智能体具有直接价值。",
+  "tags": [
+    "Agent",
+    "Function Calling",
+    "Planning",
+    "Tool Use"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:43:18Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "规划器与执行器分离训练会导致计划结构有效但执行困难，执行器接地（executor-grounded）的规划是更优方向。",
+      "工具包在部署后持续演化，规划器需要支持无需重训练或回放的快速适配。",
+      "顺序头（Sequential Head）为动态工具环境下的智能体路线图生成提供了一种轻量级方案。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

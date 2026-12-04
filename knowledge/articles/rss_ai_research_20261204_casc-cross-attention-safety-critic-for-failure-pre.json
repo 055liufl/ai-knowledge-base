@@ -1,0 +1,33 @@
+{
+  "id": "rss-ai-research-20261204-130",
+  "title": "CASC: Cross-Attention Safety Critic for Failure Prediction and Mitigation",
+  "source_url": "https://arxiv.org/abs/2612.04466",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出CASC（Cross-Attention Safety Critic），一种用于自动驾驶VLA（视觉-语言-动作）模型的失败预测与缓解机制。研究指出，当前通用驾驶基础模型的碰撞率比人类高出数个数量级，且现有方法将失败简单视为成功的二元补集，忽略了严重程度和频率的差异。CASC通过交叉注意力机制从VLA的潜在状态中预测自身的安全失败，从而在动作执行前进行风险预警和缓解。该方法的核心创新在于将安全批评器与策略模型解耦，利用潜在状态中的丰富信息进行细粒度失败预测，而非仅依赖最终结果。该工作值得关注，因为它首次系统性地探索了VLA模型的自省式安全预测能力，为提升自动驾驶基础模型的安全性提供了新思路，且交叉注意力设计具有较好的通用性，可迁移至其他具身智能场景。",
+  "tags": [
+    "VLA",
+    "自动驾驶",
+    "安全预测",
+    "交叉注意力",
+    "基础模型"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:46:10Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "现有驾驶基础模型的碰撞率远高于人类，安全失败预测是缩小这一差距的关键环节",
+      "将失败视为二元补集掩盖了严重程度和频率的差异，细粒度失败建模更有利于风险缓解",
+      "交叉注意力机制可从VLA潜在状态中有效提取安全信号，实现动作执行前的失败预测",
+      "安全批评器与策略模型解耦的设计具有通用性，可扩展至其他具身智能安全场景"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

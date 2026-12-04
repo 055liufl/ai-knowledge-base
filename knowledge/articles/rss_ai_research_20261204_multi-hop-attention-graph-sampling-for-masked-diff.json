@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261204-101",
+  "title": "Multi-Hop Attention Graph Sampling for Masked Diffusion LLMs",
+  "source_url": "https://arxiv.org/abs/2612.06029",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文针对掩码扩散大语言模型（Masked Diffusion LLMs）中并行解码可能因不兼容的 token 组合而降低生成质量的问题，提出了一种多跳注意力图采样方法。现有基于注意力依赖的采样器仅利用直接（单跳）注意力关系构建图，忽略了多跳连接，导致加速效果与质量之间的权衡不够理想。本文通过引入多跳关系来更全面地捕捉 token 间的依赖结构，从而在保持并行解码加速优势的同时提升生成质量。该工作属于扩散语言模型推理优化方向，对关注高效文本生成、并行解码策略的研究者和开发者具有参考价值。",
+  "tags": [
+    "Diffusion LLM",
+    "Attention",
+    "Graph Sampling",
+    "Parallel Decoding"
+  ],
+  "author": null,
+  "published_at": "2026-12-04T16:40:36Z",
+  "collected_at": "2026-12-04T16:45:12Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "掩码扩散 LLM 的并行解码需要谨慎选择去掩码顺序，以避免不兼容 token 组合导致的质量下降。",
+      "现有基于注意力的依赖采样器仅考虑单跳关系，忽略了多跳连接所蕴含的依赖信息。",
+      "引入多跳注意力图采样有望在加速与生成质量之间取得更好的平衡。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}
