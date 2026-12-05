@@ -1,0 +1,32 @@
+{
+  "id": "rss-general-tech-20261205-020",
+  "title": "Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines",
+  "source_url": "https://projectzero.google/2026/10/fuzzing-v-AI.html",
+  "source_platform": "rss_general_tech",
+  "summary": "本文是 Google Project Zero 发布的一篇对比研究，比较了传统模糊测试工具 Fuzzilli 与基于 AI 的漏洞挖掘系统 BigSleep 在 JavaScript 引擎上的表现。Fuzzilli 是专门针对 JS 引擎的覆盖率引导模糊测试器，而 BigSleep 是 Google 利用大语言模型进行漏洞发现的 AI 系统。文章通过在同一目标（JS 引擎）上的实测，分析两者在漏洞发现效率、覆盖深度、误报率以及可解释性等方面的差异，并探讨 AI 在漏洞挖掘中的实际能力边界。该研究值得关注，因为它首次以公开、可复现的方式将传统 fuzzing 与 LLM 驱动的漏洞挖掘进行直接对比，为安全研究社区提供了关于 AI 辅助漏洞挖掘真实价值的实证数据，也揭示了当前 AI 方法在复杂软件安全测试中的优势与局限。",
+  "tags": [
+    "Fuzzing",
+    "LLM",
+    "Vulnerability Discovery",
+    "JavaScript Engine",
+    "Security"
+  ],
+  "author": null,
+  "published_at": "2026-12-05T16:50:58Z",
+  "collected_at": "2026-12-05T16:52:20Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "传统覆盖率引导模糊测试（Fuzzilli）在 JS 引擎漏洞挖掘中仍具有稳定且可解释的优势，而 AI 方法（BigSleep）在特定场景下能发现传统 fuzzer 难以触达的漏洞。",
+      "LLM 驱动的漏洞挖掘在误报率和可复现性方面仍面临挑战，需要与传统 fuzzing 结合使用而非完全替代。",
+      "该对比为评估 AI 安全工具的实际效能提供了可复现的基准，强调了在真实目标上做实证比较的重要性。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

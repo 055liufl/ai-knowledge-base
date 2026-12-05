@@ -1,0 +1,32 @@
+{
+  "id": "rss-general-tech-20261205-005",
+  "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
+  "source_url": "https://github.com/jiaminres/drop-the-ffn",
+  "source_platform": "rss_general_tech",
+  "summary": "该项目提出了一种名为 Column Attention Transformer 的简化 Transformer 架构，核心思路是在 TinyStories 数据集上完全移除前馈网络（FFN）层，仅依靠注意力机制完成语言建模。TinyStories 是评估小模型语言能力的重要基准，此前研究表明小模型在该数据集上可生成连贯故事。作者通过实验验证去掉 FFN 后模型仍能学习并生成合理文本，从而挑战了 FFN 作为 Transformer 必备组件的传统认知。这一探索对理解 Transformer 各模块的实际贡献具有价值，也为降低模型参数量和计算开销提供了新思路，尤其适合资源受限场景下的小模型设计研究。不过该项目目前以 GitHub 仓库形式呈现，内容以评论和实验记录为主，尚缺乏完整论文和系统性消融分析，属于早期探索性工作，值得架构研究者关注和复现验证。",
+  "tags": [
+    "Transformer",
+    "模型架构",
+    "TinyStories",
+    "注意力机制"
+  ],
+  "author": null,
+  "published_at": "2026-12-05T16:50:57Z",
+  "collected_at": "2026-12-05T16:51:50Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "移除 FFN 层后 Transformer 仍能在 TinyStories 上学习语言模式，说明 FFN 并非小模型语言建模的必要组件",
+      "该实验为理解注意力层与 FFN 层的分工提供了直接证据，有助于简化模型架构设计",
+      "简化架构可显著降低参数量和计算成本，对边缘设备和资源受限场景具有潜在应用价值",
+      "目前工作以仓库实验为主，缺乏完整论文与系统消融，结论需更多复现和对照实验支撑"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

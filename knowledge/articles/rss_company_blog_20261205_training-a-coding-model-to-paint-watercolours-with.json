@@ -1,0 +1,32 @@
+{
+  "id": "rss-company-blog-20261205-032",
+  "title": "Training a coding model to paint watercolours with TRL and OpenEnv",
+  "source_url": "https://huggingface.co/blog/train-to-paint-with-code",
+  "source_platform": "rss_company_blog",
+  "summary": "本文是 Hugging Face 官方博客的一篇技术实践文章，介绍如何利用 TRL（Transformer Reinforcement Learning）库与 OpenEnv 环境训练一个编码模型来绘制水彩画。核心思路是将绘画任务转化为代码生成任务：模型输出可执行的绘图代码，由环境渲染成图像，再通过强化学习（如 GRPO 等算法）依据渲染结果给予奖励，从而让模型学会生成能画出目标水彩效果的代码。文章展示了从环境搭建、奖励设计到训练流程的完整链路，是「用强化学习训练代码模型完成视觉创作任务」的一个具体案例。其价值在于：一方面演示了 TRL 在非传统 NLP 任务（视觉生成、程序化绘图）上的可扩展性，另一方面体现了 OpenEnv 作为可交互训练环境在 RL 微调中的作用，为开发者提供了将代码生成模型与可验证奖励结合的可复现范式，也说明强化学习正从文本对齐扩展到多模态与创意生成领域。",
+  "tags": [
+    "RL",
+    "TRL",
+    "Code Generation",
+    "OpenEnv"
+  ],
+  "author": null,
+  "published_at": "2026-12-05T16:51:01Z",
+  "collected_at": "2026-12-05T16:53:23Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "将绘画任务转化为代码生成任务，用可渲染的视觉结果作为强化学习奖励信号",
+      "展示了 TRL 与 OpenEnv 结合进行 RL 微调的完整可复现流程",
+      "体现了强化学习从文本对齐向多模态、创意生成任务扩展的趋势",
+      "为代码模型提供了一种基于可验证环境反馈的训练范式"
+    ],
+    "tech_category": "research",
+    "audience": "developer"
+  },
+  "version": 1
+}
