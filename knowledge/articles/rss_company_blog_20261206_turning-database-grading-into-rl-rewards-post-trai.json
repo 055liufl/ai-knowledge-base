@@ -1,0 +1,32 @@
+{
+  "id": "rss-company-blog-20261206-019",
+  "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
+  "source_url": "https://huggingface.co/blog/microsoft/thinkingbox-training",
+  "source_platform": "rss_company_blog",
+  "summary": "本文介绍了微软在 Hugging Face 博客上发布的技术方案 ThinkingBox，旨在通过将数据库评分转化为强化学习奖励，对智能体进行后训练。该方法针对数据库操作任务，设计了一套自动评分机制，将智能体生成的 SQL 查询或操作结果与预期结果进行对比，并转化为 RL 奖励信号，从而利用强化学习微调智能体模型。ThinkingBox 的核心创新在于将复杂的数据库交互评估自动化，并直接作为训练信号，避免了人工标注的瓶颈。该方案对于提升智能体在结构化数据环境下的准确性和鲁棒性具有重要意义，尤其适用于需要精确数据库操作的场景，如数据分析、自动化运维等。文章提供了详细的实现思路和训练流程，为开发者提供了可复用的后训练框架，展示了 RL 在智能体训练中的实际应用潜力。",
+  "tags": [
+    "RL",
+    "Agent",
+    "Database",
+    "Post-Training"
+  ],
+  "author": null,
+  "published_at": "2026-12-06T16:50:48Z",
+  "collected_at": "2026-12-06T16:52:48Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "将数据库评分自动转化为强化学习奖励，解决了智能体训练中奖励信号难以获取的问题。",
+      "ThinkingBox 提供了一套端到端的后训练框架，可复用于其他需要精确评估的智能体任务。",
+      "该方法减少了对人工标注的依赖，提升了训练效率和可扩展性。",
+      "在数据库操作任务上，RL 后训练能显著提升智能体的执行准确性和鲁棒性。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

@@ -1,0 +1,31 @@
+{
+  "id": "rss-company-blog-20261206-069",
+  "title": "vLLM V0 to V1: Correctness Before Corrections in RL",
+  "source_url": "https://huggingface.co/blog/ServiceNow-AI/correctness-before-corrections",
+  "source_platform": "rss_company_blog",
+  "summary": "该博客由 ServiceNow AI 团队发布，讨论 vLLM 从 V0 架构迁移到 V1 架构过程中在强化学习（RL）场景下的正确性问题。vLLM 是当前最流行的高吞吐 LLM 推理引擎之一，其 V1 版本对调度器、KV Cache 管理和执行引擎进行了重构，显著提升了性能和可扩展性。然而在 RL 训练流程中，推理引擎需要与训练框架紧密配合，任何数值或行为上的偏差都可能被放大，导致训练不稳定或策略退化。文章强调在引入各种修正和优化之前，必须首先保证推理结果的正确性和一致性，并分享了迁移过程中遇到的典型问题与验证方法。对于使用 vLLM 做 RLHF/RLVR 的团队而言，这是一份重要的工程实践参考，有助于避免因引擎升级带来的隐蔽 bug。",
+  "tags": [
+    "vLLM",
+    "RL",
+    "推理引擎",
+    "LLM"
+  ],
+  "author": null,
+  "published_at": "2026-12-06T16:50:48Z",
+  "collected_at": "2026-12-06T16:54:34Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "vLLM V1 重构了调度与 KV Cache 管理，在 RL 场景下需优先验证推理正确性而非追求性能优化",
+      "RL 训练对推理引擎的数值一致性极为敏感，引擎升级可能引入被放大的隐蔽偏差",
+      "迁移到 V1 时应建立系统化的正确性验证流程，再逐步引入性能修正"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}

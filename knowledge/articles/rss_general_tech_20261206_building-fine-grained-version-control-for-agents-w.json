@@ -1,0 +1,32 @@
+{
+  "id": "rss-general-tech-20261206-020",
+  "title": "Building fine-grained version control for agents with Rust and Durable Objects",
+  "source_url": "https://delta.dev/blog/fine-grained-version-control-for-agents",
+  "source_platform": "rss_general_tech",
+  "summary": "本文介绍了如何利用 Rust 和 Durable Objects 为 AI 代理构建细粒度版本控制系统。文章指出，随着 AI 代理在复杂任务中的广泛应用，其行为、状态和决策过程的版本管理变得至关重要。传统的版本控制工具（如 Git）主要针对代码文件，无法有效跟踪代理的运行时状态、工具调用和中间决策。作者提出了一种基于 Rust 的高性能版本控制引擎，结合 Cloudflare Durable Objects 的强一致性和持久化能力，实现对代理每一步操作的细粒度记录与回滚。该系统能够捕获代理的完整执行轨迹，支持时间旅行调试、审计和协作。文章详细讨论了架构设计、数据模型、性能优化以及实际应用场景，为构建可靠、可观测的 AI 代理系统提供了新思路。该技术值得关注，因为它填补了代理开发工具链中的关键空白，有望提升代理系统的可维护性和安全性。",
+  "tags": [
+    "Agent",
+    "Version Control",
+    "Rust",
+    "Durable Objects"
+  ],
+  "author": null,
+  "published_at": "2026-12-06T16:50:45Z",
+  "collected_at": "2026-12-06T16:52:10Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "传统版本控制无法满足 AI 代理对运行时状态和决策轨迹的细粒度管理需求。",
+      "Rust 提供高性能和内存安全，适合构建版本控制引擎；Durable Objects 提供强一致性和持久化，确保状态可靠。",
+      "细粒度版本控制支持时间旅行调试、审计和协作，提升代理系统的可观测性和可维护性。",
+      "该方案为 AI 代理开发工具链提供了新的基础设施，有望推动代理工程的标准化。"
+    ],
+    "tech_category": "tool",
+    "audience": "developer"
+  },
+  "version": 1
+}

@@ -1,0 +1,33 @@
+{
+  "id": "rss-company-blog-20261206-129",
+  "title": "Accelerating Qwen3-8B Agent on Intel® Core™ Ultra with Depth-Pruned Draft Models",
+  "source_url": "https://huggingface.co/blog/intel-qwen3-agent",
+  "source_platform": "rss_company_blog",
+  "summary": "该内容介绍英特尔在 Intel Core Ultra 平台上，通过深度剪枝的草稿模型（Depth-Pruned Draft Models）加速 Qwen3-8B Agent 的技术方案。核心思路是采用投机解码（Speculative Decoding）：用一个更小、更快的草稿模型先快速生成候选 token，再由完整的 Qwen3-8B 模型并行验证，从而在不改变输出质量的前提下显著降低推理延迟。英特尔针对 Agent 场景（多轮工具调用、结构化输出、较长上下文）对草稿模型做了深度剪枝，减少层数并保留关键能力，使其更适配端侧 CPU 的算力与内存带宽限制。该方案值得关注的原因在于：它把原本依赖 GPU 的大模型 Agent 能力下沉到消费级 PC 的 CPU 上，为本地化、隐私友好的 AI Agent 部署提供了可行路径；同时展示了模型压缩与推理加速协同设计的工程价值，对端侧 AI 应用落地具有直接参考意义。",
+  "tags": [
+    "Speculative Decoding",
+    "Model Pruning",
+    "Agent",
+    "Edge AI",
+    "Inference Optimization"
+  ],
+  "author": null,
+  "published_at": "2026-12-06T16:50:48Z",
+  "collected_at": "2026-12-06T16:56:41Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "通过深度剪枝的草稿模型配合投机解码，可在不损失输出质量的前提下加速 Qwen3-8B Agent 在 CPU 上的推理",
+      "该方案使大模型 Agent 能力可在消费级 Intel Core Ultra PC 上本地运行，兼顾隐私与低延迟",
+      "针对 Agent 场景（多轮工具调用、结构化输出）优化草稿模型，比通用加速方案更贴合实际负载",
+      "端侧 CPU 推理加速的关键在于模型压缩与解码策略的协同设计，而非单纯依赖硬件算力"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}
