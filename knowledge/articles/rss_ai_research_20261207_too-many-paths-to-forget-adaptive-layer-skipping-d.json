@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261207-111",
+  "title": "Too Many Paths to Forget: Adaptive Layer Skipping Defeats Unlearning in Vision-Language Models",
+  "source_url": "https://arxiv.org/abs/2612.06638",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文揭示了一种针对开放权重视觉语言模型（VLM）的推理时遗忘绕过威胁。传统机器遗忘评估主要关注对抗性提示能否恢复被擦除内容，但作者指出，攻击者若控制推理时计算，可在输入不变的情况下自适应地跳过模型层，从而绕过遗忘机制。实验表明，这种自适应层跳过策略能有效使遗忘失效，暴露了现有遗忘评估的盲区。该工作对VLM安全与隐私保护具有重要意义，提醒研究者和开发者需将推理时计算控制纳入遗忘鲁棒性评估，并设计更全面的防御策略。",
+  "tags": [
+    "Machine Unlearning",
+    "Vision-Language Models",
+    "Adversarial Robustness",
+    "Inference-time Attack"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:33:11Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "现有机器遗忘评估仅关注对抗性提示，忽略了攻击者控制推理时计算（如自适应层跳过）的威胁。",
+      "在开放权重VLM中，攻击者可通过自适应层跳过在输入不变时绕过遗忘机制，恢复被擦除内容。",
+      "遗忘鲁棒性评估需纳入推理时计算控制维度，防御策略应覆盖动态计算路径。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

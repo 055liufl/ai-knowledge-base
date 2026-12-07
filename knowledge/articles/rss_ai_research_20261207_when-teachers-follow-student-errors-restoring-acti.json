@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261207-081",
+  "title": "When Teachers Follow Student Errors: Restoring Action-Level Self-Distillation",
+  "source_url": "https://arxiv.org/abs/2612.07712",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究了在线自蒸馏（on-policy self-distillation）中的一种失败模式，称为“推理诱导的动作锁定”（reasoning-induced action lock-in）。在在线自蒸馏中，教师模型利用训练时的特权信息来指导智能体在其自身轨迹上的行为，但教师必须通过学生已经生成的推理来评估每个动作。作者发现，错误的推理会同时偏置学生的动作选择和教师的判断，从而限制了特权信息的纠正作用。诊断结果显示，教师与学生之间的差距比预期小得多，表明教师未能有效纠正学生的错误。论文提出恢复动作级自蒸馏的方法来缓解这一问题，使教师能够更独立地评估动作，从而提升纠正效果。该工作对于理解自蒸馏机制的局限性以及改进基于轨迹的强化学习训练具有重要价值，尤其适用于需要复杂推理的智能体任务。",
+  "tags": [
+    "Self-Distillation",
+    "Agent",
+    "Reinforcement Learning",
+    "LLM"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:31:59Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "识别出在线自蒸馏中的“推理诱导的动作锁定”问题：错误推理同时影响学生动作和教师判断，削弱纠正效果。",
+      "诊断显示教师与学生的动作评估差距远小于预期，表明教师未能有效利用特权信息进行纠正。",
+      "提出恢复动作级自蒸馏的方法，使教师能够更独立地评估动作，从而提升纠正能力。",
+      "该研究对基于轨迹的强化学习训练和复杂推理智能体任务具有改进意义。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

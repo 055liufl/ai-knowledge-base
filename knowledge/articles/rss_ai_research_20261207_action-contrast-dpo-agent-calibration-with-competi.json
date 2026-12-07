@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261207-046",
+  "title": "Action-Contrast DPO: Agent Calibration with Competing Actions",
+  "source_url": "https://arxiv.org/abs/2612.06988",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出Action-Contrast DPO方法，用于解决LLM智能体在工具集成推理中的动作校准问题。智能体在每一步需要决定是直接回答还是调用某个工具，而多个动作在局部看似合理但任务效用不同。现有方法要么基于标量置信度进行路由，要么模仿强教师生成的轨迹，存在校准不足的问题。作者提出对比式直接偏好优化（DPO），通过比较竞争动作来校准智能体决策，覆盖推理、事实、不完整意图和拒绝等条件。该方法有望提升智能体在复杂场景下的决策准确性和鲁棒性，对工具调用和智能体行为优化具有重要参考价值。",
+  "tags": [
+    "Agent",
+    "DPO",
+    "Tool Learning",
+    "Calibration"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:30:43Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "现有动作路由方法依赖标量置信度或教师模仿，难以处理局部合理但效用不同的竞争动作。",
+      "Action-Contrast DPO通过对比竞争动作进行偏好优化，直接校准智能体决策。",
+      "该方法覆盖推理、事实、不完整意图和拒绝等多种条件，提升智能体在复杂场景下的鲁棒性。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

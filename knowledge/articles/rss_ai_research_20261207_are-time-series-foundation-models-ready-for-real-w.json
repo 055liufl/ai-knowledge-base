@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261207-054",
+  "title": "Are Time Series Foundation Models Ready for Real-World Deployment? A Benchmark of Real-World Laws, Paths and Events",
+  "source_url": "https://arxiv.org/abs/2612.07139",
+  "source_platform": "rss_ai_research",
+  "summary": "本文提出了UseCast，一个针对时间序列基础模型（TSFM）的零样本基准测试，旨在评估这些模型在真实世界部署中的可用性。尽管TSFM在现有排行榜上能将每步误差降低到季节性朴素方法的一半（以加权分位数损失WQL衡量），但论文质疑其预测是否真正实用。UseCast从三个预先固定的维度对每个预测进行提问：1）是否遵守数据发布者记录的规律（如“降雨总量不会下降”）；2）其样本路径是否与真实序列一样逼真；3）是否能正确处理事件。该基准强调了当前评估指标与真实世界可用性之间的差距，为TSFM的部署准备提供了更全面的检验标准。",
+  "tags": [
+    "Time Series",
+    "Foundation Models",
+    "Benchmark",
+    "Zero-shot"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:31:01Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "现有排行榜指标（如WQL）可能高估TSFM的实际可用性，需从规律遵守、路径真实性和事件处理等多维度评估。",
+      "UseCast作为零样本基准，预先固定问题类型，避免了针对测试集的过拟合，更贴近真实部署场景。",
+      "时间序列基础模型在遵守领域规律和生成逼真样本路径方面仍面临挑战，需进一步改进。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

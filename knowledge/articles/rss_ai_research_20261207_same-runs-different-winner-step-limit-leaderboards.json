@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261207-031",
+  "title": "Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent",
+  "source_url": "https://arxiv.org/abs/2612.06816",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文指出，当前编码智能体排行榜（如 SWE-bench）在步数限制下比较模型时，采用“完成即得分”的评分方式，并试图通过一次长运行中读取较短限制下的结果来估计模型在更少步数下的表现。然而，智能体在步数耗尽时仍会留下代码，而这些代码往往已经通过隐藏测试。这种评分方式忽略了“未完成但已通过”的情况，可能导致排行榜错误地选出优胜者。研究揭示了步数限制排行榜的潜在偏差，对智能体评估方法的公平性和准确性提出了重要质疑，值得关注。",
+  "tags": [
+    "Agent",
+    "Benchmark",
+    "Evaluation",
+    "SWE-bench"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:30:11Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "步数限制排行榜的完成即得分评分方式忽略了智能体在步数耗尽时留下的已通过代码，导致评估偏差。",
+      "通过一次长运行读取较短限制下的结果来估计模型表现的方法可能不准确，因为未完成的任务可能实际已解决。",
+      "排行榜可能因此错误地选出优胜者，影响对编码智能体能力的判断。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

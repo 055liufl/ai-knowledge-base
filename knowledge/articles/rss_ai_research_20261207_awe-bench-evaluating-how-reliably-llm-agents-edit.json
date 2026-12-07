@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261207-025",
+  "title": "AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights",
+  "source_url": "https://arxiv.org/abs/2612.06726",
+  "source_platform": "rss_ai_research",
+  "summary": "AWE-bench 是一个用于评估 LLM 智能体编辑语言模型权重可靠性的基准测试。现有研究仅通过单次演示证明智能体能够通过编辑权重修复模型，但缺乏对成功率与可信度的系统评估。该基准让编辑型 LLM 通过沙盒化 Python 内核和前向传播工具（无梯度）对 Qwen3.5-0.8B 进行权重编辑，成功标准为编辑至少弥合与参考编辑之间 75% 的差距，并通过任务保留门控。该工作首次将“LLM 智能体直接修改模型权重”这一新兴能力从轶事性演示推进到可量化评估，对模型自我修复、持续学习与安全对齐具有重要意义，值得关注。",
+  "tags": [
+    "LLM Agent",
+    "Benchmark",
+    "Model Editing",
+    "Weight Editing"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:29:58Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "现有工作仅用单次演示证明 LLM 智能体可编辑权重修复模型，但缺乏对成功率和可信度的系统度量。",
+      "AWE-bench 通过沙盒 Python 内核与前向传播工具实现无梯度权重编辑，并以 75% 差距弥合和保留门控作为成功标准。",
+      "该基准将智能体权重编辑从轶事性演示推进为可量化评估，为模型自我修复与持续学习研究提供基础。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

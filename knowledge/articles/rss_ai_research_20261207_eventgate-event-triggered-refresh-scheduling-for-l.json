@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261207-061",
+  "title": "EventGate: Event-Triggered Refresh Scheduling for Live Counter-Strike Round-Win Probability Displays",
+  "source_url": "https://arxiv.org/abs/2612.07298",
+  "source_platform": "rss_ai_research",
+  "summary": "EventGate 是一篇关于实时电竞叠加层（overlay）中回合胜率显示刷新调度的研究。在《反恐精英》（Counter-Strike）直播中，胜率预测模型通常采用“最后观测值结转”（LOCF）规则，即两次模型调用之间保持上一次的预测结果。固定周期轮询要么在平静期浪费算力并产生噪声更新，要么在击杀或下包等关键事件后留下过时的赔率。EventGate 提出一种因果刷新调度器，保持预测器不变，仅在观察到记分板变化时触发更新，并将事件门控与一种统一（uni...）方法结合。该工作值得关注，因为它以极低成本解决了实时预测系统中“何时更新”这一被忽视但影响体验与算力的关键问题，对直播、游戏和实时 AI 应用具有直接实用价值。",
+  "tags": [
+    "实时预测",
+    "事件驱动",
+    "电竞",
+    "调度"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:31:17Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "固定周期轮询在实时胜率显示中存在算力浪费与信息过时之间的根本矛盾。",
+      "事件触发刷新（EventGate）在不改变预测模型的前提下，仅在记分板变化时更新，可同时降低计算开销和减少过时赔率。",
+      "该调度思路可推广到其他需要实时更新但事件稀疏的预测显示场景。"
+    ],
+    "tech_category": "application",
+    "audience": "developer"
+  },
+  "version": 1
+}

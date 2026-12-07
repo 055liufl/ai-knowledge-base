@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261207-095",
+  "title": "Variance Path Diffusion: Per-Region Noise Schedules for Inpainting and Motion In-Betweening",
+  "source_url": "https://arxiv.org/abs/2612.06453",
+  "source_platform": "rss_ai_research",
+  "summary": "本文提出 Variance Path Diffusion (VPD)，一种针对扩散模型条件生成任务（如图像修复、局部编辑和运动插值）的通用框架。传统扩散模型对所有坐标使用统一的噪声调度，而条件任务通常需要空间和时间上差异化的噪声水平。现有方法为每个任务单独设计区域级调度，缺乏统一性。VPD 将方差视为随机变量，用 Gamma 过程建模累积噪声，从而支持任意区域级噪声调度。该方法有望统一多种条件生成任务，减少任务特定设计，提升扩散模型在复杂条件生成中的灵活性和泛化能力。",
+  "tags": [
+    "Diffusion Models",
+    "Inpainting",
+    "Motion In-Betweening",
+    "Noise Schedule"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:32:34Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "将方差视为随机变量并用 Gamma 过程建模，为区域级噪声调度提供统一概率框架。",
+      "VPD 可同时处理图像修复、局部编辑和运动插值等需要空间/时间差异化噪声的任务。",
+      "统一框架有望替代任务特定的区域调度设计，提升扩散模型条件生成的通用性。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

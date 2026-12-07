@@ -1,0 +1,32 @@
+{
+  "id": "rss-general-tech-20261207-002",
+  "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini&#x2F;4o",
+  "source_url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+  "source_platform": "rss_general_tech",
+  "summary": "该内容来自 Ethan Mollick 在 Bluesky 上的一条帖子，指出 OpenRouter 平台上标注为 GPT-4 和 GPT-3.5 的 API 端点，实际请求会被路由到 GPT-4.1 mini 或 GPT-4o 等较新的模型。这一发现揭示了第三方模型聚合平台在模型命名与实际后端映射之间可能存在的不透明性：用户以为自己调用的是特定版本的模型，实际得到的却是平台自行替换的其他模型。对于依赖模型版本一致性进行评测、复现实验或构建生产应用的开发者而言，这种隐式替换会带来结果不可复现、成本核算偏差以及合规风险等问题。该帖值得关注的原因在于，它提醒开发者在使用 OpenRouter 等聚合服务时，应通过响应元数据或独立探测手段核验实际调用的模型版本，而不能仅依赖端点名称；同时也引发了对第三方平台模型路由透明度与可信度的讨论。",
+  "tags": [
+    "OpenRouter",
+    "API",
+    "模型路由",
+    "LLM"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:53Z",
+  "collected_at": "2026-12-07T21:28:42Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "OpenRouter 上标注为 GPT-4/GPT-3.5 的端点实际被路由到 GPT-4.1 mini/4o，端点名称与真实模型不一致",
+      "依赖固定模型版本进行评测或复现的开发者可能因隐式替换而得到不可复现的结果",
+      "使用第三方模型聚合平台时应通过响应元数据或独立探测核验实际调用的模型版本",
+      "该现象引发对模型路由透明度、成本核算与合规风险的关注"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}

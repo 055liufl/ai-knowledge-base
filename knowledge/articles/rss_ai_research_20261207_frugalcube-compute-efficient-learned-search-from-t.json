@@ -1,0 +1,33 @@
+{
+  "id": "rss-ai-research-20261207-060",
+  "title": "FrugalCube: Compute-Efficient Learned Search from the Rubik's Cube to CNOT Synthesis",
+  "source_url": "https://arxiv.org/abs/2612.07292",
+  "source_platform": "rss_ai_research",
+  "summary": "FrugalCube 是一种面向魔方求解的计算高效深度学习方法，旨在解决现有学习型求解器在随机打乱下寻找最优解耗时过长（约十秒以上）的问题。该方法采用仅 390 万参数的小型网络，通过自监督学习从目标状态反向生成随机打乱样本进行训练，并在搜索过程中对每个扩展状态仅执行一次网络评估，从而引导宽束搜索高效探索解空间。该工作将魔方求解与 CNOT 量子电路合成问题相联系，表明所提方法可迁移至量子编译中的门合成任务。其核心价值在于以极低计算开销实现高质量搜索引导，为学习型搜索在组合优化与量子计算交叉领域的应用提供了新思路，尤其适合资源受限场景下的实时求解需求。",
+  "tags": [
+    "learned search",
+    "self-supervised learning",
+    "Rubik's Cube",
+    "CNOT synthesis",
+    "beam search"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:31:15Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "仅需 390 万参数的小型网络即可通过单次评估引导宽束搜索，大幅降低学习型求解器的计算开销。",
+      "自监督学习从目标状态反向生成随机打乱样本，避免了昂贵的最优解标注需求。",
+      "方法从魔方求解迁移至 CNOT 量子电路合成，展示了学习型搜索在量子编译领域的潜力。",
+      "每个扩展状态仅一次网络评估的设计，使搜索效率与求解质量之间取得良好平衡。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

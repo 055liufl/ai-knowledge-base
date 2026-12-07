@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261207-029",
+  "title": "ReLPO: Resolution-Lifted Policy Optimization for RL Post-Training of Autoregressive--Diffusion Language Models",
+  "source_url": "https://arxiv.org/abs/2612.06768",
+  "source_platform": "rss_ai_research",
+  "summary": "ReLPO（Resolution-Lifted Policy Optimization）针对自回归-扩散混合语言模型的强化学习后训练提出新方法。这类混合模型结合了可修正的潜在精炼与不可逆的 token 实现，导致结果信用在两种决策形式间的分配成为难题。作者观察到混合生成天然诱导出一种“原生松弛层级”：每个部分解析状态定义了一个完成纤维，包含所有可能的终止序列。ReLPO 利用这一层级结构，将策略优化提升到分辨率维度，从而更合理地将结果奖励分配给潜在精炼步骤和 token 生成步骤。该工作为混合架构的 RL 微调提供了理论框架和实用算法，有望推动兼具生成质量与效率的新一代语言模型训练。",
+  "tags": [
+    "RL",
+    "Diffusion",
+    "Language Model",
+    "Post-Training"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:30:06Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "混合 AR-扩散模型存在信用分配难题，因为潜在精炼可修正而 token 实现不可逆。",
+      "混合生成过程天然形成松弛层级，每个部分解析状态对应一个完成纤维。",
+      "ReLPO 通过分辨率提升的策略优化，将结果奖励合理分配到不同决策层级。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

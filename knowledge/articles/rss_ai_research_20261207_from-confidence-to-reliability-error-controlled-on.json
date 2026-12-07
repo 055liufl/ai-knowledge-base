@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261207-009",
+  "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+  "source_url": "https://arxiv.org/abs/2612.06384",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文针对在线场景下LLM作为评判者（LLM-as-a-judge）时错误率难以控制的问题，提出了一种名为自适应JEV级联（Adaptive JEV Cascades）的方法。现有选择性评判方法虽能提供统计错误保证，但通常需要部署前的校准数据，这在在线场景中可能不可用；而基于JEV（Judge Error Variance）的级联方法利用模型原生置信度分数减少对校准数据的依赖，却缺乏显式错误控制。本文旨在结合两者优势，在在线环境中实现错误可控的LLM评判。该工作值得关注，因为它解决了LLM评估在实际部署中的关键可靠性问题，为在线LLM评判提供了兼具统计保证与低数据依赖的实用方案，对构建可信的LLM评估系统具有重要参考价值。",
+  "tags": [
+    "LLM-as-a-judge",
+    "Error Control",
+    "Online Evaluation",
+    "Cascades"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:29:24Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "在线LLM评判的核心挑战在于缺乏部署前校准数据时仍能控制错误率。",
+      "JEV级联利用原生置信度分数可减少对校准数据的依赖，但需补充显式错误控制机制。",
+      "自适应JEV级联有望在在线场景中实现统计错误保证与低数据需求的平衡。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

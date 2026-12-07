@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261207-132",
+  "title": "LIMBO: LLM-Guided Interpretable Mechanism-Calibrated Bayesian Optimization",
+  "source_url": "https://arxiv.org/abs/2612.06880",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出 LIMBO（LLM-Guided Interpretable Mechanism-Calibrated Bayesian Optimization），针对现有 LLM 辅助贝叶斯优化方法的关键缺陷：现有方法通常让 LLM 提出候选点、初始化搜索或提供偏好，但很少用观测数据验证或校准 LLM 生成的假设，导致幻觉知识可能损害优化性能。LIMBO 的核心思路是利用 LLM 生成关于黑箱目标函数的可解释机制假设，再通过观测数据对这些假设进行校准，将语义知识转化为可靠的先验或搜索引导。该工作值得关注，因为它把 LLM 的语义推理能力与 BO 的统计严谨性结合起来，试图解决 LLM 幻觉在科学实验设计和超参数优化等昂贵黑箱场景中的风险，为 LLM 与经典优化算法的融合提供了更可信的范式。",
+  "tags": [
+    "Bayesian Optimization",
+    "LLM",
+    "Black-box Optimization",
+    "Hallucination Mitigation"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:34:02Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "现有 LLM 辅助 BO 方法缺乏对 LLM 假设的观测验证，幻觉知识可能降低优化效果",
+      "LIMBO 通过可解释机制假设与观测校准，将 LLM 语义知识转化为可靠先验",
+      "该工作强调 LLM 与经典优化算法结合时需要统计校准而非单纯依赖生成能力",
+      "适用于昂贵黑箱优化场景，如科学实验设计与超参数调优"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261207-020",
+  "title": "MeterPrint: Black-Box LLM Identification via Token-Usage Side Channels",
+  "source_url": "https://arxiv.org/abs/2612.06667",
+  "source_platform": "rss_ai_research",
+  "summary": "MeterPrint 提出了一种通过令牌使用侧信道进行黑盒 LLM 版本识别的方法。随着商业 LLM 访问越来越多地经过转售商和路由层，客户端通常无法确定端点背后实际服务的是哪个 LLM 版本——可能是广告中的版本，也可能被静默替换为更便宜的版本。该工作将这一问题形式化为黑盒 LLM 版本识别：仅通过普通 API 访问，识别端点背后的确切 LLM 版本。MeterPrint 利用令牌使用模式作为侧信道指纹，无需读取模型内部状态或权重。该方法对于 API 消费者验证服务真实性、防止供应商降级替换具有实际意义，同时也为 LLM 供应链透明度和审计提供了新思路。该研究值得关注，因为它揭示了 API 经济中的一个信任盲区，并提供了一种低成本的检测手段。",
+  "tags": [
+    "LLM",
+    "API Security",
+    "Side Channel",
+    "Model Identification"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:29:49Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "商业 LLM API 存在版本替换风险，客户端难以验证端点背后的真实模型版本",
+      "令牌使用模式可作为黑盒指纹，无需访问模型内部即可识别 LLM 版本",
+      "该方法为 LLM 供应链透明度和 API 审计提供了可行的技术手段"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

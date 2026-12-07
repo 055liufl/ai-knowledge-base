@@ -1,0 +1,30 @@
+{
+  "id": "rss-ai-research-20261207-019",
+  "title": "Calibrated Closed-Form Direct Knowledge Editing in Language Models",
+  "source_url": "https://arxiv.org/abs/2612.06650",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出BRaiN，一种无需额外训练即可对语言模型进行知识编辑的方法。它通过每层一次最小二乘求解，在MLP输出投影带上写入或擦除事实关联，并利用单个残差流向量上的短梯度搜索确定目标变化。该方法支持保留选定行为，并能将微调模型的知识以紧凑补丁形式迁移至基座模型。其核心价值在于实现校准的闭式直接知识编辑，避免了传统编辑方法的额外训练开销，为模型知识更新与行为控制提供了高效、可解释的新途径，对模型维护与安全部署具有重要意义。",
+  "tags": [
+    "Knowledge Editing",
+    "Language Models",
+    "Model Calibration"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:29:46Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "BRaiN通过每层一次最小二乘求解实现闭式知识编辑，无需额外训练运行。",
+      "利用单个残差流向量上的短梯度搜索精确控制编辑目标，并保留选定行为。",
+      "支持将微调模型的知识以紧凑补丁形式迁移至基座模型，提升编辑效率与可移植性。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

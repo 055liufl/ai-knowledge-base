@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261207-040",
+  "title": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks",
+  "source_url": "https://arxiv.org/abs/2612.06911",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出了一种名为 Harness Sensitivity Audit (HSA) 的可复用协议，用于审计智能体基准测试中评估框架（harness）的敏感性。当前智能体通常仅通过单一框架下的任务成功率（TSR）来评判，但不同部署中的框架存在差异，某些设置（如是否基于观测数据作答、失败调用是否重试）会显著影响结果。HSA 通过每次只改变一个框架设置（涵盖七大类共19种变化），并同时读取 TSR 与四种行为指标，来量化评估结果对框架配置的依赖程度。这项工作值得关注，因为它揭示了智能体基准测试中一个被忽视的偏差来源：模型性能的度量可能严重依赖于外部脚手架而非模型本身。对于研究者和开发者而言，HSA 提供了一种标准化方法来诊断评估的稳健性，有助于推动更公平、可复现的智能体评测实践，并促使社区在报告结果时明确框架配置。",
+  "tags": [
+    "Agent",
+    "Benchmark",
+    "Evaluation",
+    "Robustness"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:30:30Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "智能体基准测试中单一任务成功率（TSR）受评估框架（harness）配置的显著影响，不同部署间的框架差异可能导致结果不可比。",
+      "HSA 协议通过系统性地改变19种框架设置（分属七类），并联合分析TSR与四种行为指标，提供了量化框架敏感性的可复用方法。",
+      "该审计揭示了评估中一个被忽视的偏差来源：模型性能度量可能更多反映脚手架选择而非模型能力，呼吁社区报告结果时明确框架配置。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

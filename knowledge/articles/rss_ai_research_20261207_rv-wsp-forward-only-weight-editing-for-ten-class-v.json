@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261207-143",
+  "title": "RV-WSP: Forward-Only Weight Editing for Ten-Class Visual Recognition",
+  "source_url": "https://arxiv.org/abs/2612.07010",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出 RV-WSP（Regularized VLM Weight-Space Programming），研究能否仅通过修改视觉-语言模型中负责打分十个类别答案的十行词表权重，来提升模型在十类视觉识别任务上的表现。方法属于监督式、仅前向（forward-only）的权重编辑：利用缓存激活直接拟合这些词表行，无需对整个模型反向传播。其 routed 变体在训练时使用标签监督和仅在训练阶段可用的掩码视图，通过岭回归（ridge）更新完成拟合。该工作值得关注之处在于：它把模型适配问题从传统的微调/提示工程转向极轻量的权重空间编程，只改动极少量参数行，计算与存储开销极低，且避免了反向传播带来的工程复杂度；同时它探索了 VLM 在受限类别识别场景下的高效适配路径，对资源受限部署、快速任务定制以及理解 VLM 内部类别打分机制都具有参考价值。不过其适用范围目前局限于十类小规模识别，泛化性与更大类别空间下的有效性仍需进一步验证。",
+  "tags": [
+    "VLM",
+    "Weight Editing",
+    "Forward-Only",
+    "Visual Recognition"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:34:26Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "仅编辑词表中负责类别打分的少量行即可适配十类视觉识别任务，参数改动极小",
+      "采用仅前向的岭回归拟合缓存激活，无需反向传播，显著降低适配成本",
+      "routed 变体利用训练期掩码视图与标签监督提升编辑效果",
+      "方法目前局限于小类别规模，泛化性与扩展性有待验证"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

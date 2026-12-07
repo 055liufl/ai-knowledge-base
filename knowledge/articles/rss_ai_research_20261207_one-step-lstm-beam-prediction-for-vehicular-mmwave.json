@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261207-033",
+  "title": "One-Step LSTM Beam Prediction for Vehicular mmWave Links Using SUMO Mobility Traces",
+  "source_url": "https://arxiv.org/abs/2612.06838",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究利用LSTM模型预测车载毫米波链路的下一传输波束，以减少重复波束训练带来的空口开销。作者使用SUMO生成车辆轨迹，以1秒间隔采样10个移动观测，并通过32方向几何码本为每个观测标注波束标签，在留出车辆上评估1秒预测性能。该工作值得关注，因为它将深度学习与车辆移动性仿真结合，探索用单步LSTM预测替代传统波束训练，有望降低毫米波车联网的波束管理开销，提升通信效率。",
+  "tags": [
+    "LSTM",
+    "mmWave",
+    "Beam Prediction",
+    "SUMO",
+    "Vehicular Networks"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:30:14Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "利用LSTM从历史移动观测中预测下一传输波束，可减少毫米波车联网中频繁波束训练的开销。",
+      "基于SUMO生成车辆轨迹并用32方向几何码本标注，为波束预测提供了可复现的仿真评估框架。",
+      "在留出车辆上评估1秒预测性能，强调了模型泛化能力对实际部署的重要性。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261207-119",
+  "title": "GRAFT: Graph-Propagated Transduction for Training-Free Cross-Domain Few-Shot Segmentation",
+  "source_url": "https://arxiv.org/abs/2612.06722",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出 GRAFT（Graph-Propagated Transduction），一种无需训练的跨域小样本分割（CD-FSS）方法。作者观察到，自监督 ViT（如 DINOv3）学到的通用特征在域偏移下并非均匀退化：跨图像对应能力（需协调两个分布）受域差距影响较大，而单图像内部一致性受影响较小。GRAFT 利用图传播机制，将支持样本的标签信息通过特征图上的图结构传播到查询图像，从而在无需微调的情况下实现跨域分割。该方法为利用预训练视觉基础模型进行下游任务提供了新思路，避免了昂贵的域适应训练，对少样本学习和域泛化研究具有参考价值。",
+  "tags": [
+    "Few-Shot Segmentation",
+    "Cross-Domain",
+    "Vision Transformer",
+    "Training-Free",
+    "Graph Propagation"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:33:32Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "域偏移对自监督 ViT 特征的影响不均匀：跨图像对应能力受损更严重，而单图像内部一致性相对鲁棒。",
+      "通过图传播在特征空间进行直推式（transductive）推理，无需训练即可实现跨域小样本分割。",
+      "该方法为预训练视觉模型的无训练下游适配提供了新范式，降低了域适应成本。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

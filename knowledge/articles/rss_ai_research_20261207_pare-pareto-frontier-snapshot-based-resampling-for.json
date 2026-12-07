@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261207-053",
+  "title": "PaRe: Pareto Frontier Snapshot-Based Resampling for Efficient Agent RL",
+  "source_url": "https://arxiv.org/abs/2612.07066",
+  "source_platform": "rss_ai_research",
+  "summary": "PaRe 提出了一种面向长程、多轮工具调用智能体的强化学习训练方法，核心思路是利用帕累托前沿快照进行重采样（Pareto Frontier Snapshot-Based Resampling），以降低训练中的推理与工具执行成本。该研究的出发点是：在智能体轨迹中，并非所有中间步骤对最终轨迹质量的影响都相同，若在整个轨迹上均匀分配 rollout 计算资源，就会把大量算力浪费在那些对提升智能体能力帮助有限的步骤上。PaRe 通过识别并聚焦于更具影响力的关键步骤来重新分配采样预算，从而在保持训练效果的同时显著降低计算开销。这项工作值得关注的原因在于：智能体 RL 的训练成本（尤其是多轮工具调用的推理与执行开销）是当前 Agent 落地的主要瓶颈之一，而 PaRe 从采样效率这一角度切入，提供了一种不依赖增加算力、而是优化算力分配的实用思路，对构建高效、可扩展的工具使用型智能体具有直接的工程与研究价值。",
+  "tags": [
+    "Agent",
+    "RL",
+    "Efficient Training",
+    "Tool Use"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:30:58Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "长程多轮工具调用智能体的 RL 训练中，推理与工具执行成本是主要瓶颈，均匀分配 rollout 算力会造成大量浪费。",
+      "轨迹中不同中间步骤对最终质量的影响差异显著，应优先将采样资源投向更具影响力的关键步骤。",
+      "基于帕累托前沿快照的重采样策略可在不增加算力的前提下提升训练效率，为 Agent RL 的算力优化提供了新视角。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

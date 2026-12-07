@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261207-085",
+  "title": "Beyond Query Resampling: Reference-Pool Intervals for System Differences under LLM Relevance Judgments",
+  "source_url": "https://arxiv.org/abs/2612.07802",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文针对检索评估中仅对查询进行重采样（query resampling）的区间估计方法的局限性展开研究。传统方法固定LLM相关性判断器，仅测量面板内精度，忽略了判断器本身的不确定性。作者提出一种“参考池区间”（Reference-Pool Interval）方法，同时重采样查询并从独立于测试面板的参考池中抽取判断器层，从而估计在给定判断器池下的系统差异。实验基于TREC DL的33个LLMJudge运行（来自7个团队），目标是在更全面的不确定性框架下比较检索系统。该工作值得关注，因为它揭示了现有LLM评估中忽略判断器变异性的风险，并提供了一种更稳健的统计推断工具，对检索评估和LLM作为评判者的可靠性研究具有方法论意义。",
+  "tags": [
+    "LLM Evaluation",
+    "Retrieval Evaluation",
+    "Statistical Inference",
+    "LLM-as-a-Judge"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:32:08Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "仅重采样查询的区间估计固定了LLM判断器，只测量面板内精度，低估了系统比较的不确定性。",
+      "参考池区间同时重采样查询和判断器层，能够估计在给定判断器池下的系统差异，更全面地反映不确定性。",
+      "利用TREC DL中33个LLMJudge运行（7个团队）构建参考池，为评估LLM判断器变异性提供了实证基础。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

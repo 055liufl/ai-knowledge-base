@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261207-034",
+  "title": "Predictive SaTE: Predicting Link Survival for Traffic Engineering in Dynamic LEO Satellite Networks",
+  "source_url": "https://arxiv.org/abs/2612.06844",
+  "source_platform": "rss_ai_research",
+  "summary": "Predictive SaTE 是一篇关于低地球轨道（LEO）卫星网络流量工程的学术论文。该研究针对 LEO 网络中拓扑信息快速变化导致路由决策过时的问题，提出了一种链路生存性过滤器。其核心思想是在每个拓扑快照 G_t 中，预测每条星间链路在下一个快照 G_{t+1} 中是否仍然可用，并在生成候选路径之前移除健康度低的边。该方法的关键设计是保持现有流量工程求解器不变，从而将预测效果与求解器本身解耦，便于独立评估预测模块的贡献。该工作值得关注的原因在于：LEO 星座（如 Starlink、OneWeb）规模庞大且拓扑高度动态，传统基于静态快照的流量工程容易因链路中断而产生无效路由；通过引入链路生存性预测，可以在不修改求解器的前提下提升路由的鲁棒性和有效性，对卫星网络运维和星上路由优化具有实际参考价值。",
+  "tags": [
+    "LEO Satellite Networks",
+    "Traffic Engineering",
+    "Link Prediction",
+    "Network Routing"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:30:16Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "LEO 流量工程中拓扑快照的时效性问题会导致路由决策失效，链路生存性预测可在路径生成前过滤低健康度边。",
+      "将预测模块与流量工程求解器解耦，能够独立评估预测对路由性能的贡献，便于集成到现有系统。",
+      "基于相邻快照的链路可用性预测为动态卫星网络提供了一种轻量级的鲁棒性增强手段。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

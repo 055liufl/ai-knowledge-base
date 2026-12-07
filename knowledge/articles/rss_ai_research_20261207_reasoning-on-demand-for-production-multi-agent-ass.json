@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261207-037",
+  "title": "Reasoning on Demand for Production Multi-Agent Assistants",
+  "source_url": "https://arxiv.org/abs/2612.06883",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究生产级多智能体助手在任务执行中如何决定下一个行动智能体的问题。作者对比了两种策略：持续推理（ReAct）在每一步都用LLM做决策，灵活但成本高；前置规划只在开始时做一次决策，成本低但无法根据运行时观察调整。论文以程序化广告领域的已部署助手为案例，其专家智能体负责检索活动数据、基于文档回答问题和提出变更建议。核心贡献在于提出“按需推理”的折中方案，根据任务不确定性动态决定何时调用LLM推理，从而在保持灵活性的同时显著降低推理开销。该工作值得关注，因为它直面多智能体系统落地中的成本与效果平衡难题，为生产环境中的Agent编排提供了可操作的工程范式，对构建高性价比、可扩展的智能体助手具有直接参考价值。",
+  "tags": [
+    "Multi-Agent",
+    "ReAct",
+    "Agent Orchestration",
+    "LLM Cost Optimization"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:30:25Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "持续推理（ReAct）与前置规划存在灵活性-成本的根本权衡，生产系统需要动态折中策略",
+      "按需推理根据运行时不确定性决定是否调用LLM，可在不牺牲任务成功率的前提下降低推理成本",
+      "程序化广告等真实业务场景为多智能体编排研究提供了可验证的落地案例"
+    ],
+    "tech_category": "application",
+    "audience": "developer"
+  },
+  "version": 1
+}

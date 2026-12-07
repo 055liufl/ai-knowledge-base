@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261207-105",
+  "title": "Embedding Initialization from Pre-trained Language Models: Procrustes-Aligned Embeddings for Improved Training",
+  "source_url": "https://arxiv.org/abs/2612.06578",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出了一种基于Procrustes对齐的嵌入初始化方法，旨在利用预训练语言模型（如LLM）中已有的嵌入参数来初始化新架构模型的嵌入层，从而降低预训练成本并加速收敛。传统上，预训练模型的参数多用于微调，而很少用于新设计的预训练，因为架构差异导致参数不兼容。作者通过Procrustes分析将预训练嵌入空间与目标模型嵌入空间进行对齐，实现参数迁移。该方法在保持语义结构的同时，使新模型从更优的起点开始训练，可能显著减少训练时间和计算资源。该工作为预训练模型参数复用提供了新思路，尤其适用于资源受限场景下的模型开发，具有较高的实用价值和创新性。",
+  "tags": [
+    "Embedding",
+    "Pre-training",
+    "Transfer Learning",
+    "LLM"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:32:58Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "Procrustes对齐可实现跨架构的嵌入空间映射，使预训练嵌入参数有效迁移至新模型。",
+      "利用预训练嵌入初始化可加速新模型预训练收敛，降低训练成本。",
+      "该方法为预训练参数复用提供了新途径，超越了传统的微调范式。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

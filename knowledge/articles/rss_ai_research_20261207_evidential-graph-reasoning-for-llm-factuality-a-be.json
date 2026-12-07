@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261207-097",
+  "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
+  "source_url": "https://arxiv.org/abs/2612.06456",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文针对检索增强生成（RAG）在事实核查中的可解释性与可靠性问题，提出了一种基于证据图推理的新框架。传统 RAG 将检索到的外部证据直接融入模型生成过程，导致每个事实对最终判断的影响无法被单独表示，且即便证据薄弱或相互冲突，模型仍会输出结论。作者将证据结构化为由原子事实构成的知识图谱，并引入信念函数（Belief Function）融合机制，显式建模每条检索三元组对最终裁决的贡献度。该方法旨在让事实核查过程具备可追溯性和不确定性量化能力，从而在证据不足或矛盾时给出更审慎的判断。该工作值得关注，因为它将证据理论、图推理与 RAG 结合，为提升 LLM 事实性与可信度提供了新思路，对构建可靠的事实核查系统和减少幻觉具有实际意义。",
+  "tags": [
+    "RAG",
+    "Knowledge Graph",
+    "Factuality",
+    "Belief Function",
+    "Claim Verification"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:32:38Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "将检索证据结构化为原子事实知识图谱，使每条事实对裁决的贡献可被单独追踪",
+      "引入信念函数融合机制显式建模证据的不确定性与冲突，避免在弱证据下强行输出结论",
+      "为 RAG 事实核查提供了可解释性和不确定性量化的新路径，有助于减少幻觉"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

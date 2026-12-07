@@ -1,0 +1,30 @@
+{
+  "id": "rss-ai-research-20261207-136",
+  "title": "RSR-Edit: Suppressing Contextual Knowledge Rollback via Stage-Specific Refinement",
+  "source_url": "https://arxiv.org/abs/2612.06917",
+  "source_platform": "rss_ai_research",
+  "summary": "RSR-Edit 是一篇针对大语言模型知识编辑中「上下文知识回滚」问题的研究。知识编辑旨在不重新训练的情况下更新模型中的特定事实关联，但在实际部署中，提示词可能包含提及过时事实的上下文，此时已编辑的模型可能无视编辑结果、回退到原始答案，即上下文知识回滚现象。现有工作虽已识别出与回滚相关的组件或对上下文表示进行正则化，但本文提出通过阶段特定的精炼（Stage-Specific Refinement）来抑制该问题。该研究值得关注，因为知识编辑的可靠性直接决定其在真实场景中的可用性，而回滚现象是当前编辑方法落地的主要障碍之一，本文为提升编辑鲁棒性提供了新的思路。",
+  "tags": [
+    "Knowledge Editing",
+    "LLM",
+    "Robustness"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:34:12Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "上下文知识回滚是指已编辑模型在含过时事实的上下文中回退到原始答案，是知识编辑落地的关键障碍",
+      "现有方法通过识别回滚相关组件或正则化上下文表示来缓解，但仍存在局限",
+      "本文提出阶段特定的精炼策略来抑制回滚，提升编辑在真实上下文中的鲁棒性"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

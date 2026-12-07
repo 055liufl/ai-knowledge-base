@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261207-076",
+  "title": "Learning an Independent Repair Agent from Counterfactual Rollouts",
+  "source_url": "https://arxiv.org/abs/2612.07560",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出将错误纠正从任务执行中解耦，训练一个独立的修复智能体（Repair Agent）来处理长程语言模型智能体中的级联错误。现有方法要么重新训练执行器以改进决策，将任务求解与错误纠正耦合；要么使用辅助批评器和验证器引导决策，但实际修复仍由同一执行器完成。作者主张错误纠正应被视为独立能力，并利用反事实回滚（counterfactual rollouts）学习修复策略：在轨迹出现偏差时，生成反事实分支来训练修复智能体识别并纠正错误，而不影响主执行器。该工作为提升长程智能体鲁棒性提供了新范式，值得关注。",
+  "tags": [
+    "Agent",
+    "LLM",
+    "Error Correction",
+    "Counterfactual Learning"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:31:48Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "将错误纠正与任务执行解耦，训练独立修复智能体，避免重新训练执行器带来的耦合问题",
+      "利用反事实回滚生成修复训练数据，使修复智能体学习从偏差轨迹中恢复",
+      "为长程语言模型智能体的级联错误提供了一种模块化、可复用的修复方案"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

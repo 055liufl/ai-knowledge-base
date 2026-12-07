@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261207-070",
+  "title": "Jev-Medical: Evaluating a System-One Model on Medical Multiple-Choice Questions",
+  "source_url": "https://arxiv.org/abs/2612.07479",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文评估了 Jev-Medical 系统在医学多项选择题上的表现，使用 MedMCQA（印度医学入学考试）、MedQA（美国和中国大陆医师资格考试题）以及 GAPS-NSCLC-preview（基于指南的临床场景）三个基准进行测试。结果显示，Jev 在三套考试题集上的准确率达到 84.9%–90.2%，且重新排列选项顺序对准确率影响很小，表明模型对选项位置不敏感、判断较为稳健。该工作值得关注之处在于：医学决策本质上是在多个看似合理的行动方案之间做比较，而多项选择题恰好模拟了这种“比较式推理”场景；同时，选项重排不变性是衡量模型是否真正理解医学知识、而非依赖位置捷径的重要指标。不过，摘要信息较为有限，未披露模型架构、训练数据、与基线模型的对比以及错误类型分析，因此其技术贡献和创新程度尚需结合全文进一步判断。",
+  "tags": [
+    "Medical AI",
+    "Benchmark",
+    "LLM Evaluation",
+    "Clinical Reasoning"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:31:37Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "Jev 在 MedMCQA、MedQA 和 GAPS-NSCLC-preview 三个医学基准上取得 84.9%–90.2% 的准确率，覆盖印度、美国、中国考试及指南临床场景。",
+      "答案选项重排对准确率影响很小，说明模型判断不依赖选项位置，稳健性较好。",
+      "医学决策的核心是在多个合理方案间比较，多项选择题评估与这一实际需求高度契合。",
+      "摘要未披露模型架构、基线对比和错误分析，技术贡献的深度有待全文验证。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

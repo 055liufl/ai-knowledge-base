@@ -1,0 +1,33 @@
+{
+  "id": "rss-ai-research-20261207-091",
+  "title": "BitECG: Ultra-Compact 1.58-bit Ternary Neural Networks for Real-Time Edge ECG Biometrics",
+  "source_url": "https://arxiv.org/abs/2612.06337",
+  "source_platform": "rss_ai_research",
+  "summary": "BitECG 提出了一种面向边缘设备的超紧凑 1.58-bit 三值（ternary）一维卷积神经网络，用于实时心电（ECG）生物特征识别。传统深度学习 ECG 生物识别模型虽然精度高，但其内存占用和能耗难以满足边缘硬件的部署需求。该工作从零开始训练网络，采用量化感知训练（QAT）和边缘保持的信号精化技术，将权重压缩至 1.58-bit 三值表示，从而大幅降低模型体积与计算开销。为客观评估硬件可行性，作者在单线程 CPU 基准上进行测试，避免加速器带来的偏差，从而更真实地反映边缘场景下的性能表现。该研究的价值在于将极低比特量化技术引入生理信号生物识别领域，在保证识别精度的同时显著降低资源需求，为可穿戴设备、嵌入式医疗监测等资源受限场景下的实时身份认证提供了可行路径，也展示了三值网络在非视觉时序信号任务上的潜力。",
+  "tags": [
+    "ECG Biometrics",
+    "Quantization",
+    "Edge Computing",
+    "Ternary Neural Network",
+    "TinyML"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:32:25Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "1.58-bit 三值量化可将 ECG 生物识别模型压缩至超紧凑规模，显著降低边缘设备的内存与能耗需求",
+      "量化感知训练配合边缘保持的信号精化，是在极低比特下维持识别精度的关键",
+      "采用单线程 CPU 基准评估硬件可行性，避免加速器偏差，更贴近真实边缘部署条件",
+      "该工作拓展了三值网络在非视觉时序生理信号任务上的应用边界"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

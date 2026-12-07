@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261207-074",
+  "title": "InterLat: Editable and Composable Reasoning Workspaces with Dependency-Driven Local Re-execution",
+  "source_url": "https://arxiv.org/abs/2612.07510",
+  "source_platform": "rss_ai_research",
+  "summary": "InterLat 提出了一种可编辑、可组合的推理工作区，旨在解决编辑已完成推理状态的难题。传统压缩推理轨迹缺乏可寻址字段，任何修改都需重新生成或导致值过期。InterLat 将推理表示为可编辑的节点级工作区 W=(G,Z)，其中依赖图绑定变量身份和计算顺序，每个节点存储显式值。编辑时仅重新执行被编辑节点的后代节点，实现依赖驱动的局部重执行。值通过校准的数字读出从规范化文本中获取。该工作值得关注，因为它将推理过程从不可变的黑盒轨迹转变为结构化、可编辑的工作区，有望提升 LLM 推理的透明性、可调试性和迭代效率，对复杂推理任务和智能体工作流具有潜在影响。",
+  "tags": [
+    "Reasoning",
+    "LLM",
+    "Dependency Graph",
+    "Workspace"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:31:45Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "将推理轨迹建模为节点级依赖图，使推理状态可寻址、可编辑。",
+      "编辑操作仅触发后代节点的局部重执行，避免全量重新生成，提升效率。",
+      "通过校准的数字读出从规范化文本中提取值，保证节点值的可靠性。",
+      "该工作为 LLM 推理的可解释性和交互式调试提供了新范式。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

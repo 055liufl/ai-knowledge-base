@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261207-128",
+  "title": "SMVP: Multi-View Visual Token Pruning for Accelerating Vision-Language Spatial Understanding",
+  "source_url": "https://arxiv.org/abs/2612.06846",
+  "source_platform": "rss_ai_research",
+  "summary": "SMVP 提出了一种面向多视角视觉语言空间理解任务的多视角视觉 token 剪枝方法。多模态大语言模型（MLLM）在处理多视角 3D 空间理解时会产生大量视觉 token，带来显著计算开销。现有视觉 token 剪枝方法主要针对单视角场景设计，直接迁移到多视角输入会面临两个挑战：一是忽略了对 MLLM 构建空间理解至关重要的空间支撑 token（spatial-support tokens），二是跨视角信息交互未被有效建模。SMVP 针对这些问题设计了多视角剪枝策略，在保留关键空间支撑 token 的同时减少冗余视觉 token，从而加速多视角空间理解推理。该工作值得关注，因为它填补了多视角视觉 token 剪枝的空白，对推动 MLLM 在 3D 空间理解、具身智能等场景的高效部署具有实用价值。",
+  "tags": [
+    "MLLM",
+    "Token Pruning",
+    "Multi-View",
+    "3D Spatial Understanding"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:33:52Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "现有视觉 token 剪枝方法面向单视角设计，直接用于多视角输入会丢失对空间理解至关重要的支撑 token",
+      "多视角场景下跨视角信息交互需要被显式建模，否则剪枝会破坏 3D 空间推理能力",
+      "SMVP 通过保留空间支撑 token 并建模跨视角关系，在减少 token 数量的同时维持空间理解性能"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261207-110",
+  "title": "Efficient Latent Planning with Pretrained Encoders",
+  "source_url": "https://arxiv.org/abs/2612.06637",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出Frozen Eyes框架，旨在解决基于冻结视觉编码器的世界模型在动作搜索中因传播密集patch特征而导致的计算瓶颈。其核心思路是将冻结的视觉特征压缩为单一的192维状态表示，从而支持快速的潜在规划。具体而言，框架在无奖励的交互数据上联合训练任务特定的适配器和动作条件预测器，同时保持视觉编码器冻结。这一方法显著降低了想象轨迹中的计算开销，使基于世界模型的规划更加高效。该工作值得关注，因为它为世界模型的实际部署提供了一种轻量级、可扩展的解决方案，有望推动基于模型的强化学习在复杂视觉环境中的应用。",
+  "tags": [
+    "World Model",
+    "Latent Planning",
+    "Model-Based RL",
+    "Visual Encoder"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:33:10Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "将冻结视觉编码器的密集patch特征压缩为192维状态，大幅降低动作搜索的计算成本。",
+      "通过联合训练任务适配器和动作条件预测器，在无奖励数据上实现高效潜在规划。",
+      "保持视觉编码器冻结，避免了对大规模视觉数据的重新训练，提升了方法的通用性和实用性。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

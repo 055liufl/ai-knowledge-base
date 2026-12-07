@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261207-089",
+  "title": "Level of Detail Attention: Allocating Resolution Instead of Sparsity",
+  "source_url": "https://arxiv.org/abs/2612.06330",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出 Level of Detail (LoD) Attention，一种无需训练的稠密 softmax 注意力近似方法。现有稀疏注意力方法通常只关注部分 key，直接丢弃其余 key，这会放大已有错误，并将被忽略的集合完全排除在 softmax 归一化之外。LoD Attention 的核心思想是“分配分辨率而非稀疏性”：对不重要的 key 和 value 以降低的分辨率表示，而不是直接丢弃，从而保留它们在 softmax 归一化中的贡献。该方法面向语言推理场景，无需修改预训练模型即可使用，属于对现有注意力机制效率优化思路的重新思考，对长上下文推理和高效 Transformer 部署具有潜在价值。",
+  "tags": [
+    "Attention",
+    "Sparse Attention",
+    "Transformer",
+    "Inference"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:32:19Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "稀疏注意力丢弃 key 会放大错误并破坏 softmax 归一化的完整性",
+      "LoD Attention 用降低分辨率替代直接丢弃，保留被忽略 key 的归一化贡献",
+      "方法无需训练、无需修改预训练模型，可直接用于语言推理",
+      "将注意力效率问题重新表述为分辨率分配问题，而非稀疏选择问题"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

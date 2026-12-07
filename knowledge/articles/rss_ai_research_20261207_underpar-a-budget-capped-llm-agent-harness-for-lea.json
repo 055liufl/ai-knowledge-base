@@ -1,0 +1,33 @@
+{
+  "id": "rss-ai-research-20261207-088",
+  "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+  "source_url": "https://arxiv.org/abs/2612.07926",
+  "source_platform": "rss_ai_research",
+  "summary": "UnderPar 是 Lean Refactor Arena 闭源赛道的参赛系统，旨在自动缩短 Lean 4 证明并降低其 elaboration 成本，同时保持命题不变，且每个问题的模型预算限制在 OpenRouter 标价 3 美元以内。系统使用三个基于 Claude Opus 5.5 的智能体提出补丁，补丁必须能在所有列出的工具链上编译并通过本地评分提升验证。其核心设计包括“增量对话”（delta conversation）机制，在有限预算下高效利用上下文。该工作值得关注，因为它展示了在严格成本约束下，利用 LLM 智能体进行形式化数学证明优化的可行方案，对自动化定理证明、代码重构和预算感知的智能体系统设计具有参考价值。",
+  "tags": [
+    "LLM",
+    "Agent",
+    "Lean",
+    "Formal Verification",
+    "Proof Optimization"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:32:16Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "在严格预算约束（每问题3美元）下，多智能体协作仍可有效优化 Lean 4 证明。",
+      "增量对话机制有助于在有限上下文和成本内维持智能体的推理连贯性。",
+      "补丁必须通过多工具链编译和本地评分提升的双重验证，确保优化结果可靠。",
+      "该工作为 LLM 在形式化数学领域的成本感知应用提供了实践范例。"
+    ],
+    "tech_category": "application",
+    "audience": "researcher"
+  },
+  "version": 1
+}

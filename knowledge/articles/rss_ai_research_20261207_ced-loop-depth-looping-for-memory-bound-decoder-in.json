@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261207-048",
+  "title": "CED-Loop: Depth Looping for Memory-Bound Decoder Inference",
+  "source_url": "https://arxiv.org/abs/2612.07005",
+  "source_platform": "rss_ai_research",
+  "summary": "本文提出 CED-Loop，针对长上下文智能体推理中预填充-解码（PD）分离架构下的内存瓶颈问题。CED 架构通过将模型拆分为编码器和解码器并复用全局 KV 缓存，将预填充计算减半，但引入了带宽受限的预填充尾部——为极少量 token 读取全部模型权重。同时，循环 Transformer 虽能减少参数存储，却存在其他权衡。CED-Loop 的核心思路是在解码阶段引入深度循环（depth looping），让解码器在内存受限场景下重复利用已加载的权重进行多轮计算，从而在不增加权重读取带宽的前提下提升有效计算密度。该工作对于长上下文智能体推理的部署效率具有实际意义，尤其适用于内存带宽成为主要瓶颈的推理场景，为 PD 分离架构的进一步优化提供了新方向。",
+  "tags": [
+    "LLM Inference",
+    "Memory-Bound Decoding",
+    "PD Disaggregation",
+    "Loop Transformer"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:30:47Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "CED 架构通过编码器-解码器拆分与全局 KV 缓存复用将预填充计算减半，但引入了为少量 token 读取全部权重的带宽受限尾部问题",
+      "深度循环（depth looping）可在解码阶段复用已加载权重进行多轮计算，提升内存受限场景下的有效计算密度",
+      "该工作为长上下文智能体推理的 PD 分离部署提供了新的优化维度，兼顾预填充效率与解码带宽利用率"
+    ],
+    "tech_category": "infra",
+    "audience": "researcher"
+  },
+  "version": 1
+}

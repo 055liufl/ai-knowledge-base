@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261207-118",
+  "title": "Rethinking Text-First Pretraining for Audio Language Models",
+  "source_url": "https://arxiv.org/abs/2612.06721",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文探讨了在将语言模型从文本扩展到音频时，如何分配固定的预训练预算。大型音频语言模型（LALMs）通常采用“文本优先”策略：先训练纯文本语言模型，再通过持续预训练加入音频 token。这种策略能复用强大的语言骨干，但也会在模型开始联合训练前，将部分总训练预算消耗在纯文本目标上。论文对文本优先预训练策略进行了重新思考，分析了预算分配对最终音频语言模型性能的影响，并可能提出了更优的预算分配方案或替代策略。该研究对于构建高效、高性能的音频语言模型具有指导意义，值得关注。",
+  "tags": [
+    "Audio Language Model",
+    "Pretraining",
+    "Multimodal",
+    "Training Budget"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:33:29Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "文本优先预训练策略在扩展至音频时存在预算分配权衡，需重新审视其有效性。",
+      "固定预训练预算下，纯文本预训练阶段可能挤占音频联合训练的资源。",
+      "研究为音频语言模型的预训练策略提供了预算分配的新视角。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

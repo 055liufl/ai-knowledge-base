@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261207-098",
+  "title": "Bridging the Training-Inference Gap in Steady-State Solar Wind Neural Surrogates",
+  "source_url": "https://arxiv.org/abs/2612.06461",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究太阳风稳态径向速度预测的机器学习代理模型，针对自回归模型在推理时误差累积的问题，提出使用push-forward训练方法。模型基于球面傅里叶神经算子（SFNO），将太阳风从30个太阳半径传播至约1天文单位。传统自回归模型在训练时使用真实数据作为输入，但推理时使用自身预测作为后续输入，导致训练-推理差距。push-forward训练通过让模型在训练过程中接触自身预测分布，缓解误差累积。该工作属于科学机器学习与神经算子交叉领域，对空间天气预报和物理模拟加速具有潜在价值，值得关注其如何桥接训练与推理差距。",
+  "tags": [
+    "Neural Operator",
+    "Autoregressive Model",
+    "Scientific ML",
+    "Solar Wind"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:32:41Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "自回归神经代理模型在推理时因预测作为输入导致误差累积，push-forward训练可缓解训练-推理差距。",
+      "球面傅里叶神经算子（SFNO）适用于球面几何的太阳风稳态传播建模。",
+      "该研究为科学模拟中的自回归代理模型提供了一种训练策略参考。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

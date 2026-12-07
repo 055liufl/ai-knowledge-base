@@ -1,0 +1,33 @@
+{
+  "id": "rss-ai-research-20261207-126",
+  "title": "Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated CUDA Kernels",
+  "source_url": "https://arxiv.org/abs/2612.06798",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文首次大规模实证研究了LLM生成的CUDA内核在内存和线程安全方面的隐患。尽管基于LLM的编码智能体能在几分钟内写出GPU内核，且智能体优化循环和基准排行榜仅通过少量测试就接受这些内核，但测试通过并不代表内存或线程安全。研究覆盖八个前沿和开放权重模型、两个公开基准、一个生产级智能体框架以及智能体优化循环，揭示了正确性测试与安全性之间的显著差距。这项工作值得关注，因为它指出了当前LLM生成GPU代码评估体系的盲点，对依赖自动生成内核的开发者、研究者以及基准设计者具有重要警示意义，并可能推动更严格的安全验证标准。",
+  "tags": [
+    "LLM",
+    "CUDA",
+    "GPU",
+    "代码安全",
+    "基准测试"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:33:48Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "LLM生成的CUDA内核即使通过现有测试，仍可能存在内存和线程安全违规，测试通过不等于安全。",
+      "当前智能体优化循环和基准排行榜的评估标准过于宽松，忽视了安全性验证。",
+      "该研究覆盖多个前沿模型和实际框架，表明安全问题具有普遍性，而非个别模型缺陷。",
+      "需要为LLM生成的GPU代码建立更严格的安全测试和验证流程。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

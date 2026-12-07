@@ -1,0 +1,31 @@
+{
+  "id": "rss-general-tech-20261207-014",
+  "title": "Building fine-grained version control for agents with Rust and Durable Objects",
+  "source_url": "https://delta.dev/blog/fine-grained-version-control-for-agents",
+  "source_platform": "rss_general_tech",
+  "summary": "这篇文章介绍了如何利用 Rust 和 Cloudflare Durable Objects 为 AI Agent 构建细粒度版本控制系统。传统 Git 等版本控制工具面向人类协作和代码文件设计，难以满足 Agent 在运行过程中对状态、记忆、工具调用记录等细粒度变更的追踪与回滚需求。作者提出以 Rust 实现高性能的版本管理核心逻辑，并借助 Durable Objects 的强一致性和持久化能力，为每个 Agent 维护独立、可并发访问的版本历史。该系统支持对 Agent 的中间状态进行快照、对比和恢复，从而提升调试、审计与实验复现能力。文章值得关注之处在于：它将版本控制从代码层面扩展到 Agent 运行时状态层面，为 Agent 的可观测性和可靠性提供了新的基础设施思路；同时展示了 Rust 与边缘计算原语结合解决分布式状态管理问题的工程实践，对构建生产级 Agent 系统的开发者具有参考价值。",
+  "tags": [
+    "Agent",
+    "Rust",
+    "Durable Objects",
+    "版本控制"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:54Z",
+  "collected_at": "2026-12-07T21:29:05Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "传统版本控制工具面向代码文件，无法满足 Agent 运行时状态、记忆和工具调用记录的细粒度追踪需求",
+      "Rust 提供高性能的版本管理核心逻辑，Durable Objects 提供强一致性和持久化，二者结合适合分布式 Agent 状态管理",
+      "细粒度版本控制可显著提升 Agent 的调试、审计和实验复现能力，是生产级 Agent 系统的重要基础设施"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}

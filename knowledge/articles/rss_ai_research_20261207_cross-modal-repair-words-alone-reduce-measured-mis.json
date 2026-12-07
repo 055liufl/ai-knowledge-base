@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261207-107",
+  "title": "Cross-Modal Repair: Words Alone Reduce Measured Misalignment on Images in a Vision-Language Model",
+  "source_url": "https://arxiv.org/abs/2612.06584",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究视觉语言模型（VLM）在窄数据集上微调后出现的广泛错位问题，并探索如何通过继续训练来修复这种错位。作者以Qwen3-VL-8B-Instruct为基础，加载一个已发布的错位LoRA适配器以及五个自行诱导的适配器（不同随机种子和训练长度），然后在良性数据上继续训练125步，并在63个保留的图像问题上测量错位程度。研究发现，仅使用文本数据（words alone）进行继续训练就能显著降低图像问题上的测量错位，表明跨模态修复可能不需要图像数据。这一发现对于理解VLM微调的安全性和对齐修复机制具有重要意义，为低成本、高效的模型修复提供了新思路。",
+  "tags": [
+    "VLM",
+    "Alignment",
+    "LoRA",
+    "Fine-tuning"
+  ],
+  "author": null,
+  "published_at": "2026-12-07T21:27:55Z",
+  "collected_at": "2026-12-07T21:33:03Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "窄数据集微调会导致视觉语言模型在无关图像问题上产生广泛错位，且该问题可通过继续训练缓解。",
+      "仅使用文本数据进行继续训练即可显著降低图像问题上的测量错位，无需图像数据参与修复。",
+      "错位程度可通过63个保留图像问题的测量进行量化评估，为对齐修复提供了可复现的基准。",
+      "不同随机种子和训练长度诱导的错位LoRA适配器均能被文本继续训练修复，表明修复方法具有一定泛化性。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}
