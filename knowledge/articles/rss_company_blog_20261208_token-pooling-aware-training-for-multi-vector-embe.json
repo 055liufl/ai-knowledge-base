@@ -1,0 +1,31 @@
+{
+  "id": "rss-company-blog-20261208-013",
+  "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
+  "source_url": "https://huggingface.co/blog/token-pooling",
+  "source_platform": "rss_company_blog",
+  "summary": "本文介绍了针对多向量嵌入模型的 Token Pooling-Aware Training 方法。多向量嵌入模型（如 ColBERT）通过为每个 token 生成向量来实现细粒度检索，但存储和计算开销巨大。Token Pooling 通过合并相似 token 的向量来减少向量数量，从而提升效率。然而，传统的池化操作在训练后应用，会导致训练与推理不匹配，损害模型性能。本文提出在训练过程中引入池化感知（Pooling-Aware Training），让模型在训练时模拟池化操作，从而学习到更鲁棒的表示。该方法在 Hugging Face 博客中详细阐述，包括实现细节和实验效果，展示了在保持检索质量的同时显著降低存储和计算成本。对于从事检索增强生成（RAG）和向量数据库的开发者而言，这是一种提升多向量模型实用性的重要技术，值得关注。",
+  "tags": [
+    "Embedding",
+    "Retrieval",
+    "RAG",
+    "Model Training"
+  ],
+  "author": null,
+  "published_at": "2026-12-08T20:03:28Z",
+  "collected_at": "2026-12-08T20:05:17Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "Token Pooling 可大幅减少多向量嵌入模型的存储和计算开销，但训练后池化会导致性能下降。",
+      "池化感知训练在训练过程中模拟池化操作，使模型学习到对池化鲁棒的表示，缩小训练与推理的差距。",
+      "该方法在保持检索质量的同时提升效率，对 RAG 和向量检索应用具有实用价值。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

@@ -1,0 +1,31 @@
+{
+  "id": "rss-company-blog-20261208-129",
+  "title": "Accelerating Qwen3-8B Agent on Intel® Core™ Ultra with Depth-Pruned Draft Models",
+  "source_url": "https://huggingface.co/blog/intel-qwen3-agent",
+  "source_platform": "rss_company_blog",
+  "summary": "本文介绍了在英特尔酷睿Ultra处理器上，通过深度剪枝的草稿模型加速Qwen3-8B智能体推理的技术。该方法采用推测解码（speculative decoding）框架，使用一个经过深度剪枝的轻量级草稿模型来预测多个候选token，再由完整的Qwen3-8B模型并行验证，从而在保持输出质量的同时显著提升推理速度。文章详细阐述了草稿模型的剪枝策略、训练过程以及与英特尔硬件（如CPU和集成GPU）的适配优化，并展示了在智能体任务上的性能提升。这项工作的价值在于，它使得在边缘设备上高效运行大语言模型智能体成为可能，降低了延迟和计算成本，为本地化AI应用提供了实用方案。",
+  "tags": [
+    "Speculative Decoding",
+    "Model Pruning",
+    "LLM Inference",
+    "Edge AI"
+  ],
+  "author": null,
+  "published_at": "2026-12-08T20:03:28Z",
+  "collected_at": "2026-12-08T20:09:33Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "深度剪枝的草稿模型结合推测解码，能在不损失输出质量的前提下显著加速Qwen3-8B智能体在英特尔酷睿Ultra上的推理。",
+      "该方法针对边缘设备优化，降低了延迟和计算开销，使大模型智能体在本地高效运行成为可能。",
+      "草稿模型的剪枝策略和训练过程是关键，需平衡草稿模型的准确性与速度以最大化整体收益。"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}

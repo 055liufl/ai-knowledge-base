@@ -1,0 +1,31 @@
+{
+  "id": "rss-company-blog-20261208-069",
+  "title": "vLLM V0 to V1: Correctness Before Corrections in RL",
+  "source_url": "https://huggingface.co/blog/ServiceNow-AI/correctness-before-corrections",
+  "source_platform": "rss_company_blog",
+  "summary": "该博客由 ServiceNow AI 团队发布，讨论将 vLLM 从 V0 迁移到 V1 时在强化学习（RL）场景下遇到的正确性问题。vLLM 是主流的高吞吐 LLM 推理引擎，其 V1 架构重写了调度器与 KV 缓存管理以提升性能；但在 RL 训练中，推理引擎需要与训练框架紧密耦合，对采样一致性、权重同步和数值正确性极为敏感。文章强调在引入各种修正（corrections）之前，必须先保证推理输出的正确性，否则 RL 训练会被隐蔽的偏差污染。内容涉及 V1 在 RL rollout 中的行为差异、调试方法与验证策略，对使用 vLLM 做 RLHF/GRPO 等训练的团队具有直接参考价值。",
+  "tags": [
+    "vLLM",
+    "RL",
+    "推理引擎",
+    "LLM"
+  ],
+  "author": null,
+  "published_at": "2026-12-08T20:03:28Z",
+  "collected_at": "2026-12-08T20:07:21Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "从 vLLM V0 迁移到 V1 时，RL 场景下的正确性问题比性能问题更优先，错误的采样会污染整个训练过程",
+      "V1 重写的调度与 KV 缓存机制会改变 rollout 行为，需要系统性验证而非直接套用旧经验",
+      "在 RL 训练管线中，推理引擎与训练框架的权重同步和数值一致性是调试重点"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}

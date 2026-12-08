@@ -1,0 +1,33 @@
+{
+  "id": "rss-company-blog-20261208-035",
+  "title": "Training and Finetuning Multi-Vector Embedding Models with Sentence Transformers",
+  "source_url": "https://huggingface.co/blog/train-multi-vector-encoder",
+  "source_platform": "rss_company_blog",
+  "summary": "本文介绍了如何使用 Sentence Transformers 库训练和微调多向量嵌入模型。多向量嵌入模型（如 ColBERT 架构）为文档中的每个 token 生成独立的嵌入向量，相比传统的单向量模型（如 Sentence-BERT）能更细粒度地捕捉语义信息，在检索任务中通常具有更高的准确率。文章详细阐述了多向量模型的原理、训练目标（如使用 MaxSim 操作符计算相似度）、损失函数（如对比损失）以及使用 Sentence Transformers 进行训练和微调的步骤。此外，还涵盖了数据准备、模型评估和实际应用中的注意事项。该内容对于希望利用多向量嵌入提升检索性能的研究人员和开发者具有重要参考价值，尤其适合需要处理长文档或细粒度语义匹配的场景。",
+  "tags": [
+    "Embedding",
+    "Sentence Transformers",
+    "Multi-Vector",
+    "Retrieval",
+    "Finetuning"
+  ],
+  "author": null,
+  "published_at": "2026-12-08T20:03:28Z",
+  "collected_at": "2026-12-08T20:06:06Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "多向量嵌入模型为每个 token 生成独立向量，通过 MaxSim 操作计算相似度，能更细粒度地捕捉语义信息，提升检索准确率。",
+      "Sentence Transformers 库提供了训练和微调多向量模型的完整流程，包括数据准备、损失函数选择和评估方法。",
+      "多向量模型在长文档检索和细粒度语义匹配任务中表现优于单向量模型，但计算和存储成本更高。",
+      "微调多向量模型需要针对具体任务设计对比学习目标，并注意负样本采样策略以提升模型区分能力。"
+    ],
+    "tech_category": "tool",
+    "audience": "developer"
+  },
+  "version": 1
+}
