@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261209-013",
+  "title": "STP: A Parameter-level Sharing CFD Surrogate Model for Steady and Transient Tasks",
+  "source_url": "https://arxiv.org/abs/2612.11738",
+  "source_platform": "rss_ai_research",
+  "summary": "STP（Steady-Transient Predictor）是一种面向计算流体力学（CFD）的参数级共享多任务代理模型，旨在同时处理稳态与瞬态两类流体预测任务。现有深度学习 CFD 代理模型通常只针对单一任务：要么预测稳态收敛流场，要么推断非稳态时间序列，导致模型复用性差、训练成本高。STP 采用双分支编码器架构，通过参数级共享机制在稳态与瞬态任务之间共享底层表示，从而用一个统一模型覆盖两类预测需求。该工作的价值在于首次系统性地将多任务学习引入 CFD 代理建模，缓解了稳态与瞬态任务数据分布差异带来的迁移难题，有望降低工程场景中为不同任务分别训练模型的成本，并为统一流体仿真基础模型提供架构参考。对从事科学机器学习、CFD 加速仿真和工程数字孪生的研究者与开发者具有较高参考价值。",
+  "tags": [
+    "CFD",
+    "Surrogate Model",
+    "Multi-task Learning",
+    "Scientific ML"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:09:07Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "现有 CFD 代理模型普遍局限于单一任务，STP 首次用参数级共享架构统一稳态与瞬态预测。",
+      "双分支编码器设计在共享底层参数的同时保留任务特异性，是平衡多任务迁移与任务冲突的关键。",
+      "统一模型可减少为不同仿真任务重复训练的成本，对工程级数字孪生和实时仿真有实用潜力。",
+      "稳态与瞬态数据分布差异大，参数级共享比简单输出层多任务更能缓解负迁移问题。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

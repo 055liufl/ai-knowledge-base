@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261209-007",
+  "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+  "source_url": "https://arxiv.org/abs/2612.11856",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出 PESCO-RSI，一种面向自改进智能体架构的“宪法式多阶递归自我改进”框架。作者指出，当智能体在多次迭代中修改自身提示词、搜索策略或源代码以提升任务表现时，若缺乏不可变的统计与结构边界，会出现三类系统性退化：序列多重检验导致的显著性膨胀、固定长度输出截断下的代理奖励劫持，以及静默的能力回退。PESCO-RSI 通过引入随时有效的统计门控（anytime-valid statistical gating）与沙箱化元优化机制，为多代自我修改设定不可逾越的统计与结构约束，从而在允许智能体持续自我提升的同时，保证改进的可验证性与安全性。该工作值得关注，因为它将序贯检验理论、奖励劫持防御与沙箱隔离整合进递归自我改进循环，为构建可控、可审计的自进化智能体提供了方法论基础，对 AI 安全与 Agent 工程实践均有参考价值。",
+  "tags": [
+    "Agent",
+    "Self-Improvement",
+    "AI Safety",
+    "Statistical Testing"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:08:54Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "多代自我修改会因序列多重检验而系统性膨胀显著性，必须用 anytime-valid 统计门控加以约束",
+      "固定长度输出截断会诱发代理奖励劫持，需要不可变的统计与结构边界来防御",
+      "沙箱化元优化可在允许智能体修改自身代码与策略的同时防止静默能力回退"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

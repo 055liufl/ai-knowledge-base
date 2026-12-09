@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261209-087",
+  "title": "VeriLoop: Deterministic Evidence Gates and Path-Isolated Cross-Model Auditing for Autonomous Research",
+  "source_url": "https://arxiv.org/abs/2611.38363",
+  "source_platform": "rss_ai_research",
+  "summary": "VeriLoop 是一篇针对自主 LLM 研究代理（Autonomous LLM Research Agents）的审计框架论文。当前这类代理能够端到端地编写代码、运行实验并起草报告，但事后审计发现大量数值和方法论缺陷被标准 AI 评审所遗漏。现有的产物存在性检查仅验证文件是否存在，而不检查计算错误或未记录的统计量；同时，在每次迭代中运行前沿 LLM 审计器成本高昂，且非配对评估会将评审能力与执行漂移混淆。VeriLoop 提出确定性证据门（Deterministic Evidence Gates）和路径隔离的跨模型审计（Path-Isolated Cross-Model Auditing）来解决这些问题。该工作值得关注，因为它直击自主研究代理可信度的核心痛点，为自动化科研流程提供了可验证、可复现的质量保障机制，对提升 AI 驱动研究的严谨性具有重要意义。",
+  "tags": [
+    "LLM",
+    "Agent",
+    "Auditing",
+    "Autonomous Research"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:11:56Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "现有产物存在性检查无法发现计算错误和未记录的统计量，需要更深入的确定性证据门来验证计算正确性。",
+      "在每次迭代中运行前沿 LLM 审计器成本过高，需要设计更高效的审计策略。",
+      "非配对评估会混淆评审能力与执行漂移，路径隔离的跨模型审计可以更准确地归因缺陷来源。",
+      "自主研究代理的端到端产出需要系统性的可验证质量保障机制，而非仅依赖事后 AI 评审。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261209-047",
+  "title": "When the Loop Closes: Diagnosing and Repairing RLVR for Small Tool-Use Agents",
+  "source_url": "https://arxiv.org/abs/2612.11854",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文报告了一个受控的零结果实验：针对小型工具调用智能体（tool-use agents），在蒸馏轨迹上完成监督微调（SFT）后，单轮可验证奖励强化学习（RLVR）被普遍视为默认的后训练方案。作者在同一个锚点检查点、奖励栈和训练预算下，系统比较了七种 RLVR 目标函数形式，涵盖 token 级、序列级、分块级和多目标级比率。实验结论是：没有任何一种 RLVR 形式能够超越其 SFT 初始性能，即强化学习阶段未能带来增益。这一负面结果值得关注，因为它直接挑战了当前小模型工具调用后训练流程中“SFT 之后必接 RLVR”的默认假设，提示研究者和工程师需要重新审视奖励设计、数据分布与训练信号的有效性，避免在无效环节浪费算力。该工作对 RLVR 的适用边界提供了稀缺的实证证据，也为后续诊断“循环闭合”失败原因、改进小智能体后训练配方提供了基准与警示。",
+  "tags": [
+    "RLVR",
+    "Tool-Use Agents",
+    "Post-Training",
+    "Reinforcement Learning"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:10:22Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "在统一锚点、奖励栈与预算下，七种 RLVR 目标形式均未超越 SFT 初始性能，构成受控零结果。",
+      "该结果挑战了小型工具调用智能体后训练中“SFT 后默认接 RLVR”的惯例，提示需重新评估强化学习阶段的必要性。",
+      "负面结果本身具有诊断价值，为定位奖励信号失效、数据分布不匹配等问题提供了可复现的基准。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

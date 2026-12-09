@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261209-077",
+  "title": "IJev: Order-Invariant Decisions via Iterated Cyclic Reordering",
+  "source_url": "https://arxiv.org/abs/2611.01015",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文针对System One决策模型（单次前向传播回答选择问题）存在的两个问题：答案依赖选项排列顺序，以及概率携带答案标签的先验，提出了一种称为“迭代循环重排序”（Iterated Cyclic Reordering）的方法。核心思想是：对于任意固定的选项集合，定义一个不变排序算子，该算子对任意输入顺序都返回相同的有序选项列表；然后从该排序出发，对列表式读出（listwise readout）在其K个循环移位上取平均，从而消除输入顺序的影响。该方法有望提升决策模型的鲁棒性和公平性，减少因选项排列不同导致的答案偏差，对需要稳定决策的AI系统（如推荐、问答、多选推理）具有实际意义。论文属于方法论研究，创新点在于利用循环对称性实现顺序不变性，且不依赖特定模型结构，具有通用性。",
+  "tags": [
+    "决策模型",
+    "顺序不变性",
+    "循环重排序",
+    "鲁棒性"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:11:34Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "System One决策模型对选项顺序敏感，且概率分布隐含标签先验，影响决策公平性。",
+      "通过定义不变排序算子并对K个循环移位取平均，可消除输入顺序影响，实现顺序不变决策。",
+      "该方法通用性强，不依赖模型结构，可应用于多种列表式读出场景。",
+      "提升决策鲁棒性有助于减少排列偏差，对实际AI系统部署有积极意义。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261209-138",
+  "title": "Beyond Importance Sampling: Rejection Policy Optimization",
+  "source_url": "https://arxiv.org/abs/2604.14895",
+  "source_platform": "rss_ai_research",
+  "summary": "本文提出了一种新的策略优化方法——拒绝策略优化（Rejection Policy Optimization, RPO），用于替代传统基于重要性采样（importance sampling）的强化学习策略优化器。传统方法（如PPO）在重用每批rollout数据进行多轮更新时，会使用重要性比率 r_θ = π_θ/π_old 或其裁剪版本对每个样本进行加权。RPO 的核心创新在于用一个有界、可微的接受门控函数 g(r_θ) ∈ [0,1] 来替代重要性比率，从而构建新的代理目标。论文指出，真正起作用的量并非门控函数本身，而是有效梯度。该方法旨在解决重要性采样在高方差和裁剪偏差方面的固有问题，为策略优化提供更稳定、更高效的替代方案。该工作属于强化学习与策略优化领域的基础方法研究，对LLM的RLHF训练、机器人控制等依赖策略梯度的应用具有潜在影响，值得关注其后续实验验证与理论分析。",
+  "tags": [
+    "Reinforcement Learning",
+    "Policy Optimization",
+    "Importance Sampling",
+    "RLHF"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:13:52Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "RPO用有界可微的接受门控函数替代重要性比率，避免了传统重要性采样加权的高方差和裁剪偏差问题",
+      "有效梯度而非门控函数本身才是决定优化行为的关键量，这为策略优化目标设计提供了新视角",
+      "该方法与PPO等主流策略优化器形成直接对比，可能为LLM的RLHF训练等场景提供更稳定的优化方案"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261209-110",
+  "title": "When 512x512 Is Not Enough: Local Degradation-Aware Multi-Diffusion for Extreme Image Super-Resolution",
+  "source_url": "https://arxiv.org/abs/2411.12072",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文针对预训练文本到图像扩散模型（如Stable Diffusion）在超分辨率任务中受限于512x512训练分辨率的问题，提出了一种局部退化感知的多扩散方法，能够生成2K、4K甚至8K的高分辨率图像。现有方法在放大时往往出现重复模式、结构失真或细节丢失，而该方法通过检测局部退化区域并采用多扩散策略进行分块生成与融合，有效保持了全局一致性和局部细节。该工作解决了大模型直接用于极端超分辨率的关键瓶颈，具有重要的实用价值，可推动高分辨率图像修复、医学影像、卫星图像等领域的应用。",
+  "tags": [
+    "Diffusion Models",
+    "Super-Resolution",
+    "Image Generation"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:12:53Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "预训练T2I扩散模型受限于512x512分辨率，直接外推会导致质量下降。",
+      "局部退化感知机制能识别并修复分块生成中的不一致区域。",
+      "多扩散策略通过分块生成与融合实现2K-8K超分辨率，平衡全局与局部。",
+      "该方法为极端超分辨率提供了无需重新训练大模型的有效途径。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

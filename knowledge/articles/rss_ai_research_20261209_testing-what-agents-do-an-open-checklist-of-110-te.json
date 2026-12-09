@@ -1,0 +1,33 @@
+{
+  "id": "rss-ai-research-20261209-024",
+  "title": "Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents",
+  "source_url": "https://arxiv.org/abs/2612.11767",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文针对工具使用型 LLM Agent 的测试问题，指出现有仅测试回复文本的不足，提出应测试 Agent 的实际动作。作者发布了 Agentic AI Test Checklist，一个开放许可（CC BY 4.0）的目录，包含 110 个测试设计，分为七类：终端状态、依赖顺序、交接与授权、来自不可信内容的提示注入、工具允许列表、状态漂移等。此外，论文还提供了一个离线、确定性的运行器，用于执行这些测试。该工作值得关注，因为它填补了 Agent 行为测试的空白，提供了系统化的测试方法和可复用的工具，有助于提升 Agent 的可靠性和安全性，对开发者、测试人员和研究者都有实用价值。",
+  "tags": [
+    "Agent",
+    "Testing",
+    "LLM",
+    "Tool Use",
+    "Safety"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:09:30Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "仅测试 Agent 的回复文本不足以验证其行为正确性，必须测试实际动作（如是否发送邮件、是否完整更新账本）。",
+      "提出了包含 110 个测试设计的开放清单，覆盖七类关键风险，如终端状态、依赖顺序、授权、提示注入等。",
+      "提供了离线、确定性的测试运行器，便于复现和自动化测试，提升 Agent 测试的工程可行性。",
+      "该工作强调了 Agent 测试需要关注副作用和状态变化，而不仅仅是输出内容。"
+    ],
+    "tech_category": "tool",
+    "audience": "developer"
+  },
+  "version": 1
+}

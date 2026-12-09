@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261209-014",
+  "title": "Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings",
+  "source_url": "https://arxiv.org/abs/2612.11742",
+  "source_platform": "rss_ai_research",
+  "summary": "Reflex-Guard 提出了一种基于密集语义嵌入的低延迟 LLM 提示安全护栏。现有生成式护栏（如基于 LLM 的审核器或云审核 API）虽能检测对抗性内容，但每次请求增加数百毫秒延迟，且云方案会将用户文本发送给第三方。紧凑的句子嵌入分类器可避免这些成本，但论文探讨了其成功与失败的条件以及误报数量。该工作值得关注，因为它针对 LLM 部署中的实时安全需求，提供了一种兼顾隐私与效率的替代方案，并系统分析了嵌入分类器的适用边界，对构建低延迟、本地化的提示安全系统具有实践指导意义。",
+  "tags": [
+    "LLM安全",
+    "语义嵌入",
+    "低延迟",
+    "护栏",
+    "对抗性提示"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:09:10Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "生成式护栏延迟高且存在隐私风险，紧凑句子嵌入分类器是低延迟、本地化替代方案。",
+      "嵌入分类器的成功与失败条件及误报率需要系统评估，以指导实际部署。",
+      "该方法在保持低延迟的同时避免将用户文本发送给第三方，提升隐私保护。"
+    ],
+    "tech_category": "tool",
+    "audience": "developer"
+  },
+  "version": 1
+}

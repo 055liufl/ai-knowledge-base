@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261209-005",
+  "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+  "source_url": "https://arxiv.org/abs/2612.11820",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出了一种名为CRDO-AC（约束风险敏感分布式离线演员-评论家）的架构，用于在语言模型提出动作时，由监督者决定是直接释放当前意图、请求修订，还是将动作升级到次级模型。研究核心在于探索风险敏感的强化学习模型能否在保持相同审查成本的前提下，减少严重失败同时保留成功完成。论文对比了CRDO-AC与软演员-评论家等方法，旨在解决LLM决策中的风险控制与效率平衡问题。该工作值得关注，因为它将离线强化学习与风险敏感约束结合，为LLM输出审核提供了一种可量化的决策框架，有望在安全关键场景中降低部署风险，同时避免过度审查导致的性能损失。",
+  "tags": [
+    "LLM",
+    "强化学习",
+    "风险控制",
+    "决策架构"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:08:49Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "提出CRDO-AC架构，将监督决策建模为释放、修订或升级的三选一问题，并引入风险敏感约束。",
+      "在相同审查成本下，风险敏感离线强化学习有望减少严重失败而不牺牲成功完成率。",
+      "对比实验表明，分布化演员-评论家方法在风险控制与效率平衡上具有潜力。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

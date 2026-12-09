@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261209-137",
+  "title": "Beyond Static Sandboxing: Learned Capability Governance for Autonomous AI Agents",
+  "source_url": "https://arxiv.org/abs/2604.11839",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文针对基于 OpenClaw 等开源运行时的自主 AI 代理提出“能力过度供给”问题：默认情况下，所有会话无论任务类型均可访问全部工具（如 shell 执行、子代理生成、凭证访问），导致摘要任务与代码部署任务拥有相同权限，过度供给比例高达 15 倍。现有防御手段如 NemoClaw 容器沙箱和 Cisco 方案属于静态隔离，无法根据任务动态调整权限。作者提出“学习型能力治理”框架，通过机器学习方法在运行时动态评估任务需求并授予最小必要能力，从而在保障安全性的同时维持代理的自主性。该工作值得关注，因为它首次系统量化了代理能力过度供给问题，并给出了可学习的治理方案，对构建安全、可审计的自主代理系统具有重要参考价值。",
+  "tags": [
+    "AI Agent",
+    "安全治理",
+    "权限控制",
+    "沙箱"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:13:50Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "自主 AI 代理普遍存在能力过度供给问题，默认暴露全部工具导致安全风险显著增加。",
+      "静态沙箱方案无法适应任务动态变化，需要基于任务上下文的学习型能力治理机制。",
+      "最小必要权限原则可应用于代理运行时，通过动态授权平衡安全性与自主性。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

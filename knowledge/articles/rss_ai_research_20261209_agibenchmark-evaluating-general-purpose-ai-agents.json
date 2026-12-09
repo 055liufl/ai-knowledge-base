@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261209-089",
+  "title": "AGIBenchmark: Evaluating General-Purpose AI Agents in Dynamic Stateful Environments",
+  "source_url": "https://arxiv.org/abs/2611.40700",
+  "source_platform": "rss_ai_research",
+  "summary": "AGIBenchmark 是一个面向通用 AI Agent 的评测基准，聚焦于动态、有状态环境中的任务完成能力。该基准包含 24 个原创合成任务族，覆盖日常、企业和技术三大场景共 8 个场景组，所有配置使用相同的任务和工具。核心设计在于区分信息供给方式：C0 从一开始就提供最终信息，C1 则在任务过程中给出显式更正但保持最终义务不变，从而检验 Agent 在信息修订和操作结果不确定条件下的适应与纠错能力。该工作值得关注，因为现有 Agent 评测多集中于静态、一次性信息输入的场景，而真实部署中用户需求变更、环境反馈不确定是常态。AGIBenchmark 通过受控对比揭示了状态管理、信息更新与任务一致性之间的张力，为评估 Agent 的鲁棒性和实用可靠性提供了更贴近现实的测试框架，对 Agent 研究者和开发者具有直接参考价值。",
+  "tags": [
+    "Agent",
+    "Benchmark",
+    "Evaluation",
+    "Stateful Environment"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:12:01Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "现有 Agent 评测多假设信息静态且完整，AGIBenchmark 首次系统性地将信息修订与操作不确定性纳入受控评测。",
+      "通过 C0/C1 对比设计，可分离出 Agent 在信息更新条件下的适应能力，而非仅衡量任务完成率。",
+      "24 个合成任务族覆盖日常、企业和技术场景，提供了跨领域的通用性评估维度。",
+      "该基准强调有状态环境中的任务一致性，对构建可靠的实际部署 Agent 具有指导意义。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

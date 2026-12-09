@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261209-036",
+  "title": "ECO: Evidence-Centric Optimization for Robust Reasoning under Joint Audio-Visual Corruption",
+  "source_url": "https://arxiv.org/abs/2612.11808",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究音视频大语言模型在音频与视频同时受损时的鲁棒性问题。作者发现模型失败的主要原因不在于推理能力本身，而在于模型所陈述的证据：它会忽略或扭曲仍可观察到的线索，并基于这些有缺陷的前提进行连贯推理；此外，思维链（CoT）提示反而会降低准确率。为此，作者提出以证据为中心的优化框架 ECO（Evidence-Centric Optimization），采用两阶段训练方法，旨在提升模型在联合音视频损坏条件下的推理鲁棒性。该工作值得关注，因为它揭示了多模态大模型鲁棒性的关键瓶颈在于证据感知与表述，而非推理链本身，并为多模态鲁棒性训练提供了新的优化思路，对多模态模型研究与开发具有参考价值。",
+  "tags": [
+    "多模态LLM",
+    "音视频理解",
+    "鲁棒性",
+    "Chain-of-Thought"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:09:55Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "音视频联合损坏下模型失败的主因是证据层面的忽略或扭曲，而非推理能力不足",
+      "模型会基于有缺陷的前提进行连贯推理，形成看似合理但错误的结论",
+      "CoT 提示在该场景下反而降低准确率，说明推理链无法弥补证据缺陷",
+      "ECO 通过两阶段训练以证据为中心进行优化，为多模态鲁棒性提供新方向"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

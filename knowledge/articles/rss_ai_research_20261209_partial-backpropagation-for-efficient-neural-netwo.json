@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261209-026",
+  "title": "Partial backpropagation for efficient neural network training and adaptation",
+  "source_url": "https://arxiv.org/abs/2612.11777",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究部分反向传播（Partial Backpropagation）在神经网络训练与适应中的效率与效果权衡。核心思想是省略网络早期层的梯度计算以减少计算量，但节省的时间取决于省略更新对学习的影响。作者在 CNN 和 ViT 上系统考察了更新调度、优化器状态处理和执行条件对权衡的影响，并在 CIFAR-10 上使用 ResNet-18 进行了九种子预注册确认实验，提出基于损失门控的部分反向传播策略。该工作值得关注，因为它为降低大模型训练成本提供了一种细粒度、可调的计算节省方案，并系统量化了不同设计选择带来的实际收益与精度损失，对训练基础设施优化具有直接参考价值。",
+  "tags": [
+    "Backpropagation",
+    "Training Efficiency",
+    "CNN",
+    "ViT"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:09:33Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "省略早期层梯度可减少计算，但实际时间节省取决于更新调度与优化器状态处理方式。",
+      "损失门控的部分反向传播策略能在精度与效率之间取得可控权衡。",
+      "该权衡在 CNN 与 ViT 上表现不同，需针对架构调整更新调度。",
+      "预注册多种子实验提升了结论的可靠性，为训练加速提供了可复现的基准。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

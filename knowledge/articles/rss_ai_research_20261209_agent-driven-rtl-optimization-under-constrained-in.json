@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261209-002",
+  "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+  "source_url": "https://arxiv.org/abs/2612.11765",
+  "source_platform": "rss_ai_research",
+  "summary": "该研究探索了本地部署的LLM智能体（qwen3-6-35b-lm-studio）在受限交互条件下优化RTL以改善物理设计结果的能力。实验要求智能体重写一个九状态有限状态机（FSM），以在LibreLane/OpenROAD流程和sky130A工艺下闭合布线后建立时间。研究设计了三种交互预算协议，共进行六次运行，核心假设是向智能体展示布线后PPA测量结果能否改变其行为。然而，该处理条件并未成立：没有任何轨迹包含布线后测量数据，智能体调用预算受限导致交互不完整。论文以证据审计的方式报告了这一探索性研究，揭示了在真实硬件设计流程中部署LLM智能体时面临的关键挑战——交互约束与反馈缺失如何限制智能体的优化能力。该工作值得关注，因为它首次系统性地审计了LLM智能体在RTL物理设计优化中的实际表现与局限，为后续研究提供了方法论参考和负面结果警示。",
+  "tags": [
+    "LLM Agent",
+    "RTL Optimization",
+    "EDA",
+    "Physical Design",
+    "Evidence Audit"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:08:42Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "在受限交互预算下，LLM智能体未能获得布线后PPA反馈，导致其优化行为无法被有效评估，凸显了真实EDA流程中反馈闭环的重要性。",
+      "该研究以证据审计方式报告了负面结果，为LLM在硬件设计自动化中的能力边界提供了诚实的实证参考。",
+      "本地部署的小规模LLM（35B）在复杂RTL优化任务中面临交互约束与领域知识不足的双重挑战。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

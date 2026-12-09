@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261209-051",
+  "title": "PRQ: Vector Quantization with Pseudo-Random Implicit Codebooks",
+  "source_url": "https://arxiv.org/abs/2612.11878",
+  "source_platform": "rss_ai_research",
+  "summary": "本文提出PRQ（Pseudo-Random Implicit Codebooks），一种用于大语言模型超低位参数压缩的向量量化方法。现有VQ方法依赖显式码本或复杂结构化解码，导致高维VQ成本高昂。作者发现增加向量维度能持续提升重建质量，并从理论上证明2d维随机码本优于任意d维结构化码本。基于此，PRQ采用伪随机隐式码本，无需存储显式码本即可实现高维向量量化，显著降低内存带宽和存储开销。该方法为LLM参数压缩提供了新思路，有望在保持模型性能的同时大幅减少存储需求，对模型部署和推理效率有重要价值。",
+  "tags": [
+    "Vector Quantization",
+    "Model Compression",
+    "LLM",
+    "Memory Efficiency"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:10:32Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "增加向量维度可一致提升VQ重建质量，且2d维随机码本在理论上优于任意d维结构化码本",
+      "伪随机隐式码本避免了显式码本存储开销，使高维VQ变得可行",
+      "该方法为LLM超低位参数压缩提供了无需复杂结构化解码的新途径"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

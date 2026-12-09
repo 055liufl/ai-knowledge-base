@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261209-081",
+  "title": "Speculative Decoding Is Less Speculative Than You Think",
+  "source_url": "https://arxiv.org/abs/2611.27891",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文重新审视了推测解码（Speculative Decoding）的效率本质，指出其加速效果取决于有限的草稿计算能否准确预判目标模型实际生成的路径。作者将预判路径的不确定性拆解为两个来源：目标模型自身的预测分布，以及采样过程的随机性。关键洞察在于，前者本需要一次目标模型前向传播才能获知，而后者则源于采样随机性，二者共同决定了草稿的命中率。论文通过这一分析框架，揭示了推测解码中“推测”成分被高估的现象——实际加速更多依赖于对目标模型确定性行为的利用，而非真正的随机猜测。该工作为理解推测解码的性能上限、优化草稿模型设计以及改进采样策略提供了理论视角，对从事 LLM 推理加速的开发者与研究者具有参考价值。",
+  "tags": [
+    "Speculative Decoding",
+    "LLM Inference",
+    "Sampling",
+    "Efficiency"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:11:43Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "推测解码的效率取决于草稿计算对目标模型生成路径的预判能力，而非单纯的猜测速度。",
+      "预判不确定性来自目标模型预测与采样随机性两方面，前者需目标前向传播才能获知。",
+      "实际加速更多源于对目标模型确定性行为的利用，推测的随机成分被高估。",
+      "该分析为草稿模型设计与采样策略优化提供了理论边界与改进方向。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

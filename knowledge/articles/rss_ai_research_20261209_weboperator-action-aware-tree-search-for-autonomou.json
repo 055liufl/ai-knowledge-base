@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261209-056",
+  "title": "WebOperator: Action-Aware Tree Search for Autonomous Agents in Web Environment",
+  "source_url": "https://arxiv.org/abs/2512.12692",
+  "source_platform": "rss_ai_research",
+  "summary": "本文提出WebOperator，一种面向Web环境自主智能体的动作感知树搜索方法。现有基于LLM的智能体通常以贪心、逐步方式运行，仅根据当前观察选择动作，缺乏对长期后果和替代路径的考虑。在Web环境中这一问题尤为突出，因为环境仅部分可观测（限于浏览器可见的DOM和UI元素），一次错误操作往往需要复杂且脆弱的导航才能撤销。WebOperator通过引入树搜索机制，在动作选择时考虑长期影响和替代路径，从而提升智能体在Web任务中的鲁棒性和成功率。该工作值得关注，因为它针对LLM智能体在真实Web交互中的核心痛点——短视决策和不可逆错误——提出了系统性解决方案，对构建更可靠的Web自动化智能体具有重要参考价值。",
+  "tags": [
+    "Agent",
+    "Tree Search",
+    "Web Automation",
+    "LLM"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:10:42Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "现有LLM智能体在Web环境中采用贪心逐步决策，缺乏长期规划，容易因单步错误导致复杂回退",
+      "Web环境的部分可观测性（仅DOM和UI可见）加剧了决策难度，需要更鲁棒的动作选择策略",
+      "动作感知树搜索通过考虑替代路径和长期后果，有望提升Web智能体的任务成功率和鲁棒性"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

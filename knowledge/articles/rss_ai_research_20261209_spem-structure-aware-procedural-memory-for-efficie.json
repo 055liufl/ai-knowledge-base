@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261209-076",
+  "title": "SPEM: Structure-Aware Procedural Memory for Efficient Skill Use in LLM Agents",
+  "source_url": "https://arxiv.org/abs/2610.26995",
+  "source_platform": "rss_ai_research",
+  "summary": "SPEM（Structure-Aware Procedural Memory）是一篇关于 LLM Agent 技能复用效率的 arXiv 论文。随着 LLM Agent 越来越多地依赖可复用技能库，技能规模扩大后如何高效、准确地调用技能成为瓶颈：全量加载技能会带来高昂的 token 与运行时开销，而扁平语义检索又把技能当作独立文本条目，忽略了技能之间的依赖关系、执行顺序、状态转移和数据流约束。SPEM 提出一种轻量级、结构感知的过程性记忆框架，将技能组织为带结构的过程性记忆，而非扁平文本索引，从而在技能选择与执行时同时利用语义相关性和结构约束，提升技能使用的效率与准确性。该工作值得关注的原因在于：技能库规模化是 Agent 落地的核心工程问题之一，现有 RAG 式检索方案在过程性知识上存在结构性缺陷；SPEM 从记忆表示层面切入，兼顾 token 成本与执行正确性，对构建可扩展的 Agent 技能系统具有直接参考价值。",
+  "tags": [
+    "Agent",
+    "Memory",
+    "Skill Retrieval",
+    "LLM"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:11:30Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "技能库规模化后，全量加载与扁平语义检索分别面临 token 开销和结构信息丢失两类问题",
+      "技能之间存在依赖、执行顺序、状态转移与数据流约束，检索应结构感知而非纯语义匹配",
+      "SPEM 以轻量级过程性记忆组织技能结构，在效率与准确性之间取得平衡",
+      "该方向对构建可扩展、低开销的 Agent 技能复用系统具有工程参考价值"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

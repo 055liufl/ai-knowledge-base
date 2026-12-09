@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261209-046",
+  "title": "Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent",
+  "source_url": "https://arxiv.org/abs/2612.11850",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文从生产环境编码代理的视角，系统分析了token成本在代理框架（harness）中的分布与优化。作者基于其产品级终端编码代理puq code（由XON开发），在504个测试评分的多轮基准会话、单轮任务运行及同模型对比中，测量了harness对成本的实质影响。核心发现是：编码代理按token计费，但大部分token并非由模型选择，而是由外围框架决定。论文提出了决策模型来刻画成本来源，并给出了harness层面的优化策略。这项工作填补了从实际部署角度理解代理成本问题的空白，对构建高效、低成本的编码代理具有直接指导意义，尤其适合关注代理工程化与成本优化的开发者和研究者。",
+  "tags": [
+    "Coding Agent",
+    "Token Cost",
+    "Harness Optimization",
+    "Production System"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:10:19Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "编码代理的token成本主要由外围harness而非模型本身决定，优化harness是降低费用的关键杠杆。",
+      "基于504个多轮基准会话的实测数据，揭示了生产环境中成本问题的真实分布与决策模式。",
+      "同模型对比表明，不同harness设计会导致显著的token消耗差异，为工程优化提供了可量化的依据。"
+    ],
+    "tech_category": "research",
+    "audience": "developer"
+  },
+  "version": 1
+}

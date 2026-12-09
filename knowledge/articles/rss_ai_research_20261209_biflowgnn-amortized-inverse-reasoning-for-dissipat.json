@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261209-120",
+  "title": "BiFlowGNN: Amortized Inverse Reasoning for Dissipative Fluid Dynamics",
+  "source_url": "https://arxiv.org/abs/2509.22207",
+  "source_platform": "rss_ai_research",
+  "summary": "BiFlowGNN 提出了一种用于耗散流体动力学逆向推理的摊销式图神经网络方法。耗散流体动力学本质上是不可逆的：在正向演化过程中，细尺度结构和动能会逐渐损失，这使得从未来状态反推过去状态成为一个根本性的不适定问题——多个不同的过去状态可能演化出相似的未来构型。传统的长时程逆向优化方法往往数值不稳定、计算代价高昂，且容易收敛到过度耗散或物理上不合理的解。该工作通过摊销推理（amortized inference）的思路，训练图神经网络直接学习从观测到的未来状态到潜在过去状态分布的映射，从而避免对每个样本进行昂贵的逐例优化。这一方法将图神经网络的结构归纳偏置与流体动力学的物理约束相结合，为不可逆动力系统的逆向建模提供了新思路，对科学计算与物理仿真领域具有潜在价值。",
+  "tags": [
+    "GNN",
+    "流体动力学",
+    "逆向推理",
+    "科学计算"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:13:16Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "耗散流体动力学的不可逆性使逆向状态推断本质上是病态问题，多个过去状态可能映射到相似的未来构型",
+      "传统长时程逆向优化存在数值不稳定、计算昂贵和收敛到非物理解的问题",
+      "采用摊销推理训练图神经网络直接学习逆向映射，避免逐样本优化",
+      "将图结构归纳偏置与物理约束结合，为不可逆动力系统逆向建模提供新范式"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

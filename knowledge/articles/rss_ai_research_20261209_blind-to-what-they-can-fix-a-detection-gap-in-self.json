@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261209-082",
+  "title": "Blind to What They Can Fix: A Detection Gap in Self-Improving Agents",
+  "source_url": "https://arxiv.org/abs/2611.29807",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究了自我改进智能体（Self-Improving Agents）在递归自我改进（RSI）过程中生成运行时检查（runtime checks）的可信度问题。智能体通过编写程序执行任务、分析失败并修订代码来提升性能，但研究发现存在一个检测缺口：智能体无法识别或修复某些本可修复的运行时检查缺陷。作者在五个任务领域、最多七种模型上进行了实验，揭示了自我改进过程在生成可靠运行时验证方面的局限性。这一发现值得关注，因为它挑战了智能体能够自主提升代码安全性和鲁棒性的假设，对构建可信赖的自主编程系统具有重要警示意义。",
+  "tags": [
+    "Agent",
+    "Self-Improvement",
+    "Code Generation",
+    "Runtime Verification"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:11:46Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "自我改进智能体在递归改进代码时，生成的运行时检查存在系统性检测缺口，无法识别本可修复的缺陷",
+      "该缺口在多个任务领域和多种模型上普遍存在，表明这是RSI过程的固有局限而非个别模型问题",
+      "智能体对自身代码失败模式的分析能力有限，导致其无法可靠地自我验证改进效果",
+      "研究结果对自主编程系统的可信度评估提出了新挑战，需引入外部验证机制"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261209-010",
+  "title": "Late Activation: A Better Reward-Diversity Trade-off for RL-Tuned Flow Models",
+  "source_url": "https://arxiv.org/abs/2612.02142",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文针对在线强化学习（RL）微调文生图流模型时导致生成多样性显著下降的问题展开研究。作者指出，经过RL调优后，同一提示词生成的图像会收敛到单一构图，例如在SD3.5-Medium上使用DiffusionNFT调优后，留出集的CLIP多样性降至基础模型的38%。与现有大多数通过更换训练目标来缓解该问题的方法不同，作者从时间步（t）维度切入，探究多样性损失在去噪轨迹中的发生位置，并提出“Late Activation”策略——在采样过程后期才激活RL奖励信号，从而在保持奖励提升的同时更好地保留生成多样性。该工作为RL对齐文生图模型中的奖励-多样性权衡提供了新的分析视角和轻量级解决方案，对关注生成模型对齐与多样性的研究者和开发者具有参考价值。",
+  "tags": [
+    "RLHF",
+    "Diffusion",
+    "Text-to-Image",
+    "Diversity"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:09:00Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "在线RL微调文生图流模型会严重侵蚀生成多样性，SD3.5-Medium经DiffusionNFT调优后CLIP多样性仅为基线的38%。",
+      "多样性损失与去噪轨迹中的时间步位置相关，而非仅由奖励目标本身决定。",
+      "Late Activation通过在采样后期激活奖励信号，在奖励提升与多样性保留之间取得更好权衡，无需重新设计训练目标。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

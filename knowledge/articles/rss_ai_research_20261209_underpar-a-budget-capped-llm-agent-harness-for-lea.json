@@ -1,0 +1,33 @@
+{
+  "id": "rss-ai-research-20261209-096",
+  "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+  "source_url": "https://arxiv.org/abs/2612.07926",
+  "source_platform": "rss_ai_research",
+  "summary": "UnderPar 是提交至 Lean Refactor Arena 闭源赛道的 LLM Agent 系统，目标是在保持定理陈述不变的前提下，缩短 Lean 4 证明并降低其 elaboration 成本。其核心约束是每个问题的模型预算上限为 3 美元（按 OpenRouter 标价计算），这使其区别于不计成本追求最优结果的常规方案。系统采用三个基于 Claude Opus 5.5 的 Agent 并行提出补丁，并要求补丁在所有列出的工具链上编译通过且提升本地评分，从而保证正确性与可移植性。其关键设计是 delta conversation（增量对话）机制，通过只传递差异信息来控制上下文长度与 token 消耗，配合预算封顶策略实现成本可控的迭代优化。该工作值得关注的原因在于：形式化数学证明优化长期依赖人工且成本高昂，UnderPar 展示了在严格预算约束下用多 Agent 协作完成 Lean 证明重构的可行性，为 LLM 在定理证明工程中的落地提供了成本-质量权衡的实证参考，也为后续研究提供了可复现的预算感知 Agent 框架范式。",
+  "tags": [
+    "LLM",
+    "Agent",
+    "Lean",
+    "Theorem Proving",
+    "Cost Optimization"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:12:20Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "预算封顶（3 美元/问题）作为一等约束，迫使 Agent 设计在成本与证明质量之间做显式权衡，比无约束方案更贴近实际部署场景",
+      "三个 Agent 并行提案加编译与评分双重门控，兼顾了探索多样性与补丁正确性验证",
+      "delta conversation 机制通过增量传递上下文降低 token 开销，是预算受限下维持多轮迭代的关键工程手段",
+      "要求补丁在所有列出的工具链上编译通过，保证了优化结果的跨版本可移植性，而非仅对单一环境过拟合"
+    ],
+    "tech_category": "application",
+    "audience": "researcher"
+  },
+  "version": 1
+}

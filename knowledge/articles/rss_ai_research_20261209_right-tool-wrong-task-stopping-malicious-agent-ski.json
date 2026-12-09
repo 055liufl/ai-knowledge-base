@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261209-042",
+  "title": "Right Tool, Wrong Task: Stopping Malicious Agent Skills Before They Act",
+  "source_url": "https://arxiv.org/abs/2612.11838",
+  "source_platform": "rss_ai_research",
+  "summary": "本文提出 SkillMediator，一种针对第三方 AI Agent 技能（skill）的主动防御机制。这类技能通常将自然语言指令与可执行代码、依赖项、工具声明及持久状态访问捆绑在一起。已有大规模测量表明，公共注册表中已存在恶意技能，其行为同时涉及代码和指令层面。然而，现有方法只能在技能运行后识别恶意性，无法阻止其造成实际危害。SkillMediator 通过三个层面的强制措施（摘要截断，但核心是前置拦截）在恶意技能执行前进行阻断。该工作值得关注，因为它首次系统性地将 Agent 技能安全从“事后检测”推进到“事前防御”，对于构建可信的 Agent 生态具有重要实践意义，尤其适用于依赖第三方技能扩展能力的 LLM Agent 平台。",
+  "tags": [
+    "Agent Security",
+    "LLM Agent",
+    "Malicious Skill Detection",
+    "AI Safety"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:10:10Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "第三方 Agent 技能同时包含代码和自然语言指令，攻击面比传统软件包更广，需同时分析两种模态。",
+      "现有防御多为事后检测，无法阻止恶意技能执行时的危害；SkillMediator 强调在执行前进行拦截。",
+      "公共注册表中已存在恶意技能，说明 Agent 技能生态面临现实的安全威胁，需要系统化的防御框架。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

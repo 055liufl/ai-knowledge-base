@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261209-075",
+  "title": "ECHOES: Seeing Beyond the Current Image via Recursive History Compression and Privileged On-Policy Distillation",
+  "source_url": "https://arxiv.org/abs/2610.22408",
+  "source_platform": "rss_ai_research",
+  "summary": "ECHOES 是一篇针对长周期 GUI 智能体（GUI Agent）的视觉历史压缩与推理增强方法。该研究指出，GUI 智能体在长任务中依赖历史截图维持状态，但保留全部截图会显著增加视觉 token 消耗和推理成本，而纯文本摘要又可能丢失关键状态信息，损害长周期可靠性。ECHOES 的核心思路是利用训练阶段的特权信息（privileged information）来指导文本历史压缩，并通过递归压缩与在线策略蒸馏（on-policy distillation）强化长周期推理能力。该方法试图在视觉 token 效率与状态保真度之间取得平衡，为 GUI 智能体的长程任务执行提供更经济、更可靠的记忆机制。该工作值得关注，因为它直面 GUI Agent 落地中的关键瓶颈——历史上下文成本与信息保留的权衡，且提出的训练时特权信息引导压缩思路具有可迁移性，可能影响后续 Agent 记忆管理与蒸馏方向的研究。",
+  "tags": [
+    "GUI Agent",
+    "History Compression",
+    "On-Policy Distillation",
+    "Long-Horizon Reasoning"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:11:27Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "长周期 GUI 智能体的视觉历史保留存在成本与信息保真度的根本权衡，纯截图或纯文本摘要均非最优解。",
+      "利用训练阶段特权信息指导文本历史压缩，可在推理时以更低 token 成本保留关键任务状态。",
+      "递归历史压缩结合在线策略蒸馏，有望提升智能体在长程任务中的状态追踪与推理可靠性。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

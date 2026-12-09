@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261209-140",
+  "title": "The two clocks and the innovation window: When and how generative models learn rules",
+  "source_url": "https://arxiv.org/abs/2605.10019",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究生成模型在有限数据训练下，从记忆训练分布到学习真实规则（总体分布）的转变过程。作者使用规则有效的合成任务，追踪两个训练时间尺度：τ_rule（生成首次变得规则有效的步数）和 τ_mem（模型开始记忆训练集的步数），并定义两者之间的窗口为“创新窗口”。论文揭示了生成模型学习规则的时间动态，为理解模型泛化与记忆的权衡提供了新视角。该研究值得关注，因为它直接触及生成模型的核心矛盾——过拟合与泛化，并为训练策略设计（如早停、正则化）提供了理论依据。",
+  "tags": [
+    "生成模型",
+    "训练动力学",
+    "泛化",
+    "记忆"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:13:57Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "生成模型存在两个关键训练时间点：规则有效起始点τ_rule和记忆起始点τ_mem，两者之间的窗口称为创新窗口。",
+      "创新窗口的大小和位置取决于任务复杂度、模型容量和数据量，为理解泛化与记忆的权衡提供了量化框架。",
+      "该研究提示可以通过监控训练过程中的规则有效性来优化训练策略，例如在创新窗口内早停以避免记忆。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

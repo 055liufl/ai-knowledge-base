@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261209-066",
+  "title": "Deferred Exposure of Future Trajectories for Verifiable Reasoning in Autonomous Driving VLMs",
+  "source_url": "https://arxiv.org/abs/2608.01755",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文关注自动驾驶视觉-语言-动作（VLA）模型中的链式思维（CoT）监督问题。现有标注流程通常将记录的真实未来轨迹（GT）直接暴露给教师模型，作者通过实验证明这会引发“轨迹锚定偏差”：教师模型会为已揭示的结果编造合理化推理，而非进行真正的前瞻性推理。为此，论文提出“延迟暴露未来轨迹”的方法，在生成推理链时隐藏GT轨迹，使推理过程可验证且不依赖结果泄漏。该工作对提升自动驾驶VLM推理的可信度和监督数据质量具有直接价值，属于VLA与CoT数据构建交叉领域的方法创新。",
+  "tags": [
+    "VLA",
+    "Chain-of-Thought",
+    "Autonomous Driving",
+    "VLM"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:11:05Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "将GT未来轨迹暴露给教师模型会导致轨迹锚定偏差，使CoT推理沦为对已知结果的事后合理化。",
+      "延迟暴露未来轨迹可迫使教师模型进行真正的前瞻性推理，提升推理链的可验证性。",
+      "该问题揭示了自动驾驶VLA中CoT监督数据构建的一个系统性缺陷，对标注流程设计有警示意义。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

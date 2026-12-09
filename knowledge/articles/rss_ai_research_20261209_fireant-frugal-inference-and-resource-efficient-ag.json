@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261209-093",
+  "title": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control",
+  "source_url": "https://arxiv.org/abs/2612.06285",
+  "source_platform": "rss_ai_research",
+  "summary": "FireAnt 是一篇关于端侧手机控制智能体的研究论文，提出了一种兼顾推理节俭与资源高效的智能体方案。现有自主手机控制研究通常只关注智能体设计层面的效率优化，例如缩小或加速策略模型，却默认运行环境是真实的、以 GUI 为先的应用，依赖截图和视觉语言骨干模型驱动，未对环境本身做任何改造。作者指出这一默认并非偶然：公开的手机控制基准测试只提供 GUI 接口，没有为应用暴露其他接口的变通方案，导致效率瓶颈被固化在视觉感知与截图循环中。FireAnt 的核心思路是在不改变真实应用 GUI 交互方式的前提下，同时优化推理成本与资源占用，使智能体能够在端侧设备上以更低的算力与能耗完成手机操作任务。该工作值得关注，因为它直面端侧智能体部署中最现实的效率约束，将效率问题从单纯的模型压缩扩展到智能体与环境的协同设计，对推动手机自动化助手、无障碍交互和移动端 Agent 落地具有参考价值。",
+  "tags": [
+    "Agent",
+    "On-device",
+    "GUI Automation",
+    "Efficient Inference"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:12:11Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "现有手机控制智能体研究把效率问题局限于策略模型本身，忽视了 GUI 优先环境带来的固有开销",
+      "公开基准只暴露 GUI 接口，缺乏替代交互通道，是效率瓶颈被固化的结构性原因",
+      "FireAnt 在不改变真实应用交互方式的前提下，同时优化推理节俭性与资源效率",
+      "端侧部署要求智能体与环境协同设计，而非仅靠模型压缩或加速"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

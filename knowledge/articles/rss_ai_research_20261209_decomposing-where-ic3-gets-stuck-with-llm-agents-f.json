@@ -1,0 +1,33 @@
+{
+  "id": "rss-ai-research-20261209-004",
+  "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+  "source_url": "https://arxiv.org/abs/2612.11771",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出 CLAD（Checker Locates, Agent Decomposes）方法，用于解决硬件模型检查中 IC3 算法在某一帧卡住的问题。IC3 定位证明缺口，LLM 智能体从 RTL 代码推断设计语义，并将证明缺口分解为辅助属性，引导 IC3 继续搜索。实验表明，CLAD 成功形式化证明了两个 RISC-V 处理器的全部 66 个属性，而现有 IC3 引擎无法完成。该方法将 LLM 的语义理解能力与形式化验证工具结合，为硬件验证自动化提供了新思路，值得关注。",
+  "tags": [
+    "LLM",
+    "Formal Verification",
+    "Hardware Model Checking",
+    "IC3",
+    "RTL"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:08:46Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "LLM 智能体可从 RTL 代码推断设计语义，辅助形式化验证工具突破瓶颈",
+      "将 IC3 卡住的证明缺口分解为辅助属性，能有效引导搜索继续推进",
+      "CLAD 在 RISC-V 处理器上证明了全部 66 个属性，展示了实际有效性",
+      "LLM 与 IC3 的协作模式为硬件验证自动化提供了新范式"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

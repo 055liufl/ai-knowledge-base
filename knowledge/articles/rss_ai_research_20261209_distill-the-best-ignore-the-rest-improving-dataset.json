@@ -1,0 +1,30 @@
+{
+  "id": "rss-ai-research-20261209-111",
+  "title": "Distill the Best, Ignore the Rest: Improving Dataset Distillation with Loss-Value-Based Pruning",
+  "source_url": "https://arxiv.org/abs/2411.12115",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出了一种名为“先剪枝，后蒸馏”（Prune First, Distill After）的数据集蒸馏新框架。现有数据集蒸馏方法通常从整个数据集中提取信息，可能包含对蒸馏过程无益甚至有害的样本。本文通过基于损失值的采样方法，在蒸馏之前系统性地剪除数据集中的冗余或低质量样本，再结合经典蒸馏技术和生成先验，构建更具代表性的蒸馏数据集。该方法旨在提升蒸馏效率与最终合成数据集的质量，为数据集蒸馏领域提供了一种新的预处理思路。其创新点在于将剪枝与蒸馏解耦，先筛选出高价值样本再进行知识压缩，有望减少计算开销并改善下游任务性能。该工作对关注数据效率、模型压缩和数据集构建的研究者与开发者具有参考价值。",
+  "tags": [
+    "Dataset Distillation",
+    "Data Pruning",
+    "Data Efficiency"
+  ],
+  "author": null,
+  "published_at": "2026-12-09T23:07:18Z",
+  "collected_at": "2026-12-09T23:12:55Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "在蒸馏前进行基于损失值的剪枝，可去除无益样本，提升蒸馏数据集质量。",
+      "“先剪枝，后蒸馏”框架可与经典蒸馏方法及生成先验结合，具有通用性。",
+      "剪枝与蒸馏解耦的设计有助于降低计算成本并聚焦高价值样本。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}
