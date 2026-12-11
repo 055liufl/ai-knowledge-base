@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261211-013",
+  "title": "ParetoPush: Expanding the Accuracy-Efficiency Frontier of Search Agents Beyond Their Natural Rollouts",
+  "source_url": "https://arxiv.org/abs/2612.14034",
+  "source_platform": "rss_ai_research",
+  "summary": "ParetoPush 是一篇关于搜索智能体（Search Agent）效率与准确性权衡的 arXiv 论文。现有方法通常在策略的自然 rollout 上优化准确率与工具调用成本的权衡，将采样端点的前沿视为策略可达的最佳边界，并且仅以正确性或必要性来评判每个搜索步骤。该论文提出了一种新视角：沿单条路径追踪答案可靠性随工具调用累积的变化，发现对金标准答案的置信度往往在某个中间步骤达到峰值，而非最终端点。基于此，ParetoPush 旨在将搜索智能体的准确率-效率前沿扩展到自然 rollout 之外，通过更精细地利用路径中的中间高置信状态来改进帕累托前沿。这项工作值得关注，因为它挑战了“采样端点即最优”的隐含假设，为搜索智能体的成本-精度优化提供了新的方法论，可能对需要多步工具调用的 RAG、Agent 系统设计产生实际影响。",
+  "tags": [
+    "Agent",
+    "Search Agent",
+    "RAG",
+    "Efficiency"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:12:01Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "现有搜索智能体优化方法将自然 rollout 的采样端点视为策略可达的最优前沿，这一假设可能限制了性能上限",
+      "沿单条搜索路径追踪答案可靠性发现，对金标准答案的置信度常在中间步骤达到峰值，而非最终端点",
+      "通过利用路径中的中间高置信状态，可将准确率-效率帕累托前沿扩展到自然 rollout 之外",
+      "该工作为多步工具调用智能体的成本-精度权衡提供了超越传统正确性/必要性评判的新优化视角"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

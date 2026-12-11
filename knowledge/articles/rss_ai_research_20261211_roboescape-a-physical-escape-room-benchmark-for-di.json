@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261211-038",
+  "title": "RoboEscape: A Physical Escape-Room Benchmark for Diagnosing Dual-System VLAs",
+  "source_url": "https://arxiv.org/abs/2612.14646",
+  "source_platform": "rss_ai_research",
+  "summary": "RoboEscape 是一个基于 Isaac Sim 的物理密室逃脱基准测试，专门用于诊断双系统视觉-语言-动作（VLA）模型中的失败来源。双系统机器人通常由高层规划器（System 2）和底层执行策略（System 1）组成，端到端的成功或失败无法区分问题出在规划器选错了子目标，还是策略无法执行正确的子目标。RoboEscape 通过链式密室谜题任务，要求移动操作机器人在物理环境中发现线索和前置条件并执行操作，从而提供细粒度的诊断能力。该基准的核心创新在于两种诊断方式：替换规划器或替换执行器，以隔离故障来源。这项工作值得关注，因为它填补了 VLA 模型评估中缺乏故障归因工具的空白，有助于研究者精准定位双系统架构的瓶颈，推动机器人学习系统的可解释性和鲁棒性研究。",
+  "tags": [
+    "VLA",
+    "Benchmark",
+    "Robot Learning",
+    "Dual-System",
+    "Isaac Sim"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:12:52Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "端到端成功率无法区分双系统 VLA 中规划器（System 2）与执行策略（System 1）的失败归因，RoboEscape 通过替换组件实现故障隔离诊断。",
+      "链式密室逃脱任务设计迫使机器人进行线索发现、前置条件推理和物理操作，更贴近真实世界的长程组合性挑战。",
+      "基于 Isaac Sim 的物理仿真基准提供了可复现、可扩展的评估环境，有助于系统化比较不同双系统架构的优劣。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

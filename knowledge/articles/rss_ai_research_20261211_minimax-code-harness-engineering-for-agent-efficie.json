@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261211-108",
+  "title": "MiniMax Code: Harness Engineering for Agent Efficiency",
+  "source_url": "https://arxiv.org/abs/2612.13801",
+  "source_platform": "rss_ai_research",
+  "summary": "MiniMax Code 是一篇关于 Agent 效率的 arXiv 论文，核心聚焦于 Agent Harness（智能体运行框架）对整体效率的影响。作者指出，业界常将 Agent Harness 视为模型的薄封装，但实验表明：在 230 个任务上，使用同一个 M4 模型检查点运行八种主流编码 Harness，虽然顶级评分趋于收敛，但每个任务的 token 成本差异接近三倍。这意味着 Harness 的设计对计算资源消耗有重大影响。论文进一步提出，若 Agent 通过耗尽用户注意力来节省计算，只是将成本转移为“人类注意力税”，因此需要从全系统视角定义效率——即在稀缺资源约束下每单位资源所产出的被接受工作量。该研究值得关注，因为它首次系统量化了 Harness 层对 Agent 效率的显著影响，并提出了超越单纯模型评分的效率评估框架，对 Agent 工程实践和成本优化具有直接指导意义。",
+  "tags": [
+    "Agent",
+    "Harness",
+    "Efficiency",
+    "LLM"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:15:01Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "同一模型在不同 Agent Harness 下 token 成本可相差近三倍，Harness 设计是效率的关键变量。",
+      "仅看任务评分会掩盖资源消耗差异，需引入全系统效率指标（单位稀缺资源的被接受工作量）。",
+      "节省计算若以消耗用户注意力为代价，只是将成本转移为“人类注意力税”，并非真正高效。"
+    ],
+    "tech_category": "research",
+    "audience": "developer"
+  },
+  "version": 1
+}

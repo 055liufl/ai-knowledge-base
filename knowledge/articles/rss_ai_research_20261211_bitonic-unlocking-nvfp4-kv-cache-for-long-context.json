@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261211-107",
+  "title": "BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores",
+  "source_url": "https://arxiv.org/abs/2612.13790",
+  "source_platform": "rss_ai_research",
+  "summary": "BiTonic 是一篇面向长上下文 LLM 解码场景的系统优化工作，针对 NVFP4 低比特 KV Cache 在 Hopper GPU 上解量化开销过大的问题，提出了一套基于 FP8 Tensor Core 的高效执行流水线。NVFP4 通过 4-bit 载荷加分层缩放因子显著降低 KV Cache 存储与带宽压力，但在 Hopper 上反量化成本可能抵消带宽收益。BiTonic 通过三项协同设计解决该矛盾：固定尺度数值预处理、在线分页打包（online paged packing）以及寄存器直连的 K 重建（register-direct K reconstruction），并引入平滑技术处理重建误差。该工作值得关注，因为它直接面向长上下文推理中 KV Cache 显存瓶颈这一核心痛点，在保持 4-bit 存储收益的同时利用 FP8 算力完成高效解码，对提升长上下文 LLM 服务吞吐具有实际工程价值。",
+  "tags": [
+    "KV Cache",
+    "量化",
+    "LLM推理",
+    "GPU优化",
+    "长上下文"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:14:59Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "NVFP4 KV Cache 的瓶颈不在带宽而在 Hopper 上的解量化开销，需软硬件协同设计才能兑现低比特收益",
+      "固定尺度预处理、在线分页打包与寄存器直连 K 重建三者协同，可将 NVFP4 解码映射到 FP8 Tensor Core 执行",
+      "平滑技术用于缓解低比特重建误差，是保证精度可用的关键环节"
+    ],
+    "tech_category": "infra",
+    "audience": "researcher"
+  },
+  "version": 1
+}

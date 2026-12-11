@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261211-079",
+  "title": "When Gates Block Context: Faint Visual Inputs in Multimodal Models",
+  "source_url": "https://arxiv.org/abs/2612.15170",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究多模态模型中视觉输入对门控语言模型梯度的影响。作者发现，将某一视觉输入缩小至接近零时，其答案损失梯度可增大高达23个数量级，但13个已发布的多模态检查点对此反应差异显著：部分模型在第一个模块中恢复残差尺度，另一些则一直停留在归一化下限附近，直到后续的上下文混合模块才恢复。研究揭示了门控机制如何阻断微弱视觉输入的梯度传播，为理解多模态模型训练中的梯度流和视觉监督有效性提供了新视角。该工作值得关注，因为它直接触及多模态模型内部信息路由的核心机制，对模型设计、训练稳定性及视觉-语言对齐策略具有潜在指导意义。",
+  "tags": [
+    "Multimodal",
+    "Gradient Flow",
+    "Gated Models",
+    "Visual Supervision"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:14:08Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "微弱视觉输入的答案损失梯度可增大23个数量级，但不同多模态检查点的响应差异巨大。",
+      "部分模型在第一个模块即恢复残差尺度，另一些则延迟到后续上下文混合模块。",
+      "门控机制可能阻断微弱视觉输入的梯度传播，影响视觉监督的有效性。",
+      "该发现对多模态模型的门控设计与视觉-语言对齐训练策略具有启示意义。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261211-018",
+  "title": "TMerge: Serializable Execution for Concurrent AI Agents at Parallel Speed",
+  "source_url": "https://arxiv.org/abs/2612.14219",
+  "source_platform": "rss_ai_research",
+  "summary": "TMerge 是一篇来自 arXiv 的论文，提出了一种面向并发 AI Agent 的可序列化执行方案。随着通用 AI Agent 和 harness 的爆发式增长，多个 Agent 任务或子 Agent 需要在同一计算机工作区中并发运行，并与人类协同操作，这带来了数据一致性和资源竞争问题。TMerge 的核心思路是将每个 Agent 任务视为可序列化的执行单元，通过合并（merge）机制在保证一致性的前提下实现并行速度。该工作针对当前 Agent 系统在多任务并发场景下的工程痛点，提出了一种更干净的抽象与执行模型，对构建可靠的 Agent 运行时基础设施具有参考价值。",
+  "tags": [
+    "Agent",
+    "Concurrency",
+    "Serializable Execution",
+    "Infra"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:12:11Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "并发 Agent 在同一工作区执行会产生一致性与资源竞争问题，需要系统级抽象来解决",
+      "将 Agent 任务建模为可序列化执行单元，可在保证正确性的同时获得并行性能",
+      "该方案对 Agent 运行时和 harness 的工程实现具有直接指导意义"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}

@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261211-061",
+  "title": "SG-GRPO: Spatially Guided Group-Relative Policy Optimization for GUI Agents",
+  "source_url": "https://arxiv.org/abs/2612.14921",
+  "source_platform": "rss_ai_research",
+  "summary": "SG-GRPO（Spatially Guided Group-Relative Policy Optimization）是一篇针对 GUI 智能体的强化学习训练方法论文。GUI 智能体需要根据屏幕截图执行点击、输入等可验证动作，基于分组的强化学习（如 GRPO）因无需单独训练 critic 而颇具吸引力。然而在困难 GUI 状态下，传统全响应采样产生的分组奖励差异不足，导致相对优势消失，同时生成成本高昂。SG-GRPO 提出空间引导的分组相对策略优化，利用 GUI 场景的空间结构信息来引导采样与优势估计，从而在保持无 critic 架构的同时提升训练信号质量。该工作值得关注，因为它直击 GUI 智能体强化学习中的奖励稀疏与采样低效痛点，为视觉-语言-动作智能体的后训练提供了新思路，对推动可实际部署的 GUI 自动化智能体具有实用价值。",
+  "tags": [
+    "GUI Agent",
+    "RL",
+    "GRPO",
+    "VLM"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:13:34Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "传统 GRPO 在困难 GUI 状态下因分组内奖励差异不足导致相对优势消失，浪费大量生成成本",
+      "SG-GRPO 利用 GUI 的空间结构信息引导采样，提升分组内奖励信号的区分度",
+      "方法保持无 critic 的分组强化学习架构，降低训练复杂度",
+      "该工作为视觉-语言-动作智能体的后训练提供了针对 GUI 场景的优化方向"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

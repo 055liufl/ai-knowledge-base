@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261211-070",
+  "title": "The Bonn EEG dataset was never designed for epilepsy diagnosis",
+  "source_url": "https://arxiv.org/abs/2612.15061",
+  "source_platform": "rss_ai_research",
+  "summary": "该研究对广泛用于癫痫EEG诊断的Bonn大学公开数据集提出根本性质疑。作者指出，该数据集在采集方式上存在严重混杂：健康志愿者采用头皮电极记录，而癫痫患者采用颅内电极记录，两组各仅5人。这种记录方式与人群的双重差异使得模型可能学到的是电极类型或个体特征，而非癫痫本身的神经电生理标志。研究团队用十种开源模型（四种基于特征的分类器和六种深度神经网络）进行验证，考察在该数据集上的高准确率能否预测新患者的诊断表现。这项工作值得关注，因为它直接挑战了AI癫痫诊断文献中大量“接近完美准确率”结论的有效性，提醒研究者和审稿人警惕数据集设计缺陷导致的性能虚高，对医学AI领域的基准评测规范具有警示意义。",
+  "tags": [
+    "EEG",
+    "医学AI",
+    "数据集偏差",
+    "模型评估"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:13:51Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "Bonn EEG数据集中健康组与癫痫组的记录方式不同（头皮 vs 颅内），构成混杂变量，模型可能学到的是电极类型而非疾病特征。",
+      "在该数据集上接近完美的分类准确率不能可靠预测模型对新患者的实际诊断性能。",
+      "每组仅5名受试者的样本规模进一步放大了过拟合与结果不可泛化的风险。",
+      "医学AI研究需要更严格的基准数据集设计与跨中心验证，以避免因数据泄漏或混杂导致的性能虚高。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

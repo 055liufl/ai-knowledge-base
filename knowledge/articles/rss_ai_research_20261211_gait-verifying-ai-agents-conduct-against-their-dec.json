@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261211-123",
+  "title": "GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests",
+  "source_url": "https://arxiv.org/abs/2612.14080",
+  "source_platform": "rss_ai_research",
+  "summary": "GAIT 是一种用于验证 AI Agent 实际行为是否符合其声明意图的框架。该工作针对的核心问题是：Agent 在运行时会声明任务目标，但提示注入、被篡改的工具或模型对齐失效可能导致 Agent 表面执行合法动作、实则追求其他目标，而现有逐动作审计难以发现这种偏离。GAIT 采用联合嵌入预测架构（JEPA），在诚实流量上自监督训练一个目标条件世界模型，对 Agent 的行为轨迹进行预测密度建模，并结合 anytime-valid 统计检验，持续判断实际行为是否偏离声明目标。其价值在于将 Agent 安全从单步权限检查提升到意图一致性验证层面，为 Agent 部署提供了可在线运行、有统计保证的监控手段，对构建可信 Agent 系统具有直接工程意义。",
+  "tags": [
+    "Agent",
+    "AI Safety",
+    "World Model",
+    "Anomaly Detection"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:15:28Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "Agent 安全的关键缺口在于意图与行为的一致性，而非单步动作是否被允许",
+      "目标条件世界模型可对行为轨迹建模，从而检测偏离声明目标的异常",
+      "anytime-valid 检验使监控可在线持续运行并保持统计有效性"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

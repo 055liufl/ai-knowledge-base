@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261211-103",
+  "title": "SeaMem: Structured Evidence Access for Long-Term Agent Memory",
+  "source_url": "https://arxiv.org/abs/2612.13756",
+  "source_platform": "rss_ai_research",
+  "summary": "SeaMem 是一篇关于长期智能体记忆系统的研究论文，指出当前记忆系统通过更丰富的存储或更长的上下文向模型暴露更多历史信息，但作者复现的每个记忆系统在评估中均低于长上下文读取基线——即骨干 LLM 直接在原生上下文窗口中读取原始历史、不使用任何记忆系统。研究发现，长上下文读取在单跳事实整合问题上出错率约为四分之一，而决定答案的关键在于哪些原始记录被访问。SeaMem 提出结构化证据访问（Structured Evidence Access）方法，强调记忆系统的核心不应仅是存储更多或上下文更长，而应精准定位和访问与问题相关的原始证据记录。该工作对长期智能体记忆设计具有重要启示：简单堆叠上下文或存储并非最优，证据检索的结构化与精准性才是提升记忆问答性能的关键。",
+  "tags": [
+    "Agent Memory",
+    "Long-Context",
+    "Retrieval",
+    "LLM"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:14:52Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "现有记忆系统在长期智能体任务中普遍低于直接长上下文读取基线，说明堆叠存储或延长上下文并非有效路径。",
+      "长上下文读取在单跳事实整合问题上仍有约25%的错误率，记忆系统的核心挑战在于精准定位相关原始记录。",
+      "决定答案质量的关键因素是哪些原始证据记录被访问，而非记忆系统的存储丰富度或上下文长度。",
+      "SeaMem 提出结构化证据访问思路，强调记忆系统应围绕证据的精准检索与组织来设计。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

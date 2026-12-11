@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261211-067",
+  "title": "LoopDAS: Delta-Guided Activation Sparsity for Efficient Inference in Looped Language Models",
+  "source_url": "https://arxiv.org/abs/2612.15005",
+  "source_platform": "rss_ai_research",
+  "summary": "LoopDAS 提出了一种针对循环语言模型（Looped Language Models）的免训练激活稀疏方法，以提升推理效率。循环语言模型通过重复应用共享的 Transformer 块来增加有效计算深度，但每个 token 需要多次通过相同的线性投影，导致解码延迟增加。激活稀疏通过为每个投影选择输入通道的子集来加速推理，但现有免训练方法存在不足。LoopDAS 利用循环过程中激活的增量变化（delta）来指导稀疏选择，从而在保持模型性能的同时显著减少计算量。该方法无需额外训练，可直接应用于现有循环模型，为高效推理提供了新思路，尤其适用于需要低延迟的场景。",
+  "tags": [
+    "Activation Sparsity",
+    "Looped Language Models",
+    "Efficient Inference",
+    "Transformer"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:13:45Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "循环语言模型通过重复共享块增加深度，但带来解码延迟问题。",
+      "激活稀疏可减少线性投影计算，但现有免训练方法效果有限。",
+      "LoopDAS 利用循环中的激活增量指导稀疏选择，无需训练即可提升效率。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

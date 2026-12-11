@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261211-133",
+  "title": "How Missing Labels Change Focal-Loss Comparisons in Pedestrian Attribute Recognition",
+  "source_url": "https://arxiv.org/abs/2612.14191",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究行人属性识别（Pedestrian Attribute Recognition, PAR）中缺失标签对损失函数比较的影响。作者将 PETA 和 PA-100K 数据集合并为包含 20 个目标属性的数据集，其中 PA-100K 有 14 个属性没有映射标注。研究重新评估了 12 个 ResNet-18 检查点，这些模型在训练和选择时将未标注条目编码为负样本。核心问题是：将未标注属性视为负样本是否会改变二元交叉熵（BCE）与焦点损失（Focal Loss）之间的比较结论。该工作值得关注，因为它揭示了在真实场景中标签缺失普遍存在时，损失函数选择可能被数据标注策略所混淆，提醒研究者在 PAR 及类似多标签任务中需谨慎处理缺失标签，避免得出有偏的模型比较结论。",
+  "tags": [
+    "Pedestrian Attribute Recognition",
+    "Focal Loss",
+    "Missing Labels",
+    "Multi-label Classification"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:15:45Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "将未标注属性视为负样本会引入标签噪声，可能扭曲 BCE 与 Focal Loss 的比较结果。",
+      "在 PAR 数据集（如 PA-100K）中，大量属性缺乏标注，直接当作负样本训练和评估存在偏差风险。",
+      "损失函数的选择应结合标签缺失机制进行考量，而非仅基于完整标注假设下的实验结论。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

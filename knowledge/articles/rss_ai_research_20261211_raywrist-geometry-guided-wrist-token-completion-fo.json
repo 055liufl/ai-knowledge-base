@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261211-025",
+  "title": "RayWrist: Geometry-Guided Wrist-Token Completion for Frozen Vision-Language-Action Models",
+  "source_url": "https://arxiv.org/abs/2612.14342",
+  "source_platform": "rss_ai_research",
+  "summary": "RayWrist 提出了一种针对预训练视觉-语言-动作模型（VLA）的适配器方法，用于在部署时手腕视角缺失的情况下补全手腕特征。该方法保持预训练的视觉编码器和策略网络完全冻结，仅训练一个轻量适配器。其核心创新在于利用机器人-相机几何关系选择以工具为中心的裁剪区域，以暴露局部交互线索，并将这些特征组织在工具坐标系网格中。随后，一个可学习的读出模块沿手腕相机方向聚合空间证据，从而完成缺失的手腕令牌。这项工作值得关注，因为它解决了 VLA 模型在实际部署中常见的传感器缺失问题，且无需微调大模型，具有较高的实用性和部署友好性，为机器人操作中的多视角鲁棒性提供了新思路。",
+  "tags": [
+    "VLA",
+    "机器人操作",
+    "多模态学习",
+    "特征补全"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:12:25Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "通过冻结预训练 VLA 模型并仅训练轻量适配器，实现了手腕视角缺失下的特征补全，避免了昂贵的全模型微调。",
+      "利用机器人-相机几何先验选择工具中心裁剪，并将特征组织在工具坐标系网格中，有效保留了局部交互线索。",
+      "可学习的读出模块沿手腕相机方向聚合空间证据，为缺失视角提供了结构化的特征重建方式。",
+      "该方法提升了 VLA 模型在传感器不完整场景下的部署鲁棒性，对实际机器人应用具有参考价值。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

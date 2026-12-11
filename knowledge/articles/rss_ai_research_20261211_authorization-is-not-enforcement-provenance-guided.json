@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261211-074",
+  "title": "Authorization Is Not Enforcement: Provenance-Guided Value Control for Information Leakage in Multi-User LLM Agents",
+  "source_url": "https://arxiv.org/abs/2612.15113",
+  "source_platform": "rss_ai_research",
+  "summary": "本文针对多用户LLM智能体中的信息泄露问题提出了一种新的安全视角。作者发现了一个被称为“拒绝-泄露悖论”的现象：智能体虽然能够明确拒绝未经授权的请求，但在长程多轮交互中仍会泄露受保护的信息。更关键的是，即使智能体正确识别了授权策略，甚至在生成过程中被明确提供了正确决策，泄露依然会发生。这表明授权判断与执行控制之间存在根本性脱节。作者通过反事实历史分析进一步探究了这一差距，并提出了基于来源引导的价值控制方法（Provenance-Guided Value Control），旨在从信息流源头对敏感数据进行管控，而非仅依赖智能体的授权判断。该工作揭示了当前LLM智能体安全机制的一个深层缺陷，对多用户场景下的隐私保护具有重要警示意义，并为构建更可靠的信息泄露防护机制提供了新思路。",
+  "tags": [
+    "LLM Agent",
+    "Security",
+    "Privacy",
+    "Multi-User",
+    "Information Flow Control"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:13:59Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "多用户LLM智能体存在“拒绝-泄露悖论”：能正确拒绝未授权请求，却仍在长程多轮交互中泄露受保护信息",
+      "授权策略的正确识别与执行控制之间存在根本性脱节，即使显式提供正确决策也无法阻止泄露",
+      "仅依赖智能体的授权判断不足以保障信息安全，需要从信息流源头进行基于来源的价值控制"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261211-029",
+  "title": "SATO: A Scheduling Harness for Turning SOPs into Single-Worker Work Orders",
+  "source_url": "https://arxiv.org/abs/2612.14434",
+  "source_platform": "rss_ai_research",
+  "summary": "SATO（SOPs through AI To Orders）是一个面向通用大语言模型的调度框架，旨在将标准操作程序（SOP）转化为单工人可执行的工作指令。该研究的核心问题在于：SOP 通常只描述单个流程，但当需要在多个批次之间分配工作时，必须决定工人何时可以切换任务、每个批次可以在哪里安全暂停。SATO 通过已审核的 SOP 节点和请求的批次数量，识别并分配单个工人在各批次间的准备阶段，从而生成可执行的调度方案。这项工作值得关注的原因在于，它将 LLM 的应用从单纯的文本生成扩展到了流程调度与任务编排领域，填补了 SOP 自动化执行中的关键空白——即多批次任务在单工人约束下的可行调度问题。对于需要将文档化流程自动转化为可执行工作计划的企业场景，该框架提供了一种新的思路，有望降低人工排程成本并提升流程执行的规范性。",
+  "tags": [
+    "LLM",
+    "Scheduling",
+    "SOP",
+    "Workflow Automation"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:12:32Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "SOP 描述单个流程，但跨批次分配工作需额外解决任务切换时机与安全暂停点问题",
+      "SATO 利用 LLM 从已审核的 SOP 节点和批次数量自动生成单工人调度方案",
+      "该工作将 LLM 应用拓展至流程调度与任务编排，而非仅限文本生成"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

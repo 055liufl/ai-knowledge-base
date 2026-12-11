@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261211-091",
+  "title": "EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator",
+  "source_url": "https://arxiv.org/abs/2612.15347",
+  "source_platform": "rss_ai_research",
+  "summary": "EvoHint 是一个面向语言模型智能体训练的新框架，核心思想是让「提示」本身也随智能体策略的演化而动态调整。传统上，自然语言提示被用来引导智能体行为，但提示是否有用高度依赖于智能体当前策略，且随着训练推进，原本有效的提示可能失效。EvoHint 通过联合训练一个智能体和一个专门的「反思性提示生成器」来解决这一问题：提示生成器以智能体自身的尝试轨迹为条件，并利用任务结果奖励进行优化，从而生成与当前策略相匹配的指导。该工作将提示从静态的人工设计或一次性生成，转变为可学习、可随训练共同进化的组件，为智能体训练中的「脚手架」设计提供了新思路。其价值在于把提示工程从手工调参推向端到端优化，有望提升智能体在复杂任务中的学习效率和最终表现，对研究智能体训练与提示优化的开发者具有参考意义。",
+  "tags": [
+    "Agent",
+    "Prompt Optimization",
+    "Reinforcement Learning",
+    "LLM"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:14:31Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "提示的有效性依赖于智能体当前策略，静态提示会随训练推进而失效，因此提示需要与策略共同演化。",
+      "通过以智能体自身尝试为条件并用任务结果奖励优化提示生成器，可将提示工程转化为可学习的端到端组件。",
+      "联合训练智能体与提示生成器形成反馈闭环，使反思性指导能持续适配智能体的学习进度。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

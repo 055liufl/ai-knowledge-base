@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261211-147",
+  "title": "SpireNet: Search-Free Reinforcement Learning across Six Characters in Slay the Spire 2",
+  "source_url": "https://arxiv.org/abs/2612.14299",
+  "source_platform": "rss_ai_research",
+  "summary": "SpireNet 是一个针对《杀戮尖塔2》六名角色分别训练的强化学习策略家族，采用异步强化学习训练，并在原始游戏引擎中贪婪部署。在构建版本 0.114.0 上，六个公开检查点在标准开发面板的 6000 场普通单人 Ascension-10 对局中赢得 5510 场，每名角色各进行 1000 次运行。该工作的核心挑战在于卡牌构筑类游戏中的长期规划：智能体在得知将遭遇哪些敌人和奖励之前就需要选择卡牌，且不同角色具有截然不同的机制与策略空间。SpireNet 通过为每个角色训练专用策略而非单一通用模型，结合异步 RL 与无搜索的贪婪部署，在极高难度（Ascension-10）下实现了约 91.8% 的胜率，展示了强化学习在复杂卡牌构筑与 roguelike 游戏中的强大潜力，也为游戏 AI 与序列决策研究提供了可复现的基准和公开检查点。",
+  "tags": [
+    "Reinforcement Learning",
+    "Game AI",
+    "Deck-building",
+    "Roguelike"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:16:10Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "为每个角色训练专用策略而非单一通用模型，能有效应对不同角色机制带来的策略空间差异。",
+      "异步强化学习结合无搜索的贪婪部署，在 Ascension-10 高难度下达到约 91.8% 胜率，证明无需在线搜索也能实现强性能。",
+      "卡牌构筑类游戏的核心难点是长期规划与信息不完全下的决策，SpireNet 为这类序列决策问题提供了可复现的基准。",
+      "公开六个检查点与标准开发面板评估协议，有助于推动游戏 AI 研究的可比较性与可复现性。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

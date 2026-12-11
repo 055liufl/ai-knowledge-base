@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261211-017",
+  "title": "Budget-Conditioned Operator Scheduling for Language Model Program Search",
+  "source_url": "https://arxiv.org/abs/2612.14209",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出预算条件算子调度（BCOS），一种用于语言模型程序搜索的滚动时域策略。在测试时程序搜索中，策略需要在选择算子的同时保留足够预算以利用反馈。BCOS 在开发问题上拟合成对的算子转移，并在令牌和请求受限的树的每个节点上应用相同的终端公共分数目标。研究发现，修复和变异算子需要比全新采样更大的提示预留。该方法为语言模型程序搜索中的预算分配与算子选择提供了系统性解决方案，值得关注，因为它将预算约束显式纳入搜索策略，提升了测试时计算资源的利用效率。",
+  "tags": [
+    "LLM",
+    "Program Search",
+    "Test-time Compute",
+    "Scheduling"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:12:09Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "BCOS 采用滚动时域策略，在令牌和请求约束下动态选择算子，平衡探索与预算保留。",
+      "不同算子（如修复、变异、全新采样）需要不同的提示预算预留，修复和变异需求更大。",
+      "在每个搜索树节点应用统一的终端公共分数目标，确保预算分配与最终性能对齐。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

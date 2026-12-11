@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261211-020",
+  "title": "Rolling KV Caches for Efficient Streaming Inference of Time-Series Foundation Models",
+  "source_url": "https://arxiv.org/abs/2612.14237",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文针对时间序列基础模型在流式推理中的效率问题提出了一种滚动KV缓存方法。传统时间序列基础模型虽然能提供准确的零样本预测，但流式推理成本高昂：每当新数据到达时，输入窗口滑动一个patch，而常规推理需要重新编码整个窗口。语言模型常用的仅追加式KV缓存不适用，因为滑动窗口还会驱逐最旧的patch，并导致幸存状态变得陈旧。作者引入滚动KV缓存，将跨窗口重用视为有界陈旧性，并设计了逐层KV缓存机制。这项工作值得关注，因为它解决了时间序列基础模型在实际流式部署中的关键瓶颈，有望显著降低推理延迟和计算开销，推动时间序列模型在实时监控、金融预测等场景的落地。",
+  "tags": [
+    "Time-Series",
+    "KV Cache",
+    "Streaming Inference",
+    "Foundation Models"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:12:15Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "流式推理中滑动窗口导致传统KV缓存失效，因为需要同时驱逐旧patch并处理幸存状态的陈旧性",
+      "将跨窗口重用建模为有界陈旧性，为缓存重用提供了理论框架",
+      "逐层KV缓存设计可能平衡计算效率与预测精度",
+      "该方法有望降低时间序列基础模型在实时场景中的推理成本"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

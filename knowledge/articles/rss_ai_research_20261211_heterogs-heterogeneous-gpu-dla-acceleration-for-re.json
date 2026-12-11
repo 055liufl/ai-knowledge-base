@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261211-033",
+  "title": "HeteroGS : Heterogeneous GPU-DLA Acceleration for Real-Time 3D Gaussian Splatting on Edge Devices",
+  "source_url": "https://arxiv.org/abs/2612.14477",
+  "source_platform": "rss_ai_research",
+  "summary": "HeteroGS 提出了一种面向边缘设备的异构 GPU-DLA 加速方案，用于实时 3D 高斯泼溅（3DGS）渲染。3DGS 通过数百万显式高斯基元表示三维场景，相比 NeRF 方法在实时新视角合成上效率更高，但在资源受限的嵌入式平台上部署仍面临挑战，主要瓶颈在于光栅化阶段需要对所有覆盖像素执行顺序 alpha 混合操作。该工作利用 GPU 与 DLA（深度学习加速器）的异构协同来突破这一瓶颈，属于面向边缘端实时 3D 渲染的系统级优化研究。其价值在于将 3DGS 从高端 GPU 推向嵌入式与移动端，对 AR/VR、机器人感知、移动端三维内容生成等场景具有直接意义，同时为异构加速器协同调度 3D 渲染管线提供了新思路。",
+  "tags": [
+    "3DGS",
+    "边缘计算",
+    "异构加速",
+    "实时渲染"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:12:40Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "3DGS 在边缘设备部署的核心瓶颈是光栅化阶段的顺序 alpha 混合，而非高斯基元表示本身",
+      "GPU 与 DLA 的异构协同可针对渲染管线不同阶段分工，提升嵌入式平台实时性",
+      "该方向推动 3DGS 从高端 GPU 走向移动端与 AR/VR 等资源受限场景"
+    ],
+    "tech_category": "infra",
+    "audience": "researcher"
+  },
+  "version": 1
+}

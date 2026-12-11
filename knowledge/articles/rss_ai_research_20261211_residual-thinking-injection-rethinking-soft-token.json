@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261211-035",
+  "title": "Residual Thinking Injection: Rethinking Soft Token Signals for LLM Reasoning Enhancement",
+  "source_url": "https://arxiv.org/abs/2612.14564",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文针对自回归解码中软 next-token 分布被坍缩为单一硬 token、导致模型对备选续写的不确定性信息不可逆丢失的问题，提出 Residual Thinking Injection（残差思维注入）方法。作者指出，近期无需训练的 Soft Thinking 方法通过用软混合表示替换输入嵌入并配合基于熵的停止规则来重新注入该信号，但存在中心偏移问题。本文以已发射的嵌入为中心构造混合表示，从而更精确地刻画不确定性残差，并将其作为残差信号注入后续解码过程，以增强 LLM 的推理能力。该工作属于推理增强与解码策略交叉方向，无需额外训练即可应用，对关注 LLM 推理性能优化、解码机制改进的研究者和工程师具有参考价值，也为理解软 token 信号的有效利用方式提供了新视角。",
+  "tags": [
+    "LLM",
+    "推理增强",
+    "解码策略",
+    "软token"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:12:44Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "自回归解码将软分布坍缩为硬 token，会不可逆地丢失模型对备选续写的不确定性信息",
+      "Soft Thinking 等免训练方法通过软混合输入嵌入重新注入该信号，但混合中心的选择影响效果",
+      "以已发射嵌入为中心构造残差混合，可更准确地保留不确定性信号并增强推理",
+      "该方法无需额外训练，属于解码阶段的轻量级推理增强策略"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

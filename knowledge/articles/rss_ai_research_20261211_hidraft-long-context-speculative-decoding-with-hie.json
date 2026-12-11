@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261211-028",
+  "title": "HiDraft: Long Context Speculative Decoding with Hierarchical Drafter KV",
+  "source_url": "https://arxiv.org/abs/2612.14420",
+  "source_platform": "rss_ai_research",
+  "summary": "HiDraft 是一种针对长上下文场景的免训练、无损推测解码方法，旨在解决滑动窗口草稿模型（drafter）在长上下文下因无法读取远距离上下文而导致接受长度下降的问题。传统滑动窗口草稿模型虽然能限制 KV 内存和草稿时间，但在 256K token 时接受长度最多下降 43%。HiDraft 通过在每个验证步骤中利用目标模型的注意力来选择页面，为滑动窗口草稿模型提供远距离上下文，同时保持其窗口级别的内存和草稿时间开销。该方法无需额外训练，且不损失生成质量，显著提升了长上下文推测解码的效率。该工作对于需要高效长文本生成的 LLM 推理场景具有重要价值，尤其适用于对延迟敏感且上下文极长的应用。",
+  "tags": [
+    "Speculative Decoding",
+    "Long Context",
+    "LLM Inference",
+    "KV Cache"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:12:30Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "滑动窗口草稿模型在长上下文下接受长度显著下降，HiDraft 通过目标模型注意力选择页面来提供远距离上下文，无需训练且无损。",
+      "HiDraft 在保持窗口级别内存和草稿时间的同时，恢复了远距离上下文信息，解决了长上下文推测解码的效率瓶颈。",
+      "该方法适用于 256K 及以上 token 的长上下文场景，有望提升 LLM 长文本生成的推理速度。"
+    ],
+    "tech_category": "infra",
+    "audience": "researcher"
+  },
+  "version": 1
+}

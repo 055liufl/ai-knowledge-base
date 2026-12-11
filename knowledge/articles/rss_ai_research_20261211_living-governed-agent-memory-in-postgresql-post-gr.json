@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261211-016",
+  "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
+  "source_url": "https://arxiv.org/abs/2612.14093",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出了一种在PostgreSQL数据库内实现的长期智能体记忆系统，名为post-graph-rag（v1.23-v1.27）。针对现有基于图检索增强生成（Graph RAG）的智能体记忆在索引后出现的失效问题——如信息源过时或撤回、共享实体桥接冲突时代、扁平实体图丢失主题结构、模式漂移未受检查等——作者设计了三个严格可加的生命周期层。核心创新包括：连续时间衰减信号（Continuous-Time Decaying Signals），用于建模记忆的时效性；概念覆盖层（Concept Overlays），用于恢复主题结构；以及自审计本体（Self-Auditing Ontologies），用于检测和应对模式漂移。系统避免了破坏性覆盖和SQL DELETE操作，从而保留历史召回能力并满足最小权限审计数据库的要求。该工作将智能体记忆的生命周期管理从检索阶段前移到索引阶段，为构建可靠、可审计、长期运行的智能体记忆提供了新思路，值得关注。",
+  "tags": [
+    "Agent Memory",
+    "PostgreSQL",
+    "Graph RAG",
+    "Ontology",
+    "Lifecycle Management"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:12:07Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "长期智能体记忆的失效不仅发生在检索阶段，更关键的是索引后的生命周期管理问题，如信息源过时、实体冲突和模式漂移。",
+      "通过连续时间衰减信号、概念覆盖层和自审计本体三个可加层，在单一PostgreSQL数据库内实现记忆的时效性、主题结构和模式自省。",
+      "避免破坏性覆盖和SQL DELETE操作，保留历史召回能力并满足最小权限审计数据库的安全要求。"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}

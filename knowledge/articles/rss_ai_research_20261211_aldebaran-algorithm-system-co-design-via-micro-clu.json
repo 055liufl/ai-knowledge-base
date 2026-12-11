@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261211-009",
+  "title": "Aldebaran: Algorithm-system Co-design via Micro-cluster Balancing and Adaptive Query Searching for Retrieval-Augmented Generation",
+  "source_url": "https://arxiv.org/abs/2612.13965",
+  "source_platform": "rss_ai_research",
+  "summary": "本文提出 Aldebaran，一种面向检索增强生成（RAG）的算法-系统协同设计方法，旨在解决分布式向量数据存储中检索延迟和吞吐量的瓶颈问题。现有工作通过分区数据存储并将查询路由到相关分片来降低检索开销，但由于分区间的负载不均衡以及固定的搜索参数导致性能浪费，仍有显著优化空间。Aldebaran 通过微集群均衡（Micro-cluster Balancing）和自适应查询搜索（Adaptive Query Searching）两项核心技术，在算法层面优化分区负载分布，在系统层面动态调整搜索参数以适应查询特征，从而实现检索效率的协同提升。该工作值得关注，因为它从算法与系统联合优化的角度切入 RAG 基础设施的关键痛点，有望显著降低大规模 RAG 系统的检索延迟并提高吞吐量，对构建高效、可扩展的 RAG 服务具有重要实践意义。",
+  "tags": [
+    "RAG",
+    "向量检索",
+    "分布式系统",
+    "负载均衡"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:11:53Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "现有 RAG 分布式向量存储的分区路由方法因负载不均衡和固定搜索参数而存在显著性能浪费",
+      "微集群均衡技术可在算法层面优化分区负载分布，减少热点分片带来的延迟",
+      "自适应查询搜索根据查询特征动态调整搜索参数，避免固定参数造成的计算浪费",
+      "算法-系统协同设计是提升大规模 RAG 检索效率的有效路径"
+    ],
+    "tech_category": "infra",
+    "audience": "researcher"
+  },
+  "version": 1
+}

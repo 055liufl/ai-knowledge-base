@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261211-098",
+  "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+  "source_url": "https://arxiv.org/abs/2612.15475",
+  "source_platform": "rss_ai_research",
+  "summary": "CLEER-Text 是一个用于估算闭源 AI 模型推理能耗的经验框架，旨在解决闭源模型因无法直接访问内部结构而难以量化其环境影响的难题。该方法通过测试经过活跃参数剪枝的开源权重模型作为代理，建立能耗与模型参数之间的映射关系，进而推断闭源模型在预填充（prefill）和输出（output）阶段的能耗均值和标准差。该工作值得关注的原因在于：随着 AI 模型使用规模激增，其环境足迹的量化与追踪变得至关重要，而闭源模型（如 GPT-4、Claude 等）的能耗数据长期不透明。CLEER-Text 提供了一种可操作的间接估算路径，为研究者、开发者和政策制定者评估 AI 的环境成本提供了方法论基础，同时也为模型部署的能效优化提供了参考依据。",
+  "tags": [
+    "能耗估算",
+    "闭源模型",
+    "模型剪枝",
+    "绿色AI"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:14:43Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "通过活跃参数剪枝的开源模型作为代理，可间接估算闭源模型的推理能耗，弥补了闭源模型能耗数据不透明的空白。",
+      "该方法分别针对预填充和输出 token 给出能耗的均值与标准差，提供了更细粒度的能耗刻画。",
+      "AI 环境影响的量化与追踪正成为重要研究方向，CLEER 框架为绿色 AI 评估提供了可复用的方法论。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

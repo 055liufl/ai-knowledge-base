@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261211-019",
+  "title": "CEPlace: Nonsmooth Global Placement via Collapse-Expand Alternation",
+  "source_url": "https://arxiv.org/abs/2612.14236",
+  "source_platform": "rss_ai_research",
+  "summary": "CEPlace 提出了一种面向芯片物理设计的非光滑全局布局（Global Placement, GP）新方法。主流全局布局算法通常优化线长与密度的光滑代理目标，但实际布局质量却由非光滑的精确半周长线长（HPWL）和线性总网格溢出量来评估，这种目标不一致导致优化效果受限。直接优化这些非光滑指标面临三大困难：局部更新难以纠正大规模错位；HPWL 次梯度仅作用于极端引脚，可用的更新方向过少；以及密度溢出指标的非光滑性使传统梯度方法失效。CEPlace 通过“坍缩-扩张交替”（Collapse-Expand Alternation）策略应对上述挑战，在非光滑目标上实现全局布局优化。该工作值得关注，因为它直面 EDA 布局中目标函数与评估指标不匹配这一根本问题，有望提升芯片布局质量与收敛效率，对 VLSI 物理设计研究者与工程实践者具有参考价值。",
+  "tags": [
+    "EDA",
+    "Global Placement",
+    "Non-smooth Optimization",
+    "VLSI"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:12:13Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "主流全局布局优化光滑代理目标，而质量评估使用非光滑精确 HPWL 与线性网格溢出，存在目标不一致问题",
+      "直接优化非光滑指标面临局部更新难纠大范围错位、HPWL 次梯度更新方向过少等困难",
+      "Collapse-Expand 交替策略为在非光滑目标上实现全局布局提供了新思路"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

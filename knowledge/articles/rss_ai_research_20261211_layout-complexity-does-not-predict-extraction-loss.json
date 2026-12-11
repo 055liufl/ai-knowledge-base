@@ -1,0 +1,33 @@
+{
+  "id": "rss-ai-research-20261211-023",
+  "title": "Layout Complexity Does Not Predict Extraction Loss: A Pre-Registered Test of a Routing Signal for Small and Large Language Models",
+  "source_url": "https://arxiv.org/abs/2612.14284",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文针对文档处理流水线中的推理成本优化问题，提出并检验了一种基于文档布局复杂度的路由信号。核心思路是：若PDF文本可干净提取，则用纯文本抽取加小语言模型（SLM）处理；否则路由至OCR、视觉语言模型（VLM）或更大模型。理想的路由信号应在推理前以极低成本计算，而文档的结构复杂度看似是自然选择。作者进行了一项预注册实验，测试布局复杂度是否能预测廉价抽取路径的损失。结果表明，布局复杂度并不能可靠预测抽取损失，这一发现挑战了以视觉复杂度作为路由依据的直觉假设，对构建高效、低成本的文档理解流水线具有重要实践意义，提示需要寻找更有效的预推理路由信号。",
+  "tags": [
+    "Document AI",
+    "Routing",
+    "SLM",
+    "VLM",
+    "PDF Extraction"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:12:21Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "文档布局复杂度不能可靠预测文本抽取损失，不宜作为预推理路由信号。",
+      "低成本路由信号需在推理前计算，且开销应远小于所节省的推理成本。",
+      "预注册实验设计增强了结论的可信度，否定了基于视觉复杂度的直觉性路由假设。",
+      "该发现对构建SLM/VLM混合文档处理流水线具有直接指导意义。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

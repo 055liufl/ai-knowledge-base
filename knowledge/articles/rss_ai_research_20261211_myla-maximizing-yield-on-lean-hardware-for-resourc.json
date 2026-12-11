@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261211-004",
+  "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+  "source_url": "https://arxiv.org/abs/2612.13878",
+  "source_platform": "rss_ai_research",
+  "summary": "Myla 是一个面向资源受限 CPU-GPU 系统的本地 MoE 推理运行时，旨在让老旧 GPU 工作站和计算集群重新获得对现代 MoE 模型的高效支持。当前主流推理软件不断向新硬件倾斜，导致旧设备在新兴负载上支持有限、性能低下。Myla 的核心思路是不再把 CPU 当作被动的卸载设备，而是将其提升为一等计算引擎，根据各设备的实际能力动态分配 MoE 专家计算任务，从而在异构、低资源环境中最大化吞吐与利用率。该工作值得关注，因为它直接回应了学术界和工业界普遍存在的旧硬件复用需求，降低了 MoE 推理的硬件门槛，并为异构协同推理提供了新的调度范式。",
+  "tags": [
+    "MoE",
+    "Inference",
+    "Heterogeneous Computing",
+    "Runtime"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:11:42Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "将 CPU 从被动卸载设备升级为一等计算引擎，是提升旧硬件 MoE 推理性能的关键",
+      "针对资源受限异构系统做运行时级自适应调度，比单纯依赖新硬件更实用",
+      "MoE 的稀疏专家结构天然适合在 CPU-GPU 间做细粒度任务划分"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}

@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261211-007",
+  "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+  "source_url": "https://arxiv.org/abs/2612.13924",
+  "source_platform": "rss_ai_research",
+  "summary": "PatchlessBench 是一项针对编码智能体（Coding Agents）在「无补丁窗口」（patchless window）内识别高危漏洞修复能力的新基准测试。所谓无补丁窗口，是指开源软件漏洞修复已提交至公开仓库、但官方安全公告尚未发布的这段时间。在此期间，修复代码对所有人可见，却没有任何安全扫描器会标记它——攻击者可以阅读提交并逆向推断漏洞，而防御方依赖的扫描工具因等待公告而保持沉默。对于近期的高危修复，这一窗口几乎总是处于开放状态。该工作构建了基准来评估编码智能体能否仅凭代码提交本身，在缺乏公告信息的情况下识别出高危安全修复。其价值在于揭示了一个被现有安全工具链忽视的关键盲区：传统扫描器以公告为触发条件，天然滞后于攻击者的信息获取速度，而具备代码理解能力的智能体有望填补这一时间差。该基准为评估和推动智能体在真实安全场景中的主动防御能力提供了量化标准，对安全工具开发者、开源维护者和智能体研究者均具有参考意义。",
+  "tags": [
+    "Coding Agent",
+    "Security",
+    "Benchmark",
+    "Vulnerability Detection"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:11:49Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "无补丁窗口是安全工具链的系统性盲区：修复已公开但公告未发布，扫描器沉默而攻击者可提前利用。",
+      "编码智能体有望通过直接理解代码提交来识别高危修复，弥补传统扫描器依赖公告的滞后性。",
+      "该基准将智能体的代码理解能力置于真实安全防御场景中评估，推动主动式漏洞发现研究。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

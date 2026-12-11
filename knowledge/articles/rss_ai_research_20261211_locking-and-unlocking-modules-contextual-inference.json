@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261211-014",
+  "title": "Locking and Unlocking Modules: Contextual Inference From Motor Learning for Adaptive Agents",
+  "source_url": "https://arxiv.org/abs/2612.14069",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出了一种名为因子化上下文推断（FCI）的方法，用于解决组合式智能体（包含感知、动力学、控制等模块）在适应新环境时如何避免覆盖已正确模块的问题。传统方法在共享误差混合多个模块影响时难以定位错误来源，而FCI借鉴运动学习中的误差归因机制，为每个模块维护一个粘性中餐馆过程（CRP）上下文记忆，并通过联合后验推断哪些模块发生了变化，从而从受保护的基础模型中解锁这些模块进行门控更新。该方法的核心创新在于将模块锁定与解锁机制与上下文推断结合，使智能体能够在保持已有准确模型的同时适应新任务。该工作对自适应智能体、持续学习与模块化系统设计具有参考价值，尤其适用于需要在线适应且避免灾难性遗忘的机器人控制与强化学习场景。",
+  "tags": [
+    "Adaptive Agents",
+    "Continual Learning",
+    "Modular Systems",
+    "Contextual Inference"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:12:03Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "借鉴运动学习的误差归因机制，将共享误差分解到具体模块，避免错误更新已正确的模块。",
+      "每个模块维护粘性中餐馆过程上下文记忆，实现模块级别的锁定与解锁，保护基础模型不被覆盖。",
+      "联合后验推断变化模块，支持在混合误差影响下进行门控式自适应更新。",
+      "为模块化智能体的持续学习与灾难性遗忘问题提供了一种生物启发的解决方案。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

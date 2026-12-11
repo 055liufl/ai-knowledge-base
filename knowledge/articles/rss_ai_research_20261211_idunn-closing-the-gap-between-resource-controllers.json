@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261211-115",
+  "title": "Idunn: Closing the Gap Between Resource Controllers and the Real Systems They Control",
+  "source_url": "https://arxiv.org/abs/2612.13934",
+  "source_platform": "rss_ai_research",
+  "summary": "本文提出 Idunn，旨在解决资源控制器与其所控制的真实系统之间的建模差距问题。资源控制器通过系统模型预测延迟对资源的响应，以最小成本满足延迟 SLO。然而，模型不可避免地省略真实系统的许多特征，多数省略无害，但部分关键省略（如网络）会导致控制器错误归因延迟，从而做出错误决策。Idunn 通过识别并补偿这些关键模型缺陷，缩小控制器与实际系统之间的差距，提升资源分配的准确性与鲁棒性。该工作对云原生资源调度、SLO 保障和自动扩缩容系统具有重要参考价值，尤其适用于网络等外部因素显著影响延迟的场景。",
+  "tags": [
+    "Resource Controller",
+    "SLO",
+    "Cloud Native",
+    "System Modeling"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:15:14Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "资源控制器的系统模型常省略真实系统的关键特征（如网络），导致延迟归因错误和资源分配失准。",
+      "Idunn 通过识别并补偿关键模型缺陷，缩小控制器与实际系统之间的差距。",
+      "该工作对云原生环境下的 SLO 保障和自动扩缩容具有实际指导意义。"
+    ],
+    "tech_category": "infra",
+    "audience": "researcher"
+  },
+  "version": 1
+}

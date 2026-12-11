@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261211-140",
+  "title": "Average Forgetting Hides Individual Leaks: Risk-Sensitive Constrained Unlearning for Language Models",
+  "source_url": "https://arxiv.org/abs/2612.14254",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文指出语言模型机器遗忘领域的一个关键盲点：现有方法（如NPO、GradDiff及近期分布鲁棒方法）通常优化平均遗忘损失，但平均指标良好并不意味着个体数据不可提取。作者在合成企业机密和TOFU基准上实验发现，这些方法训练后的模型平均遗忘负对数似然甚至优于重训练参考模型，但在随机解码下仍会泄露个别条目。为此，作者提出风险敏感的约束遗忘方法，旨在控制个体层面的泄露风险而非仅优化平均值。该工作值得关注，因为它揭示了当前遗忘评估体系的系统性缺陷，并给出了更贴近实际隐私需求的解决思路，对模型安全、合规部署及遗忘基准设计均有重要参考价值。",
+  "tags": [
+    "Machine Unlearning",
+    "Privacy",
+    "LLM Security",
+    "Evaluation"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:15:58Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "平均遗忘损失低不代表个体数据不可提取，现有NPO、GradDiff等方法在随机解码下仍会泄露个别条目。",
+      "在合成企业机密和TOFU基准上，部分遗忘模型的平均遗忘NLL甚至优于重训练参考模型，说明平均指标具有误导性。",
+      "提出风险敏感的约束遗忘方法，将优化目标从平均遗忘转向控制个体层面的泄露风险。",
+      "该工作提示机器遗忘的评估基准需要引入个体级、随机解码下的提取测试。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

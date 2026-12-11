@@ -1,0 +1,33 @@
+{
+  "id": "rss-ai-research-20261211-127",
+  "title": "The Agent Runs in Ring 3: An Operating System Kernel for LLM Agents (AaOS)",
+  "source_url": "https://arxiv.org/abs/2612.14107",
+  "source_platform": "rss_ai_research",
+  "summary": "本文提出 AaOS，一种面向 LLM Agent 的操作系统内核架构，核心思想是将 Agent 视为不可信程序运行在 Ring 3 用户态，由内核在 Ring 0 强制执行安全策略。当前 LLM Agent 以用户权限写文件、执行 shell、发送网络请求，却会遵循攻击者植入在网页、工具描述和文件中的指令，形成提示注入攻击面。现有防御都位于 Agent 内部，通过文本过滤或单工具管控实现，因此 Agent 自身可以影响防御逻辑，shell 可绕过限制，且效果一旦离开本机便无法召回。AaOS 借鉴操作系统对不可信程序的经典解法——引用监控器（reference monitor），将权限检查下沉到 Agent 无法篡改的内核层，对所有系统调用和副作用进行统一拦截、审计与撤销。该工作值得关注，因为它首次系统性地将 OS 安全模型引入 Agent 安全领域，把提示注入从'模型对齐问题'重新定义为'系统架构问题'，为构建可验证、可撤销、最小权限的 Agent 运行时提供了新范式，对 Agent 平台与基础设施开发者具有直接参考价值。",
+  "tags": [
+    "Agent",
+    "Security",
+    "OS",
+    "Prompt Injection",
+    "Sandbox"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:15:35Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "现有 Agent 防御位于 Agent 内部，可被 Agent 自身影响或被 shell 绕过，无法形成可信边界",
+      "将 Agent 视为不可信程序置于 Ring 3，由内核引用监控器在 Ring 0 统一执行权限检查，可从根本上隔离提示注入的影响",
+      "操作系统安全模型中的最小权限、系统调用拦截与副作用撤销机制可直接迁移到 Agent 运行时设计",
+      "Agent 安全应从模型对齐问题转向系统架构问题，通过内核级强制策略实现可验证与可撤销的执行"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}

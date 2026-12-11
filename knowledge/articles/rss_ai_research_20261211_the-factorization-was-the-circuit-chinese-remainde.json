@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261211-122",
+  "title": "The Factorization Was the Circuit: Chinese Remainder Theorem in Transformers",
+  "source_url": "https://arxiv.org/abs/2612.14046",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究小型Transformer在模幂运算任务（a^b mod p）中出现的涌现算法。作者训练了25个单层无LayerNorm的Transformer，在grokking后均实现完美泛化。通过逆向工程，发现模型首先将答案重写为g^γ，其中γ = log_g(a)·b mod q（q=p-1，g为p的原根），然后利用中国剩余定理（CRT）分解模运算，将大模数q分解为小素数因子并行计算，最后合并结果。这一机制揭示了Transformer如何自发学习数论中的经典算法，为理解神经网络中的算法涌现提供了新视角，对可解释性和AI数学推理研究具有重要价值。",
+  "tags": [
+    "Transformer",
+    "可解释性",
+    "Grokking",
+    "数论",
+    "算法涌现"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:15:26Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "Transformer在模幂任务中自发学习到基于原根的对数变换和指数运算的分解策略。",
+      "模型利用中国剩余定理将模q运算分解为小素数模运算，实现并行计算和泛化。",
+      "该发现为神经网络中的算法涌现和可解释性提供了具体案例，连接了深度学习与数论。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

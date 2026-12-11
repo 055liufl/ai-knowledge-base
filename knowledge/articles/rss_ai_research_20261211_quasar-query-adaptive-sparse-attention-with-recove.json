@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261211-139",
+  "title": "QUASAR: Query-Adaptive Sparse Attention with Recovery for Video Generation",
+  "source_url": "https://arxiv.org/abs/2612.14231",
+  "source_platform": "rss_ai_research",
+  "summary": "QUASAR 是一种面向视频扩散 Transformer 的查询自适应稀疏注意力方法，旨在解决长时空注意力随序列增长带来的推理瓶颈。现有稀疏注意力方法通常与稀疏算子实现紧密耦合，且精度补偿不足或过于复杂，限制了速度与精度的权衡。QUASAR 通过块相关性评分选择 KV 块进行精确计算，并对剩余部分进行恢复补偿，从而在保持生成质量的同时提升推理效率。该工作值得关注，因为它针对视频生成这一高计算成本场景，提出了一种更灵活、可插拔的稀疏注意力范式，有望降低长视频生成的部署门槛，并为稀疏注意力与精度补偿的协同设计提供新思路。",
+  "tags": [
+    "Sparse Attention",
+    "Video Generation",
+    "Diffusion Transformer",
+    "Inference Acceleration"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:15:56Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "QUASAR 使用块相关性评分自适应选择 KV 块进行精确注意力计算，减少冗余计算。",
+      "针对未精确计算的块设计恢复机制，以较低复杂度补偿精度损失。",
+      "方法旨在解耦稀疏注意力与特定稀疏算子实现，提升通用性和速度-精度权衡。",
+      "面向视频扩散 Transformer 的长时空注意力瓶颈，具有降低长视频生成推理成本的潜力。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261211-063",
+  "title": "From Local Scores to Local Laws: Limits and Guarantees of Temporal Locality in Video Diffusion",
+  "source_url": "https://arxiv.org/abs/2612.14941",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究了视频扩散模型中时间局部性（temporal locality）的理论边界与保证。作者指出，虽然时间局部分数（temporally local scores）对长视频扩散很有吸引力，但局部去噪的准确性并不必然意味着正确的局部输出分布。论文首先构造了一个精确的高斯VP（方差保持）反扩散反例：在观测坐标上，每个时间步和状态下的分数残差为零，但隐藏坐标的扰动却会改变其输出边缘分布。随后，作者证明了连续时间和高斯新息（Gaussian innovat）条件下的相关定理。这项工作为视频扩散模型中的局部性假设提供了严格的理论分析，揭示了局部分数与局部规律之间的鸿沟，对长视频生成的理论基础具有重要意义。",
+  "tags": [
+    "Diffusion Models",
+    "Video Generation",
+    "Temporal Locality",
+    "Theory"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:13:38Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "局部去噪准确性并不保证正确的局部输出分布，存在反例表明零分数残差下隐藏坐标扰动仍会改变边缘分布。",
+      "论文为方差保持反扩散中的时间局部性划定了精确的蕴含边界，并给出了连续时间与高斯新息下的理论证明。",
+      "该研究对长视频扩散模型中依赖局部分数近似的做法提出了理论警示，强调了全局一致性的必要性。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

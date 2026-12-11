@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261211-073",
+  "title": "JevPTS: Prefill Time Scaling for System-1 Decision Models",
+  "source_url": "https://arxiv.org/abs/2612.15110",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出 JevPTS（Prefill Time Scaling），针对 Jev 类 System-1 决策模型的测试时扩展问题。Jev 模型在单次前向传播中对固定选项集输出概率分布，具有单次、固定深度推理的特点，但现有测试时扩展方法（层循环、显式推理 token 生成、重复调用）都会破坏这一范式。JevPTS 试图在 prefill 阶段实现扩展，从而在不改变单次前向、固定深度推理结构的前提下提升决策质量。该工作值得关注，因为它探索了一条区别于主流 CoT/多次采样思路的测试时计算扩展路径，对需要低延迟、单次推理的决策类应用（如推荐、分类、动作选择）具有潜在实用价值，也为 System-1 与 System-2 推理范式的融合提供了新视角。不过摘要信息有限，具体方法细节与实验效果需查阅全文。",
+  "tags": [
+    "Test-Time Scaling",
+    "Decision Models",
+    "System-1 Reasoning",
+    "Inference"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:13:56Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "JevPTS 在 prefill 阶段进行测试时扩展，避免破坏 System-1 模型的单次前向、固定深度推理范式",
+      "现有测试时扩展方法（层循环、推理 token 生成、重复调用）与单次推理决策模型存在根本冲突",
+      "该方向为低延迟决策场景提供了区别于 CoT 和多次采样的计算扩展新路径"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

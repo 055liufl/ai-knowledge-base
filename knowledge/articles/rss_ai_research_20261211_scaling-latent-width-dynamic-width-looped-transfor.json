@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261211-060",
+  "title": "Scaling Latent Width: Dynamic-Width Looped Transformers for Non-Monotonic Constraint Satisfaction",
+  "source_url": "https://arxiv.org/abs/2612.14915",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出动态宽度循环块（DWLB），在Transformer测试时计算扩展中引入第三个正交轴——潜在宽度。现有方法主要沿两个方向扩展：延长显式文本思维链（CoT）轨迹，或加深循环Transformer中的单轨潜在递归。DWLB通过共享权重演化K个空间隔离的并行假设槽[B,K,L,D]，并通过轻量协调机制整合它们。该架构旨在解决非单调约束满足问题，这类问题中传统单轨推理容易陷入局部最优。值得关注的是，它提供了一种新的测试时计算扩展范式，可能提升模型在复杂约束推理任务上的表现，并为循环Transformer架构设计开辟新方向。",
+  "tags": [
+    "Transformer",
+    "Looped Transformer",
+    "Test-time Compute",
+    "Constraint Satisfaction"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:13:32Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "提出潜在宽度作为测试时计算扩展的第三轴，与CoT长度和循环深度正交",
+      "DWLB通过并行假设槽和共享权重实现多假设推理，适合非单调约束满足",
+      "该架构可能缓解单轨递归在复杂约束问题中的局部最优问题"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

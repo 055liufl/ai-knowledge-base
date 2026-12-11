@@ -1,0 +1,33 @@
+{
+  "id": "rss-ai-research-20261211-036",
+  "title": "GeoHyper: A Geometry-Constrained Hypernetwork for Context-Conditioned LoRA Generation in Multimodal Jailbreak Defense",
+  "source_url": "https://arxiv.org/abs/2612.14611",
+  "source_platform": "rss_ai_research",
+  "summary": "GeoHyper 是一篇针对视觉语言模型（VLM）多模态越狱攻击防御的学术论文。作者通过实证研究发现，复杂多模态攻击上下文的变化会显著削弱现有基于独立安全参考信号的推理时防御效果，导致模型在结构多样、规避性强的攻击场景下泛化能力不足。为此，论文提出 GeoHyper——一种几何约束超网络，能够根据上下文条件动态生成 LoRA 参数，从而在推理阶段实现自适应防御。该方法的核心思路是利用超网络将攻击上下文映射为低秩适配权重，并引入几何约束以保证生成参数的安全性与稳定性。该工作值得关注的原因在于：多模态越狱防御是当前 VLM 安全落地的关键瓶颈，而现有推理时防御普遍存在泛化性差的问题；GeoHyper 将超网络与参数高效微调结合用于防御，提供了一种从'静态安全参考'转向'上下文自适应生成'的新范式，对多模态安全研究具有启发意义。",
+  "tags": [
+    "VLM",
+    "Jailbreak Defense",
+    "LoRA",
+    "Hypernetwork",
+    "Multimodal Safety"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:12:46Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "复杂多模态攻击上下文的变化会显著削弱现有基于独立安全参考信号的推理时防御，暴露出防御泛化性的根本缺陷",
+      "GeoHyper 通过几何约束超网络根据上下文动态生成 LoRA 参数，将防御从静态参考信号转向上下文自适应生成",
+      "将超网络与参数高效微调结合用于安全防御，为多模态越狱防御提供了新的建模范式",
+      "该方法强调几何约束在保证生成适配参数安全性与稳定性方面的作用"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

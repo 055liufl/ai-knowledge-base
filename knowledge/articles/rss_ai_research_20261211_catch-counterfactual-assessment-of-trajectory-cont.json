@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261211-092",
+  "title": "CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents",
+  "source_url": "https://arxiv.org/abs/2612.15367",
+  "source_platform": "rss_ai_research",
+  "summary": "CATCH（Counterfactual Assessment of Trajectory Context Handling）是一篇针对长程智能体（long-horizon agents）轨迹上下文处理能力的评估框架论文。长程智能体在轨迹演化过程中，必须在尚不清楚哪些部分未来会变得重要之前，就决定保留哪些信息。现有的长上下文与记忆评估方法通常在选择证据阶段就暴露查询，或仅对最终结果打分，因而难以区分三种失败来源：状态不可用（state unavailability）、读取失败（failed readout）以及状态到动作执行错误（incorrect state-to-action execution）。CATCH 提出一种访问感知（access-aware）的反事实评估方法，通过控制智能体在不同阶段可访问的轨迹信息，系统性地隔离并诊断上述失败模式。该工作值得关注，因为它填补了长程智能体记忆与上下文管理评估的方法论空白，使研究者能够更精细地定位智能体在长轨迹任务中的具体薄弱环节，而非仅得到笼统的端到端分数，对智能体系统设计与记忆机制研究具有直接的指导价值。",
+  "tags": [
+    "Agent",
+    "Evaluation",
+    "Long-Context",
+    "Memory"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:14:33Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "现有长上下文与记忆评估在证据选择阶段泄露查询或只评估最终结果，无法区分状态不可用、读取失败与执行错误三类失败来源。",
+      "CATCH 采用访问感知的反事实评估，通过控制轨迹信息的可访问性来隔离并诊断智能体的具体失败模式。",
+      "长程智能体的核心挑战在于必须在未知未来相关性之前决定保留哪些轨迹信息，评估应针对这一决策过程而非仅看结果。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

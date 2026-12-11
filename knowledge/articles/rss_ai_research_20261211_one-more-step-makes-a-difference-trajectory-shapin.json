@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261211-058",
+  "title": "One More Step Makes a Difference: Trajectory Shaping via In-Context Self-Guidance for LLM Reinforcement Learning",
+  "source_url": "https://arxiv.org/abs/2612.14890",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出了一种名为 TRACE 的简单有效方法，用于改进大语言模型强化学习中的轨迹优化。研究发现，在 Group Relative Policy Optimization (GRPO) 中，当针对某个提示的所有 rollout 都失败并获得相同奖励时，GRPO 会为每条轨迹分配零相对优势，导致这些失败轨迹无法提供有效的学习信号。TRACE 的核心思想是让策略在选定的训练轨迹上利用自身的草稿来精炼动作，从而无需教师模型或参考解决方案。GRPO 仅使用完整轨迹的奖励来训练策略在其所采取的动作上。该方法通过上下文自我引导进行轨迹塑造，旨在从失败中提取学习信号，提升强化学习效率。该工作值得关注，因为它以极低的额外成本解决了 GRPO 中失败样本零优势的常见问题，为 LLM 强化学习提供了一种无需外部监督的自我改进机制。",
+  "tags": [
+    "LLM",
+    "Reinforcement Learning",
+    "GRPO",
+    "Self-Guidance"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:13:29Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "GRPO 在全部 rollout 失败时会产生零相对优势，导致失败轨迹无法贡献学习信号，TRACE 通过自我精炼解决此问题。",
+      "TRACE 无需教师模型或参考解决方案，仅利用策略自身的草稿进行轨迹塑造，降低了对外部监督的依赖。",
+      "该方法在选定的训练轨迹上应用上下文自我引导，使策略能够从失败中学习并改进动作。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

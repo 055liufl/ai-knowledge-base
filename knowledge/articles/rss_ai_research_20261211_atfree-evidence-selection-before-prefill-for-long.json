@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261211-144",
+  "title": "AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference",
+  "source_url": "https://arxiv.org/abs/2612.14279",
+  "source_platform": "rss_ai_research",
+  "summary": "AtFree 提出了一种面向长上下文 LLM 推理的预填充前证据选择方法，旨在解决 decoder-only 模型在生成首个 token 前必须处理完整长提示、导致预填充阶段缓慢且昂贵的问题。现有输入侧选择器通常独立地对长上下文分块打分，难以应对证据稀疏且分散的场景，同时 KV 缓存管理也带来额外开销。AtFree 的核心思路是在预填充之前先进行证据选择，从而缩减实际送入模型的上下文规模，降低计算与显存成本。该工作属于长上下文推理效率优化方向，对需要处理大规模文档集合（报告、论文、检索文档）的应用具有实用价值，值得关注长上下文推理加速与 KV 缓存优化的研究者和工程师阅读。",
+  "tags": [
+    "Long-Context",
+    "LLM Inference",
+    "KV Cache",
+    "Efficiency"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:16:04Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "长上下文 LLM 的预填充阶段是主要瓶颈，在生成首 token 前必须处理完整提示",
+      "现有输入侧选择器独立打分分块，难以应对证据稀疏且分散的长上下文场景",
+      "AtFree 在预填充前进行证据选择，以缩减实际送入模型的上下文规模",
+      "该方法与 KV 缓存管理问题紧密相关，是长上下文推理加速的重要方向"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

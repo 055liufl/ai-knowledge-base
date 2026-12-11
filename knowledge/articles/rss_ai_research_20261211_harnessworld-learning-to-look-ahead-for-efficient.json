@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261211-084",
+  "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
+  "source_url": "https://arxiv.org/abs/2612.15249",
+  "source_platform": "rss_ai_research",
+  "summary": "HarnessWorld 提出了一种面向 Agent Harness（智能体运行框架）递归自我改进的高效方法。传统上，Agent 通过修改自身运行框架的软件来实现自我改进，但评估每个候选修改需要在多个任务上反复调用模型并与环境交互，成本极高。该工作引入世界模型来预测修改效果，从而在真实执行前筛选候选编辑，降低评估开销。针对两个关键挑战——单步评分会低估那些需要后续步骤才能显现收益的编辑，以及固定世界模型会随状态与编辑分布漂移而失准——论文提出了相应解决方案（摘要在此处截断）。该研究值得关注，因为它直指 Agent 自我进化中的核心瓶颈：评估成本与信用分配问题，若能将世界模型可靠地用于 Harness 编辑预评估，将显著加速 Agent 系统的自动化迭代，对构建可自我改进的智能体基础设施具有重要价值。",
+  "tags": [
+    "Agent",
+    "Self-Improvement",
+    "World Model",
+    "Harness"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:14:17Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "递归自我改进的关键瓶颈在于评估候选 Harness 编辑的成本，世界模型可作为执行前的低成本预测器",
+      "单步评分存在信用分配偏差，会低估那些收益延迟显现的编辑",
+      "固定世界模型会随状态和编辑分布漂移而失准，需要具备适应能力的预测机制"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

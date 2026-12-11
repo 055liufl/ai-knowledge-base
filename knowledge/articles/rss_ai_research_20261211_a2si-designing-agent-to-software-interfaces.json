@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261211-046",
+  "title": "A2SI: Designing Agent-to-Software Interfaces",
+  "source_url": "https://arxiv.org/abs/2612.14773",
+  "source_platform": "rss_ai_research",
+  "summary": "A2SI（Agent-to-Software Interfaces）是一篇关于智能体与软件交互接口设计的 arXiv 论文。文章指出，当前的工具调用协议（如函数调用）虽然标准化了调用语法，但缺乏安全执行所需的应用语义信息。例如，当一次写入操作超时时，智能体无法判断该操作是否仍在进行中、是否违反了风险等级，或者是否遗漏了桌面上未保存的编辑和选择。论文提出，只有应用程序本身才能提供权威的提交证据、规范化的资源标识和实时会话语义，而共享运行时则负责保持意图标识并在多轮交互中执行准入控制。该研究值得关注，因为它触及了 AI Agent 落地到真实软件环境中的核心痛点——安全、可靠且语义丰富的交互，为构建更健壮的 Agent 基础设施提供了设计思路。",
+  "tags": [
+    "Agent",
+    "Tool Protocol",
+    "Software Interface",
+    "Runtime Safety"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:13:07Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "现有工具协议只标准化了调用语法，但安全执行需要应用层语义（如超时写入状态、风险等级、未保存编辑）",
+      "应用程序是权威提交证据、资源标识和会话语义的唯一来源",
+      "共享运行时负责保持意图标识并跨轮次执行准入控制，以保障 Agent 操作的安全性和一致性"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

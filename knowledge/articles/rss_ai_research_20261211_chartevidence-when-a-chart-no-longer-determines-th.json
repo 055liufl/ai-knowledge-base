@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261211-062",
+  "title": "ChartEvidence: When a Chart No Longer Determines the Answer",
+  "source_url": "https://arxiv.org/abs/2612.14930",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究视觉语言模型（VLM）在图表问答中的证据归属问题：从图表中读出一个数字，并不等于该数字属于所命名的数据系列。作者在12张已发表的分组柱状图上测试Qwen3.8-27B和InternVL3.5-8B，发现当被查询的柱子和数字同时消失时，Qwen在全部12张图上选择弃答；但当仅图例标识键消失时，模型仍在全部12张图上给出数字。进一步实验表明，移动图例条目后再擦除标识键，Qwen在9/12张图上按柱子位置改变答案，InternVL3.5-8B为8/12。该工作揭示了当前VLM在图表理解中依赖位置等表面线索而非真正建立数字与系列之间的证据绑定，对图表问答系统的可靠性评估具有重要警示意义，值得关注多模态推理与评测的研究者和开发者阅读。",
+  "tags": [
+    "VLM",
+    "ChartQA",
+    "Multimodal Reasoning",
+    "Evaluation"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:13:36Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "VLM能从图表读出数字，但未必能正确归属到对应数据系列，存在证据绑定缺失问题。",
+      "模型对图例标识键的消失不敏感，却对柱子与数字的消失敏感，说明其依赖位置等表面线索。",
+      "移动图例后答案随柱子位置改变，进一步证明模型按位置而非语义匹配作答。",
+      "图表问答评测需加入证据归属与反事实扰动测试，以暴露表面线索依赖。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

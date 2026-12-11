@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261211-082",
+  "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+  "source_url": "https://arxiv.org/abs/2612.15230",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出搜索智能体的开放网络能力不仅取决于模型权重，还取决于其“harness”（即智能体框架/执行环境），并倡导在测试时进行Harness递归自我改进（Harness RSI）。作者指出，将现有自我改进方法应用于开放网络搜索面临三大挑战：验证困难（静默检索失败和噪声评判分数削弱验证）、归因复杂（耦合层缺乏因果顺序导致失败归因困难）以及编辑问题（长而嘈杂的执行轨迹难以有效编辑）。论文针对这些挑战提出解决方案，旨在让搜索智能体在推理阶段通过递归自我改进其harness来提升性能，而非仅依赖模型权重更新。该工作值得关注，因为它将智能体自我改进的焦点从模型参数扩展到执行框架，为开放网络搜索场景下的智能体优化提供了新思路，并系统性地分析了实际部署中的验证、归因与编辑难题。",
+  "tags": [
+    "Agent",
+    "Search",
+    "Self-Improvement",
+    "Harness",
+    "LLM"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:14:14Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "搜索智能体的开放网络能力不仅由模型权重决定，harness（执行框架）同样关键，测试时harness递归自我改进是提升性能的重要途径。",
+      "将自我改进应用于开放网络搜索面临验证、归因和编辑三重挑战：静默检索失败与噪声评判分数使验证不可靠，耦合层缺乏因果顺序使失败归因困难，长而嘈杂的执行轨迹使编辑低效。",
+      "该工作将智能体自我改进的优化对象从模型参数扩展到执行框架，为开放网络搜索场景提供了新的优化范式。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

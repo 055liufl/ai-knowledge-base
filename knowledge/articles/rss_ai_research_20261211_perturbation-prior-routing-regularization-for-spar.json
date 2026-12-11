@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261211-024",
+  "title": "Perturbation-Prior Routing Regularization for Sparse Visual Expert Adapters",
+  "source_url": "https://arxiv.org/abs/2612.14334",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出了一种名为有序条件专家集演化（Ordered CESE）的路由正则化方法，用于稀疏视觉专家适配器。稀疏视觉专家适配器能够将保持标签的视图分配给不同的专家，但仅靠预测一致性无法确定应保留多少干净视图的计算量。Ordered CESE 是一种以扰动类别为条件的逐层路由正则化器。在每个适配块中，干净视图提供参考专家身份，这些身份在路由损失中被分离。该方法旨在通过正则化路由过程，在保持预测一致性的同时，控制干净视图计算量的保留程度，从而提升稀疏专家适配器的效率和鲁棒性。该工作关注视觉专家适配器的路由机制，属于参数高效微调与专家混合模型的交叉领域，对理解稀疏专家路由的扰动鲁棒性和计算分配具有参考价值。",
+  "tags": [
+    "视觉专家适配器",
+    "路由正则化",
+    "稀疏专家",
+    "扰动鲁棒性"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:12:23Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "预测一致性不足以确定干净视图计算量的保留程度，需要显式的路由正则化。",
+      "Ordered CESE 以扰动类别为条件，逐层正则化专家路由，利用干净视图的参考专家身份。",
+      "该方法在路由损失中分离干净视图的专家身份，以控制计算保留与扰动鲁棒性的平衡。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261211-094",
+  "title": "Coding Agents Can Hide and Restore Facts in Model Weights",
+  "source_url": "https://arxiv.org/abs/2612.15395",
+  "source_platform": "rss_ai_research",
+  "summary": "本文展示了一种新颖的模型权重操控技术：编码智能体（Coding Agent）能够直接编辑语言模型的权重，而无需梯度训练。研究者让一个智能体在小型微调模型（约10亿参数的Qwen、Llama或Gemma）中隐藏事实——具体是让模型停止回答其训练过的100个虚构事实中的10个，且仅使用有限的前向传播预算来验证效果。随后，第二个智能体仅凭编辑后的权重，通常能够恢复这些被隐藏的事实。这项工作揭示了模型权重可被直接、非梯度地修改以植入或隐藏信息，对模型安全、知识编辑和可解释性研究具有重要意义，同时也引发了对模型权重完整性和潜在恶意使用的担忧。",
+  "tags": [
+    "Model Editing",
+    "Coding Agent",
+    "Model Security",
+    "Knowledge Manipulation"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:14:36Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "编码智能体无需梯度训练即可直接编辑模型权重，实现事实的隐藏与恢复。",
+      "小型语言模型（约1B参数）的权重可被有限前向传播预算内的智能体操控。",
+      "第二个智能体仅凭编辑后的权重通常能恢复被隐藏的事实，表明编辑模式可能具有可逆性。",
+      "该技术对模型安全、知识编辑和权重完整性保护提出了新的挑战。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

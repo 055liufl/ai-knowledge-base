@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261211-006",
+  "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+  "source_url": "https://arxiv.org/abs/2612.13901",
+  "source_platform": "rss_ai_research",
+  "summary": "ELIAS 提出了一种面向边缘-云协同连续体的自适应投机解码框架，旨在解决现有边缘 LLM 推理方法（模型压缩、分布式分区推理）在响应质量与效率之间难以兼顾的问题。该方法将投机解码重新定位为边缘-云协作场景下的高效推理范式：由边缘侧轻量级草稿模型生成候选 token，云端大模型进行验证与修正，从而在保证输出质量的同时显著降低延迟与通信开销。论文的核心创新在于自适应机制，能够根据网络状况、边缘算力与任务复杂度动态调整草稿长度与验证策略，实现质量与效率的帕累托最优。该工作值得关注的原因在于：其一，投机解码此前多用于单机加速，将其扩展到边缘-云连续体是较新的系统级探索；其二，自适应策略直接回应了边缘环境中资源异构、网络波动的现实挑战；其三，为移动端 LLM 应用的低延迟高质量部署提供了可落地的技术路径，对边缘 AI 系统设计与推理优化具有参考价值。",
+  "tags": [
+    "Speculative Decoding",
+    "Edge Computing",
+    "LLM Inference",
+    "Edge-Cloud Collaboration"
+  ],
+  "author": null,
+  "published_at": "2026-12-11T01:10:08Z",
+  "collected_at": "2026-12-11T01:11:47Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "将投机解码从单机加速扩展至边缘-云协同场景，由边缘草稿模型与云端验证模型分工协作，兼顾质量与效率",
+      "自适应机制根据网络状况、边缘算力与任务复杂度动态调整草稿长度和验证策略，应对边缘环境的异构与波动",
+      "相比模型压缩和分布式分区推理，该方法在不牺牲响应质量的前提下降低延迟与通信开销"
+    ],
+    "tech_category": "infra",
+    "audience": "researcher"
+  },
+  "version": 1
+}
