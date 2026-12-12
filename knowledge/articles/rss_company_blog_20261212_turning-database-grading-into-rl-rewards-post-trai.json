@@ -1,0 +1,33 @@
+{
+  "id": "rss-company-blog-20261212-022",
+  "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
+  "source_url": "https://huggingface.co/blog/microsoft/thinkingbox-training",
+  "source_platform": "rss_company_blog",
+  "summary": "该内容来自 Hugging Face 博客（微软发布），介绍 ThinkingBox 框架：将数据库操作任务的评分机制转化为强化学习（RL）奖励信号，用于对 AI Agent 进行后训练（post-training）。核心思路是构建可自动判定的数据库任务环境，用执行结果（如查询正确性、数据状态变化）作为可验证奖励，驱动 Agent 在真实工具调用场景中通过 RL 提升规划与执行能力。这值得关注的原因在于：其一，它把 RL 训练从数学/代码等易验证领域扩展到数据库这一企业核心场景，为 Agent 后训练提供了可扩展的奖励来源；其二，采用可验证奖励（RLVR）思路，规避了人工标注和奖励模型偏差，训练信号更稳定；其三，展示了从环境构建、评分器设计到训练流程的工程化路径，对希望自建 Agent 训练闭环的团队具有直接参考价值。整体属于 Agent 训练基础设施与工具链方向的工作，兼具方法创新与落地实用性。",
+  "tags": [
+    "Agent",
+    "RL",
+    "Post-Training",
+    "Database",
+    "RLVR"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T23:44:03Z",
+  "collected_at": "2026-12-12T23:45:41Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "将数据库任务的自动评分转化为可验证奖励，为 Agent 的 RL 后训练提供了无需人工标注的稳定信号源",
+      "把 RL 训练场景从数学、代码扩展到数据库操作，验证了可验证奖励（RLVR）范式在企业级工具调用任务上的可行性",
+      "ThinkingBox 给出了环境构建、评分器设计与训练流程的工程化闭环，可作为自建 Agent 训练管线的参考模板",
+      "奖励设计依赖数据库执行结果的正确性判定，评分器的覆盖度与鲁棒性直接决定训练效果上限"
+    ],
+    "tech_category": "tool",
+    "audience": "developer"
+  },
+  "version": 1
+}

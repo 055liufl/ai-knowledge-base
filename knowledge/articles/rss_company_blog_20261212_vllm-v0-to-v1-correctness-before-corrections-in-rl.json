@@ -1,0 +1,31 @@
+{
+  "id": "rss-company-blog-20261212-072",
+  "title": "vLLM V0 to V1: Correctness Before Corrections in RL",
+  "source_url": "https://huggingface.co/blog/ServiceNow-AI/correctness-before-corrections",
+  "source_platform": "rss_company_blog",
+  "summary": "该博客由 ServiceNow AI 团队发布，讨论将 vLLM 从 V0 迁移到 V1 时在强化学习（RL）场景下的正确性问题。vLLM 是当前主流的高吞吐 LLM 推理引擎，广泛用于 RLHF/RLVR 等训练流程中的采样环节。V1 架构在调度、KV cache 管理和执行模型上有较大改动，博客强调在引入各类“修正”或优化之前，必须先保证数值与行为层面的正确性，否则 RL 训练中的奖励信号会被系统性偏差污染。文章结合迁移实践，分析了 V0 与 V1 在输出一致性、采样行为、批处理调度等方面的差异，并给出验证正确性的方法与注意事项。对于使用 vLLM 做 RL 训练或推理服务的团队，这是一份务实的迁移避坑指南，值得在升级前参考。",
+  "tags": [
+    "vLLM",
+    "RL",
+    "推理引擎",
+    "LLM"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T23:44:03Z",
+  "collected_at": "2026-12-12T23:47:14Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "从 vLLM V0 迁移到 V1 时，应优先验证输出与采样行为的正确性，再考虑性能优化或功能修正",
+      "RL 训练对推理引擎的数值一致性高度敏感，引擎行为偏差会直接污染奖励信号",
+      "V1 在调度与 KV cache 管理上的改动会带来与 V0 的行为差异，需要系统性对比验证"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}
