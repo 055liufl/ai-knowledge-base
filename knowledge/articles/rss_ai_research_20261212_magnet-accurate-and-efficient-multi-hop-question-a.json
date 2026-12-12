@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261212-040",
+  "title": "MAGNET: Accurate and Efficient Multi-Hop Question Answering via Evidence-Conditioned State Tracking",
+  "source_url": "https://arxiv.org/abs/2612.16618",
+  "source_platform": "rss_ai_research",
+  "summary": "MAGNET 是一篇 arXiv 论文，针对多跳问答（Multi-Hop QA）中 LLM 需要跨长上下文整合分散证据的问题，提出了一种基于证据条件状态跟踪（Evidence-Conditioned State Tracking）的新方法。现有方案存在准确率与效率的两难：静态重排序器（static reranker）效率高，但其证据焦点无法随中间事实的逐步解决而动态调整，导致 QA 准确率偏低；而交错的检索-推理（interleaved retrieval-reasoning）方法虽能通过反复生成推理实现自适应性，却带来显著的推理开销。MAGNET 试图通过显式的状态跟踪机制，在保持高效的同时实现证据焦点的动态更新，从而兼顾准确率与效率。该工作对多跳问答、长上下文推理与检索增强生成（RAG）方向具有参考价值，值得关注其状态跟踪设计如何降低重复推理成本。",
+  "tags": [
+    "Multi-Hop QA",
+    "RAG",
+    "LLM",
+    "Reasoning"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:15:31Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "多跳问答存在准确率与效率的两难：静态重排序高效但缺乏自适应性，交错检索-推理自适应但开销大",
+      "MAGNET 通过证据条件状态跟踪实现证据焦点的动态更新，试图兼顾准确率与效率",
+      "该方法对长上下文推理与检索增强生成（RAG）流程设计具有借鉴意义"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

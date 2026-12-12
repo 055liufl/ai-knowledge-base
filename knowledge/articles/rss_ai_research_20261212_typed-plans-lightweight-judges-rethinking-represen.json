@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261212-082",
+  "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
+  "source_url": "https://arxiv.org/abs/2612.17231",
+  "source_platform": "rss_ai_research",
+  "summary": "本文针对工具调用智能体（Tool-Calling Agents）中现有规划与验证方法的成本与效率问题提出改进思路。现有方法通常引入大型审查模型对每次临时工具调用进行校验，或采用图结构与搜索方法进行规划，导致在简单任务上也需运行重型模型，成本高昂。作者提出“类型化计划（Typed Plans）”与“轻量级评判器（Lightweight Judges）”相结合的新范式，旨在重新思考工具调用智能体的表示与验证机制：通过类型化计划为工具调用提供结构化约束与语义保障，同时用轻量级评判器替代重型审查模型完成验证，从而在保持可靠性的前提下显著降低推理开销。该工作对构建高效、可扩展的工具调用智能体具有参考价值，尤其适合关注智能体规划、验证与成本优化的研究者和开发者。",
+  "tags": [
+    "Agent",
+    "Tool Calling",
+    "Planning",
+    "Verification"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:16:55Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "现有工具调用智能体依赖重型审查模型逐次校验，简单任务也付出高成本，存在明显效率瓶颈。",
+      "类型化计划为工具调用提供结构化表示与约束，有望在规划阶段减少错误并降低对重型验证的依赖。",
+      "轻量级评判器替代大型审查模型，可在保持验证效果的同时显著降低推理成本。",
+      "该方向强调表示与验证的协同设计，对构建高效可扩展的工具调用智能体具有实践意义。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

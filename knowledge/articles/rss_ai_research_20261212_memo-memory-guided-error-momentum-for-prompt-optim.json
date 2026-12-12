@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261212-014",
+  "title": "MEMO: Memory-Guided Error Momentum for Prompt Optimization in Long-Context Reasoning",
+  "source_url": "https://arxiv.org/abs/2612.15968",
+  "source_platform": "rss_ai_research",
+  "summary": "MEMO 是一篇针对长上下文推理（LCR）场景下自动提示优化（APO）的学术论文。现有 APO 方法在长上下文任务中面临核心矛盾：上下文长度激增导致无法对大批量样本进行联合反思，只能依赖单样本更新，从而引入显著的优化噪声。MEMO 提出记忆引导的错误动量机制，通过维护历史错误信息并利用动量式更新来平滑单样本优化带来的噪声，从而提升提示优化的稳定性和效果。该工作值得关注，因为它直击长上下文推理场景下提示工程的实际痛点，为测试时学习提供了一种更鲁棒的优化范式，对依赖长上下文能力的应用（如文档问答、代码库理解、多轮复杂推理）具有直接参考价值。",
+  "tags": [
+    "Prompt Optimization",
+    "Long-Context Reasoning",
+    "Test-Time Learning",
+    "LLM"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:14:41Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "长上下文推理使批量联合反思不可行，现有 APO 被迫退化为单样本更新，带来严重优化噪声",
+      "MEMO 利用记忆机制积累历史错误信息，并以动量方式平滑更新，缓解单样本噪声问题",
+      "该工作为长上下文场景下的测试时提示优化提供了更稳定的优化路径，对实际应用有参考意义"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

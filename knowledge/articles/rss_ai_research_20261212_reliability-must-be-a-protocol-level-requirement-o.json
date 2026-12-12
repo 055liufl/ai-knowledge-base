@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261212-064",
+  "title": "Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
+  "source_url": "https://arxiv.org/abs/2612.16953",
+  "source_platform": "rss_ai_research",
+  "summary": "本文指出，在由 LLM 驱动的智能体通过 MCP、A2A 等标准化 API 协同工作的 Agentic Web 生态中，可靠性是一项核心却尚未被满足的需求。当前主流的智能体通信协议采用无状态的请求-响应交互模型，无法防止“虚假承诺”：当工具返回的响应在语义上已损坏、但仍能通过传输层校验时，智能体仍会自信地基于该错误信息做出承诺。作者认为，可靠性必须上升为协议层面的强制要求，而非仅依赖应用层补救。该文值得关注，因为它直指多智能体系统落地的关键痛点——语义级故障的传播与放大，并为下一代智能体协议设计提供了新的问题定义与研究方向。",
+  "tags": [
+    "Agent",
+    "MCP",
+    "A2A",
+    "Protocol",
+    "Reliability"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:16:18Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "当前智能体通信协议的无状态请求-响应模型无法阻止语义损坏响应引发的虚假承诺",
+      "可靠性应作为 Agentic Web 的协议级强制要求，而非应用层可选补救",
+      "传输层校验通过不等于语义正确，需在协议层引入语义级可靠性机制"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

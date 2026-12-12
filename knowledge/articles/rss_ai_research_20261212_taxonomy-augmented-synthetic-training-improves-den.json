@@ -1,0 +1,33 @@
+{
+  "id": "rss-ai-research-20261212-070",
+  "title": "Taxonomy-Augmented Synthetic Training Improves Dense Candidate-Job Retrieval: An ESCO Fine-Tuning Study with Multi-Judge LLM Evaluation",
+  "source_url": "https://arxiv.org/abs/2612.17026",
+  "source_platform": "rss_ai_research",
+  "summary": "该研究探讨了如何利用ESCO职业分类体系增强合成训练数据，以提升稠密候选-职位检索模型的性能。研究基于一个已有的MNRL EmbeddingGemma检查点（在11万北美ATS正样本上训练），通过GPT-5-mini从ESCO职业和技能属性中生成10万条合成职位-简历正样本对，并经过六条基于规则的质量门控过滤。实验比较了ESCO增强的缓存MNRL微调与原始编码器的效果，并采用多LLM评审进行评测。该工作值得关注，因为它展示了分类体系引导的合成数据在垂直领域检索任务中的潜力，同时探索了多评审LLM评估方法在检索质量评价中的应用，为低资源场景下的领域适配提供了可复用的数据增强与评估范式。",
+  "tags": [
+    "RAG",
+    "Embedding",
+    "Fine-Tuning",
+    "Synthetic Data",
+    "LLM Evaluation"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:16:30Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "ESCO职业分类体系可作为结构化先验，引导LLM生成高质量的职位-简历合成正样本，缓解领域标注数据稀缺问题",
+      "基于规则的六重质量门控能有效过滤合成数据噪声，是保证合成训练数据可用性的关键环节",
+      "多LLM评审（Multi-Judge）为稠密检索模型提供了可扩展的评估方案，降低了对人工标注的依赖",
+      "在已有MNRL检查点上进行ESCO增强的缓存微调，是一种低成本、可复用的领域适配策略"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

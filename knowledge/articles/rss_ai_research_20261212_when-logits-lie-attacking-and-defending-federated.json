@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261212-121",
+  "title": "When Logits Lie: Attacking and Defending Federated LLM Distillation",
+  "source_url": "https://arxiv.org/abs/2612.15974",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究联邦蒸馏（Federated Distillation, FD）场景下大语言模型（LLM）面临的新型安全威胁。联邦蒸馏允许多个语言模型在不交换模型参数或私有数据的前提下协作迁移知识，从而支持异构联邦学习并降低通信开销。然而，作者指出这一机制引入了新的攻击面：恶意客户端可以篡改其发送给服务器的 logits，诱导模型对攻击者指定的 token 产生预测偏好，且这类投毒提交能够保持统计上的隐蔽性。论文围绕“logits 说谎”这一核心问题，系统分析了针对联邦 LLM 蒸馏的投毒攻击方法，并探讨相应的防御策略。该工作值得关注的原因在于：随着联邦学习与 LLM 蒸馏结合的落地应用增多，logits 作为知识载体的安全性尚未得到充分重视；研究揭示了仅通过操纵软标签即可实施定向攻击的风险，对联邦学习系统设计者、模型安全研究者和部署方均有直接参考价值，也为后续构建鲁棒的联邦蒸馏协议提供了问题定义与分析框架。",
+  "tags": [
+    "Federated Learning",
+    "LLM",
+    "Knowledge Distillation",
+    "Adversarial Attack",
+    "AI Security"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:18:11Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "联邦蒸馏中 logits 是知识迁移的核心载体，也因此成为新的攻击面，恶意客户端无需接触参数或数据即可实施定向投毒。",
+      "攻击者通过操纵发送的 logits 可诱导服务器端模型偏向特定 token 预测，且投毒提交能保持统计隐蔽性，难以被常规检测发现。",
+      "该研究同时覆盖攻击与防御两个方向，为联邦 LLM 蒸馏系统的鲁棒性设计提供了问题定义与分析基础。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

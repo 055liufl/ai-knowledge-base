@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261212-044",
+  "title": "Under Insufficient Evidence, Decision Models Become Confidently Wrong, and a Decision Sink Fixes It",
+  "source_url": "https://arxiv.org/abs/2612.16699",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文指出，近期提出的基础决策模型（decision models）在结构化输出场景中被宣传为快速、廉价且可靠的LLM替代方案，其输出的概率分数被声称经过校准。然而，作者发现当提供的上下文不足以回答问题时，这些模型会变得自信地错误（confidently wrong）。论文将这一问题追溯到训练或推理机制中的缺陷，并提出一种名为“决策汇（Decision Sink）”的修复方法。该研究值得关注，因为它揭示了决策模型在证据不足时的校准失效问题，这对依赖概率分数进行下游决策的应用构成风险，同时提出的修复方案可能提升模型在不确定场景下的可靠性。",
+  "tags": [
+    "Decision Models",
+    "Calibration",
+    "LLM",
+    "Uncertainty"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:15:39Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "决策模型在上下文不足时会产生过度自信的错误输出，其概率分数并未如声称那样校准。",
+      "该问题可追溯到模型对证据不足场景的处理机制缺陷。",
+      "提出的Decision Sink方法能够修复该问题，提升模型在不确定情况下的可靠性。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

@@ -1,0 +1,33 @@
+{
+  "id": "github-trending-20261212-007",
+  "title": "recursive-llm",
+  "source_url": "https://github.com/grishahq/recursive-llm",
+  "source_platform": "github_trending",
+  "summary": "recursive-llm 是一个开源项目，旨在通过递归语言模型实现高效的长上下文处理。其核心思路是将超长上下文（1M+ tokens）存储在 Python REPL 环境中，而非全部塞入 LLM 的上下文窗口，从而显著减少每次调用所需的 token 数量。该方法通过递归方式让 LLM 按需查询和操作外部存储的上下文，在保持对海量信息可访问的同时降低推理成本。项目值得关注的原因在于：长上下文处理是当前 LLM 应用的关键瓶颈之一，传统方案要么受限于模型窗口大小，要么因全量上下文导致成本高昂；recursive-llm 提供了一种工程化的折中路径，利用代码执行环境作为外部记忆，可能为文档分析、代码库理解、多轮复杂推理等场景带来更经济的解决方案。不过，其实际效果和通用性仍需社区验证。",
+  "tags": [
+    "LLM",
+    "长上下文",
+    "递归推理",
+    "Python REPL"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:55Z",
+  "collected_at": "2026-12-12T01:13:11Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "Python",
+  "retry_count": 0,
+  "metrics": {
+    "stars": 620
+  },
+  "ai_analysis": {
+    "key_insights": [
+      "通过将长上下文存储在 Python REPL 中，LLM 可按需检索，避免全量上下文带来的 token 开销。",
+      "递归调用机制让模型能够分步处理超长信息，突破单次上下文窗口限制。",
+      "该方法在降低 token 使用量的同时保持对 1M+ tokens 信息的可访问性，适合成本敏感的长文档分析场景。"
+    ],
+    "tech_category": "tool",
+    "audience": "developer"
+  },
+  "version": 1
+}

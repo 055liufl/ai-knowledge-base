@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261212-136",
+  "title": "Glial-MoE: Learnable expert maintenance for continual mixture-of-experts",
+  "source_url": "https://arxiv.org/abs/2612.16137",
+  "source_platform": "rss_ai_research",
+  "summary": "Glial-MoE 提出了一种面向持续学习场景的混合专家（MoE）模型专家维护机制。传统 MoE 在领域任务反复出现时，容易因参数更新导致已有专家被覆盖或遗忘。该工作引入可学习的控制器，通过在相同优化器检查点的副本上尝试不同更新动作，并利用相同未来样本评估结果，从而学习如何保护、重置、拆分或合并专家。在四专家数字分类器实验中，将状态与结果匹配的控制器主要帮助“保护-重置”策略避免比普通更新更差的动作；当引入拆分与合并操作后，改变后续决策的归属会带来反向效果。该研究为持续学习中的专家生命周期管理提供了新思路，值得关注其对 MoE 可扩展性与灾难性遗忘问题的潜在影响。",
+  "tags": [
+    "MoE",
+    "Continual Learning",
+    "Expert Maintenance",
+    "Meta-Learning"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:18:42Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "通过在同一优化器检查点副本上尝试不同更新动作，可以学习到保护有用专家的控制器策略。",
+      "保护-重置控制器能避免比普通更新更差的动作，但拆分与合并操作会引入反向效果。",
+      "专家维护机制为持续学习中的灾难性遗忘问题提供了可学习的动态管理思路。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

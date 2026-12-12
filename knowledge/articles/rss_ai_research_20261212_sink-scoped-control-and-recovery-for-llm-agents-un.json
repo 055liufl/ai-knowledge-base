@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261212-097",
+  "title": "Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection",
+  "source_url": "https://arxiv.org/abs/2612.15592",
+  "source_platform": "rss_ai_research",
+  "summary": "本文提出了一种名为“sink-scoped provenance-aware minting”的运行时机制，用于防御间接提示注入对工具型LLM代理的攻击。间接提示注入可诱导代理将工具调用重定向到非预期目标，传统方法要么阻断不安全动作（影响正常任务），要么信任目标（未必任务正确）。该机制在运行时检查携带权限的工具参数，并通过可信引用解析或基于候选的状态匹配来恢复被拒绝的值，无需外部干预。其核心创新在于将权限控制限定在“sink”（工具参数接收端）范围，结合来源追踪，实现细粒度、可恢复的安全策略。该工作对LLM代理安全领域具有重要价值，尤其适用于需要平衡安全性与任务完成度的实际部署场景，为构建鲁棒的代理系统提供了新思路。",
+  "tags": [
+    "LLM Agent",
+    "Prompt Injection",
+    "Security",
+    "Runtime Verification"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:17:22Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "间接提示注入可通过工具参数重定向代理行为，传统阻断或信任策略均存在局限。",
+      "sink-scoped权限检查聚焦于工具参数接收端，实现细粒度控制。",
+      "通过可信引用解析和候选状态匹配恢复被拒值，兼顾安全与任务完成。",
+      "该运行时机制无需外部干预，可集成到现有代理框架中。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

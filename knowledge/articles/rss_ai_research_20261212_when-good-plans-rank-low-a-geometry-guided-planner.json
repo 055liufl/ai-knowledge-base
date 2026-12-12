@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261212-049",
+  "title": "When Good Plans Rank Low: A Geometry-Guided Planner for Visual World Models",
+  "source_url": "https://arxiv.org/abs/2612.16738",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文指出视觉世界模型规划器存在一个关键缺陷：即使预测端点能区分成功与失败轨迹，规划器仍可能将失败路线（如未避开障碍物）排在成功路线之上。作者在 TwoRoom、PointMaze 和 Wall 三个环境中通过仿真回放候选动作序列，验证了线性位置读出无法区分结果的情况。为此，他们提出一种几何引导规划器，在位置敏感空间中直接对运动进行评分，以纠正排序错误。该工作揭示了世界模型规划中预测与决策之间的不一致性，对基于模型的强化学习和机器人导航具有重要启示，值得关注。",
+  "tags": [
+    "World Model",
+    "Planning",
+    "Reinforcement Learning",
+    "Robotics"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:15:49Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "视觉世界模型规划器可能将失败轨迹排在成功轨迹之前，即使预测端点已包含区分信息。",
+      "通过仿真回放和线性位置读出可识别规划器排序错误的案例。",
+      "几何引导规划器在位置敏感空间中直接评分运动，能纠正排序问题。",
+      "该缺陷在 TwoRoom、PointMaze 和 Wall 环境中得到验证，对基于模型的规划有普遍意义。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

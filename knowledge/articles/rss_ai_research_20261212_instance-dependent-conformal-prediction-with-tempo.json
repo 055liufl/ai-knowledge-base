@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261212-110",
+  "title": "Instance-Dependent Conformal Prediction with Temporal Adaptation for Time-Series Forecasting",
+  "source_url": "https://arxiv.org/abs/2612.15806",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文针对时间序列预测中的不确定性量化问题，提出了一种结合实例依赖（instance-dependent）与时间自适应（temporal adaptation）的共形预测方法。传统共形预测依赖可交换性假设，而时间序列的时序依赖性和非平稳性通常违反该假设，导致覆盖保证失效。现有方法多通过全局或固定窗口校准来适应分布偏移，但难以捕捉实例级别的异质不确定性。本文的核心贡献在于设计了一种能够同时考虑个体样本特征和时序动态变化的校准机制，从而在非平稳时间序列上提供更可靠的预测区间。该方法有望提升风险敏感型决策（如金融、能源、医疗）中不确定性估计的准确性，并为共形预测在时序场景下的理论扩展提供新思路。值得关注的是，它试图在保持分布无关有限样本保证的同时，放松可交换性约束，这对实际部署具有重要价值。",
+  "tags": [
+    "Conformal Prediction",
+    "Time-Series Forecasting",
+    "Uncertainty Quantification"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:17:48Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "时间序列的非平稳性和时序依赖破坏了共形预测的可交换性假设，需要专门的自适应校准策略。",
+      "实例依赖的校准能够捕捉样本级异质不确定性，比全局校准更精细。",
+      "时间自适应机制可动态调整预测区间以应对分布偏移，提升覆盖率的实际可靠性。",
+      "该方法在保持分布无关有限样本保证的同时，向非可交换场景扩展，具有理论意义。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

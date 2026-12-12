@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261212-120",
+  "title": "Surrogate Choice Shapes Black-Box Optimization Benchmarking Conclusions: An Industrial Case Study",
+  "source_url": "https://arxiv.org/abs/2612.15966",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究代理模型（surrogate model）选择对黑盒优化（BBO）基准测试结论的影响。作者利用来自工业广告排序调参活动的585个数据集，拟合了九种不同的代理模型，并在这些代理目标上比较贝叶斯优化（BO）与随机搜索（RS）的表现。核心发现是：代理模型的选择会显著改变基准测试的结论——在某个代理模型上BO优于RS，换一个代理模型可能得出相反结论。这意味着基于代理的基准测试若不能保证结论可迁移到真实目标函数，其结论就不可靠。该工作对自动化调参、超参数优化和BBO评测方法论具有重要警示意义，提醒研究者和工程师在工业场景中评估优化算法时需谨慎选择代理模型并验证结论的稳健性。",
+  "tags": [
+    "Black-Box Optimization",
+    "Bayesian Optimization",
+    "Surrogate Model",
+    "Benchmarking",
+    "AutoML"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:18:09Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "代理模型的选择会显著改变BO与RS对比的基准结论，甚至导致方向性反转",
+      "基于585个工业广告排序调参数据集的实证表明，代理基准结论未必能迁移到真实目标",
+      "工业BBO评测需报告代理模型敏感性分析，避免单一代理导致的误导性结论"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

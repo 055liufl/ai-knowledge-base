@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261212-133",
+  "title": "Don't Waste Tokens: Relaxed Resampling Speculative Decoding (RRSD) for Autoregressive Image Generation",
+  "source_url": "https://arxiv.org/abs/2612.16102",
+  "source_platform": "rss_ai_research",
+  "summary": "RRSD（Relaxed Resampling Speculative Decoding）是一种针对自回归图像生成加速的推测解码新方法。标准推测解码在验证阶段一旦遇到第一个被拒绝的 token 就会终止本轮验证，因为后续位置的预测是基于被拒绝的 token 计算的，导致大量已计算的 token 被浪费。RRSD 创新性地利用视觉 token 之间的相似性来判断验证是否可以继续，从而在部分拒绝的情况下仍能复用后续位置的预测结果，减少不必要的重采样和计算浪费。该方法值得关注，因为它直接针对自回归图像生成中推测解码的效率瓶颈，提出了一种更宽松、更实用的验证策略，有望在保持生成质量的同时显著提升推理速度，对图像生成模型的部署和实际应用具有重要价值。",
+  "tags": [
+    "Speculative Decoding",
+    "Autoregressive Image Generation",
+    "Inference Acceleration",
+    "Token Similarity"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:18:36Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "标准推测解码在首个拒绝 token 处终止验证，导致后续已计算的预测被浪费，RRSD 通过视觉 token 相似性放宽验证条件来复用这些计算。",
+      "利用视觉 token 的相似性而非严格匹配来决定验证是否继续，是图像生成场景下对文本推测解码策略的有效适配。",
+      "该方法有望在保持生成质量的前提下减少重采样开销，提升自回归图像生成的推理效率。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

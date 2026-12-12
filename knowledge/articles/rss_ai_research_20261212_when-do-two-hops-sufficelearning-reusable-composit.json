@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261212-098",
+  "title": "When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers",
+  "source_url": "https://arxiv.org/abs/2612.15632",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究权重共享的循环Transformer在浅层（≤2跳）监督下的组合泛化能力。作者发现，尽管模型在训练深度内表现良好，但一旦超出训练时的推理步数就会立即崩溃。通过因果干预实验，他们将这种崩溃归因于表示接口的失败，而非原子操作能力的缺失——即模型内部语义表示的解码接口无法在更深的循环中保持稳定。这一发现揭示了循环Transformer在系统性推理中的关键瓶颈：共享权重块虽然提供了重复应用同一操作的天然基础，但浅层监督不足以让模型学习到可复用的组合表示接口。该工作对理解Transformer的推理深度限制、设计更有效的循环架构训练策略具有重要理论意义，并为提升模型在超出训练分布深度上的泛化能力提供了新视角。",
+  "tags": [
+    "Transformer",
+    "Compositional Generalization",
+    "Reasoning",
+    "Looped Models"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:17:24Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "循环Transformer在浅层监督下超出训练深度即崩溃，根源在于表示接口失败而非原子能力缺失",
+      "权重共享块提供了组合泛化的天然基础，但需要更深的监督或接口正则化来维持语义解码稳定性",
+      "因果干预方法可有效定位模型在系统性推理中的具体失效环节"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

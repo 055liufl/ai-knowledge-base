@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261212-025",
+  "title": "HarnessWeaver: Continual Self-Improvement through Task-Conditioned Harness Composition and Model Routing",
+  "source_url": "https://arxiv.org/abs/2612.16328",
+  "source_platform": "rss_ai_research",
+  "summary": "HarnessWeaver 是一个面向持续自我改进的两时间尺度框架，核心思想是在不训练模型参数的前提下，通过任务条件化的模型路由与执行框架（harness）组合来提升智能体表现。该工作指出，智能体在后续任务中的失败可能源于执行器能力不足，也可能源于规划、工具使用和执行控制等 harness 层面的缺陷，因此需要将模型选择与执行框架配置解耦并动态适配。在任务执行时，Weaver 利用积累的经验为当前任务组合合适的 harness 并路由到合适的模型；在更慢的时间尺度上，系统持续积累和更新经验。该研究值得关注，因为它提供了一条无需微调即可实现持续自我改进的工程化路径，对构建可复用、可演进的智能体系统具有直接参考价值，尤其适合关注 Agent 架构、模型路由与执行控制的研究者和开发者。",
+  "tags": [
+    "Agent",
+    "Model Routing",
+    "Self-Improvement",
+    "Harness"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:15:02Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "智能体失败不仅源于模型能力不足，也常源于规划、工具使用和执行控制等 harness 层面的缺陷，需将二者分开优化。",
+      "通过任务条件化的模型路由与 harness 组合，可在不训练模型参数的情况下实现持续自我改进。",
+      "两时间尺度设计将快速的任务时适配与慢速的经验积累结合，为智能体系统的长期演进提供了工程化框架。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

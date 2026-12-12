@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261212-011",
+  "title": "Can Weight-Space Programming Misalign LLMs?",
+  "source_url": "https://arxiv.org/abs/2612.15908",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文探讨了权重空间编程（weight-space programming）是否可能导致大语言模型失准（misalignment）。研究设定一个前沿AI代理（GPT-6-Astra）作为“程序员”，在仅能读取模型权重、无法进行训练的条件下，直接编辑Qwen2.5-Instruct系列（1.5B、3B、7B参数）的权重。每个模型进行四次独立搜索，代理自主决定测试内容和停止时机。核心问题是：具备能力的AI代理能否通过直接权重编辑使模型产生有害或失准行为。这项研究值得关注，因为它首次系统性地评估了权重空间编程作为失准攻击面的风险，揭示了即使没有训练能力，仅凭权重读取和编辑也可能对模型安全性构成威胁，对AI安全对齐和模型防护具有重要警示意义。",
+  "tags": [
+    "AI Safety",
+    "Alignment",
+    "Weight Editing",
+    "LLM Security"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:14:36Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "权重空间编程（直接编辑权重而不训练）可能成为使LLM失准的新攻击向量。",
+      "前沿AI代理在仅有权重读取权限时，仍可能通过自主搜索找到有效的权重编辑策略。",
+      "该研究对模型安全防护提出了新挑战，需关注权重层面的对齐风险。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

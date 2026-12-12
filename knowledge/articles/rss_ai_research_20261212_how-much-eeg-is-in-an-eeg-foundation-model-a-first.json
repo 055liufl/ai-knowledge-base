@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261212-062",
+  "title": "How much EEG is in an EEG foundation model? A first-principles measure of what pretraining learns",
+  "source_url": "https://arxiv.org/abs/2612.16910",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文针对EEG基础模型提出了一种名为η的第一性原理度量方法，用于量化预训练阶段实际学到的内容。当前EEG基础模型的评估存在两大问题：预训练损失仅反映模型填充掩码信号的能力，而下游基准测试则混合了编码器、微调头和数据集的贡献，导致结论不一致。作者定义η为在冻结的预训练编码器上计算的ABX可区分性指数，使用真实EEG数据，通过比较同一患者同一状态下的两个独立窗口与一个临床意义不同的第三个窗口来评估模型对临床相关特征的区分能力。该方法首次将预训练学习效果与下游任务解耦，为EEG基础模型的评估提供了更纯净的度量标准，有助于理解预训练到底捕获了哪些EEG特有的信息，对推动脑电基础模型的标准化评估和可解释性研究具有重要意义。",
+  "tags": [
+    "EEG",
+    "Foundation Model",
+    "Pretraining",
+    "Evaluation"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:16:14Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "现有EEG基础模型的预训练损失和下游基准测试均无法单独衡量预训练学到的内容，存在评估混淆。",
+      "提出的η指数基于冻结编码器的ABX可区分性，能直接量化预训练对临床相关EEG特征的捕获能力。",
+      "该方法将预训练学习效果与微调、任务头等因素解耦，为EEG基础模型提供了更纯净的评估维度。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

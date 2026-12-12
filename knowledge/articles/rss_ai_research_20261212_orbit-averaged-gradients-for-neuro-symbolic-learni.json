@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261212-050",
+  "title": "Orbit-Averaged Gradients for Neuro-Symbolic Learning under Reward Symmetry",
+  "source_url": "https://arxiv.org/abs/2612.16741",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究神经符号学习中的梯度估计问题，其中神经感知器、固定符号程序和任务标签是唯一的训练监督。由于对所有概念分配求和不可行，采样概念分配来近似标签似然梯度。当重新标记概念值不改变符号程序的答案时，可以在这些重新标记之间重用该答案。这些重新标记将概念分配连接成一个轨道。OrbitA 方法利用这种对称性来降低梯度估计的方差，从而更高效地训练神经符号模型。该工作值得关注，因为它提出了一种利用奖励对称性进行轨道平均梯度的新方法，有望提升神经符号学习在复杂符号程序下的可扩展性和训练效率。",
+  "tags": [
+    "Neuro-Symbolic Learning",
+    "Gradient Estimation",
+    "Symmetry",
+    "Probabilistic Inference"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:15:51Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "利用符号程序对概念重标记的对称性，将概念分配组织成轨道，从而在轨道内重用答案以降低梯度估计方差。",
+      "在仅使用任务标签的弱监督下，通过采样概念分配近似标签似然梯度，解决了求和不可行的问题。",
+      "OrbitA 方法为神经符号学习提供了一种更高效的训练策略，尤其适用于符号程序具有重标记不变性的场景。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

@@ -1,0 +1,33 @@
+{
+  "id": "rss-ai-research-20261212-030",
+  "title": "When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents",
+  "source_url": "https://arxiv.org/abs/2612.16477",
+  "source_platform": "rss_ai_research",
+  "summary": "本文针对生产环境 AI Agent 中广泛部署的 pre-tool gate（工具调用前置门控）机制，提出了一种失败语义分析框架。现有安全研究通常将门控视为二分类器（允许/拒绝），但作者指出门控本质上是软件系统，可能崩溃、超时、输出格式错误或不完整、注册模式不匹配甚至无法启动。当门控无法给出裁决时，harness 必须决定动作是否继续执行，这构成了一个被忽视的安全盲区。论文将 pre-tool gate 建模为三值映射（允许、拒绝、无裁决），系统分析了门控失败时的语义与风险，并探讨了前置中介（pre-tool mediation）在 Agent 安全防护中的根本局限性。该工作值得关注，因为它首次将软件可靠性问题引入 Agent 安全门控的讨论，揭示了仅依赖前置门控的防护策略在真实生产环境中的脆弱性，对构建更鲁棒的 Agent 安全架构具有重要指导意义。",
+  "tags": [
+    "AI Agent",
+    "安全",
+    "门控机制",
+    "失败语义",
+    "工具调用"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:15:13Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "pre-tool gate 是软件而非理想分类器，其崩溃、超时、输出异常等失败模式会直接导致安全裁决缺失",
+      "当门控无裁决时，harness 的默认放行策略构成了被忽视的安全风险面",
+      "三值映射模型（允许/拒绝/无裁决）比二分类模型更准确地刻画了门控的实际行为",
+      "仅依赖前置中介无法提供完备的 Agent 安全保障，需要结合纵深防御与失败安全设计"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

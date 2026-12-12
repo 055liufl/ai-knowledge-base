@@ -1,0 +1,31 @@
+{
+  "id": "rss-general-tech-20261212-006",
+  "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
+  "source_url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
+  "source_platform": "rss_general_tech",
+  "summary": "该内容为 vLLM 项目博客的一篇技术文章（标题指向 2026-12-07），介绍 vLLM 的 Sleep 功能新进展：在训练器需要独占 GPU 时，vLLM 可将自身占用的显存压缩至仅约 3 MiB，从而把整块 GPU 让给训练任务。这一能力对 RLHF、在线推理与训练交替进行、以及多任务共享 GPU 的场景意义重大——传统上推理引擎常驻显存会与训练争抢资源，导致 OOM 或需要多卡拆分。vLLM 通过显存卸载/释放机制实现近乎完全让出 GPU，使同一张卡可在推理服务与训练之间高效切换，降低硬件成本并提升调度灵活性。该特性体现了推理基础设施向更细粒度资源管理演进，对构建 LLM 训练-推理一体化流水线的开发者具有较高参考价值。不过所给内容仅为评论区占位，缺少具体实现细节与基准数据。",
+  "tags": [
+    "vLLM",
+    "GPU显存管理",
+    "推理引擎",
+    "RLHF"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:55Z",
+  "collected_at": "2026-12-12T01:13:49Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "vLLM Sleep 可将推理引擎显存占用降至约 3 MiB，实现训练与推理在同一 GPU 上的近乎无缝切换",
+      "该能力显著降低 RLHF 等训练-推理交替场景的硬件成本与 OOM 风险",
+      "反映了推理基础设施向细粒度显存资源管理演进的趋势"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}

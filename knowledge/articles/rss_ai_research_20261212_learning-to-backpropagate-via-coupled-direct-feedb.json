@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261212-047",
+  "title": "Learning to Backpropagate via Coupled Direct Feedback Dynamics",
+  "source_url": "https://arxiv.org/abs/2612.16729",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出了一种名为“耦合直接反馈动力学”的方法，用于改进直接反馈对齐（DFA）这一局部学习替代方案。DFA 通过固定的随机反馈连接将误差直接投影到每一层，从而克服了反向传播（BP）中顺序反向传播带来的反向锁定问题，但其性能通常不及 BP，主要原因是反馈连接保持固定，无法适应不断变化的前向连接，从而削弱了信用分配。本文通过引入耦合动力学机制，使反馈连接能够随前向连接共同演化，从而提升学习性能。该工作值得关注，因为它探索了在避免反向传播全局锁定的同时，如何通过动态耦合反馈来缩小与 BP 的性能差距，对神经网络的局部学习算法和生物合理性研究具有潜在意义。",
+  "tags": [
+    "Direct Feedback Alignment",
+    "Backpropagation",
+    "Local Learning",
+    "Credit Assignment"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:15:45Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "DFA 通过固定随机反馈连接实现局部学习，但固定反馈无法适应前向连接的变化，导致性能受限。",
+      "提出耦合直接反馈动力学，使反馈连接能够随前向连接共同演化，以改善信用分配。",
+      "该方法旨在缩小局部学习与反向传播之间的性能差距，同时保持避免反向锁定的优势。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261212-100",
+  "title": "AgentsOS: A Bare-Metal Rust OS Kernel for Multi-Agent Systems",
+  "source_url": "https://arxiv.org/abs/2612.15688",
+  "source_platform": "rss_ai_research",
+  "summary": "AgentsOS 是一个面向多智能体系统的裸机 Rust 操作系统内核，旨在解决传统操作系统内核在托管大规模、事件驱动的 AI 智能体团队时面临的效率与灵活性问题。传统内核假设程序和环境在执行前已预先构建和配置，而智能体系统需要动态生成代码并在即时组合的任务环境中运行，导致智能体只能作为用户空间进程运行，造成资源碎片化和调度低效。AgentsOS 通过裸机 Rust 实现，直接在内核层面支持数百到数千个事件驱动智能体的高效管理，并允许智能体生成的代码在动态组合的任务环境中安全执行。该工作值得关注，因为它从操作系统底层重新思考了 AI 智能体的运行支撑，有望显著提升多智能体系统的性能、隔离性和可扩展性，为未来智能体原生基础设施奠定基础。",
+  "tags": [
+    "Multi-Agent Systems",
+    "OS Kernel",
+    "Rust",
+    "AI Infrastructure"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:17:28Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "传统内核的预构建假设与智能体动态生成代码、即时组合环境的需求根本冲突，导致智能体只能作为用户空间进程运行，效率低下。",
+      "AgentsOS 通过裸机 Rust 内核直接支持大规模事件驱动智能体，有望消除用户空间进程带来的碎片化和调度开销。",
+      "该工作将操作系统内核设计与多智能体系统需求结合，为智能体原生基础设施提供了新的研究方向。"
+    ],
+    "tech_category": "infra",
+    "audience": "researcher"
+  },
+  "version": 1
+}

@@ -1,0 +1,33 @@
+{
+  "id": "rss-ai-research-20261212-102",
+  "title": "What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security",
+  "source_url": "https://arxiv.org/abs/2612.15715",
+  "source_platform": "rss_ai_research",
+  "summary": "本文是一篇来自 arXiv 的跨领域研究论文，探讨浏览器智能体（Browser Agent）面临的安全与信息缺失问题。作者指出，当前浏览器主要围绕人类用户的认知与交互局限进行优化：追求速度与交互性，并依赖地址栏中的单一 URL 来辅助安全判断。然而，浏览器智能体面临完全不同的约束条件，却仍运行在同样的浏览器环境中。浏览器为了降低人类用户的认知负担和性能开销，丢弃了大量对智能体至关重要的信息，例如页面中各个元素由哪个行为主体创建或编辑、内容来源（provenance）以及元素与任务的相关性等。论文提出“DOM 遗忘”这一概念，强调浏览器在 DOM 层面丢失了来源与相关性信息，导致智能体难以做出准确的安全决策。该研究值得关注，因为它揭示了浏览器智能体安全的一个基础性盲区：智能体的安全能力受限于其运行平台的信息保留策略，而非仅仅是模型本身。随着浏览器智能体在自动化任务中的广泛应用，理解并弥补这一信息缺口对于构建可信、可审计的智能体系统至关重要。论文为浏览器架构、智能体安全以及人机交互交叉领域提供了新的研究视角。",
+  "tags": [
+    "Browser Agent",
+    "Security",
+    "Provenance",
+    "DOM",
+    "HCI"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:17:32Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "浏览器为人类用户优化而丢弃的来源与相关性信息，恰恰是浏览器智能体安全决策所必需的关键数据。",
+      "智能体安全不仅取决于模型能力，还受限于运行平台（浏览器）的信息保留与暴露策略。",
+      "地址栏单一 URL 的安全模型对人类已不充分，对智能体而言更是严重不足，需要新的来源追踪机制。",
+      "重新设计 DOM 或浏览器接口以保留元素级来源信息，是提升浏览器智能体安全性的潜在方向。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

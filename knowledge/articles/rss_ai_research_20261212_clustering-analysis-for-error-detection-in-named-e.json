@@ -1,0 +1,33 @@
+{
+  "id": "rss-ai-research-20261212-108",
+  "title": "Clustering Analysis for Error Detection in Named Entity Recognition Datasets",
+  "source_url": "https://arxiv.org/abs/2612.15763",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出了一种基于两阶段降维的命名实体识别（NER）数据集标注错误自动检测方法。首先对稠密句子嵌入进行主成分分析（PCA）提取前n个主成分，然后使用UMAP进行非线性降维和聚类，并采用不同距离度量。通过轮廓系数分析实体类型聚类，以识别潜在的标注错误和修正。该方法值得关注，因为NER数据集的标注质量直接影响模型性能，而人工检查标注错误成本高昂。该技术提供了一种自动化、可扩展的数据清洗方案，有望提升NER模型的训练效果和可靠性，对数据-centric AI 和NLP工程实践具有实用价值。",
+  "tags": [
+    "NER",
+    "数据清洗",
+    "聚类分析",
+    "降维",
+    "标注错误检测"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:17:44Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "两阶段降维（PCA+UMAP）能有效捕捉句子嵌入中的实体类型聚类结构",
+      "轮廓系数可用于量化聚类质量，辅助识别标注异常样本",
+      "该方法为NER数据集标注错误的自动检测提供了可扩展的解决方案",
+      "不同距离度量的选择对聚类效果有影响，需根据数据特性调整"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

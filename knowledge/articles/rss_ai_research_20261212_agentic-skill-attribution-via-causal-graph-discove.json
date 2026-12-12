@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261212-010",
+  "title": "Agentic Skill Attribution via Causal Graph Discovery",
+  "source_url": "https://arxiv.org/abs/2612.15898",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究LLM智能体在复杂交互环境中使用可复用技能文档（skill documents）时出现的性能退化问题。技能文档以模块化方式存储程序性知识，可按需注入智能体上下文，但近期基准测试表明，即使精心编写的技能文档也可能包含冗余或有害片段，反而降低任务表现。作者将这一问题形式化为“智能体技能归因”（Agentic Skill Attribution），并提出基于因果图发现（Causal Graph Discovery）的方法来定位技能文档中真正影响任务成败的片段，从而区分有益、冗余与有害内容。该工作值得关注的原因在于：随着Agent系统越来越多地依赖外部技能库和上下文注入，如何精准评估与筛选技能内容成为提升可靠性的关键瓶颈；将因果推断引入上下文归因，为可解释的Agent工程提供了新思路，对技能库构建、上下文压缩和Agent调试均有直接实用价值。",
+  "tags": [
+    "Agent",
+    "Causal Inference",
+    "Context Engineering",
+    "LLM"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:14:34Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "技能文档并非总是有益，冗余或有害片段会显著降低LLM智能体的任务表现",
+      "将技能片段对任务结果的贡献建模为因果归因问题，可精准定位关键内容",
+      "因果图发现为上下文工程提供了可解释的筛选与调试手段",
+      "该方向对技能库构建、上下文压缩和Agent可靠性优化具有直接实用价值"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

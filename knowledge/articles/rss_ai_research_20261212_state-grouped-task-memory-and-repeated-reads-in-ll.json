@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261212-024",
+  "title": "State-Grouped Task Memory and Repeated Reads in LLM Agents for Batch Verification",
+  "source_url": "https://arxiv.org/abs/2612.16239",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究LLM智能体在批量验证任务中的记忆管理问题。当智能体清空近期工具历史后，可能会重复读取已扫描过的候选页面，造成效率浪费。作者在12个合成发票和票据批次上，使用Claude Haiku 5.5进行了96次续写实验，对比两种记忆组织方式：按ID顺序排列的检查清单与按状态标题分组的检查清单。实验通过脚本化共享扫描前缀，并在扫描2页或4页后清空历史，测量后续读取行为。结果显示，按状态分组能降低对已清空页面的平均精确重复读取次数。该研究值得关注，因为它针对智能体在长任务中上下文窗口受限、历史被截断后的记忆退化问题，提出了一种轻量级的结构化记忆方案，对构建高效、低成本的批量文档处理智能体具有实用价值，也为智能体记忆设计提供了可量化的实验依据。",
+  "tags": [
+    "Agent",
+    "Memory",
+    "LLM",
+    "Evaluation"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:15:00Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "清空工具历史后，智能体容易重复读取已扫描页面，造成冗余操作",
+      "按状态分组组织检查清单可减少对已清空页面的精确重复读取",
+      "实验采用合成批量任务和脚本化前缀，提供了可复现的量化评估方法",
+      "结构化记忆（状态分组）是缓解上下文截断后记忆退化的有效轻量手段"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

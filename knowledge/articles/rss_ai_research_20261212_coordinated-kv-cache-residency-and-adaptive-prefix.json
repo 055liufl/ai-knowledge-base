@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261212-141",
+  "title": "Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving",
+  "source_url": "https://arxiv.org/abs/2612.16206",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文针对Agentic LLM工作负载中KV缓存复用效率低下的问题，提出了一种协调KV缓存驻留与自适应前缀驱逐的机制。Agentic场景下，多轮长提示、短输出的特点使得重复前缀的KV缓存复用成为降低首token延迟（TTFT）的关键。然而，现有服务系统将缓存分散在多个数据并行实例的加速器内存和共享主机内存池中，却未能有效利用聚合容量：各层级保留重复副本、实例间无法感知彼此缓存、驱逐策略缺乏协调。论文提出协调式缓存驻留与自适应前缀驱逐方案，旨在消除冗余、实现跨实例缓存可见性，并动态调整驱逐策略以提升缓存命中率和整体服务效率。该工作对提升Agentic LLM推理系统的吞吐与延迟表现具有直接价值，值得系统与推理优化方向的研究者和工程师关注。",
+  "tags": [
+    "KV Cache",
+    "LLM Serving",
+    "Agentic LLM",
+    "Prefix Caching",
+    "Memory Management"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:18:54Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "Agentic LLM多轮长提示、短输出的负载特征使前缀KV缓存复用成为降低TTFT的核心手段。",
+      "现有分层缓存系统存在重复副本、实例间缓存不可见、驱逐策略不协调三大低效问题。",
+      "协调KV缓存驻留与自适应前缀驱逐可提升聚合缓存容量利用率与命中率。"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}

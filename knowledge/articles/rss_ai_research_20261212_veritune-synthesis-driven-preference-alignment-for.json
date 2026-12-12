@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261212-007",
+  "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+  "source_url": "https://arxiv.org/abs/2612.15841",
+  "source_platform": "rss_ai_research",
+  "summary": "VeriTune 提出了一种面向 LLM 生成 RTL 代码的合成驱动偏好对齐方法，旨在解决 LLM 生成的硬件设计代码无法通过综合、因而无法用于芯片设计流程的关键问题。现有方法多聚焦功能正确性或设计质量优化，却未直接微调模型以产出可综合的 RTL。该工作通过构建基于综合结果的偏好数据，对 LLM 进行偏好对齐微调，使模型输出更符合可综合性要求。其价值在于将硬件综合这一下游硬约束引入 LLM 训练闭环，填补了从自然语言到可落地 RTL 之间的关键缺口，对 EDA 与 LLM 交叉领域具有较强实用意义，有望降低人工修复成本、提升芯片设计自动化程度。",
+  "tags": [
+    "LLM",
+    "RTL",
+    "Preference Alignment",
+    "EDA"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:14:28Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "LLM 生成的 RTL 代码普遍不可综合，是阻碍其进入芯片设计流程的核心瓶颈",
+      "现有工作优化功能正确性或设计质量，但未直接针对可综合性微调模型",
+      "通过综合结果构建偏好信号进行对齐，可将下游硬约束引入 LLM 训练闭环"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

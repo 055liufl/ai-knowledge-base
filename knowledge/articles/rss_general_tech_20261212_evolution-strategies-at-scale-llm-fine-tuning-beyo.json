@@ -1,0 +1,32 @@
+{
+  "id": "rss-general-tech-20261212-004",
+  "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+  "source_url": "https://arxiv.org/abs/2509.24372",
+  "source_platform": "rss_general_tech",
+  "summary": "该论文探讨了进化策略（Evolution Strategies, ES）在大规模语言模型微调中的应用，提出将 ES 作为强化学习（RL）之外的替代方案。传统 RL 微调（如 PPO、GRPO）依赖梯度估计与策略优化，训练不稳定且对超参数敏感；而 ES 属于无梯度黑箱优化方法，通过采样扰动参数并依据适应度更新，天然适合不可微或奖励稀疏的任务。论文重点研究 ES 在 LLM 规模下的可扩展性问题，包括扰动维度、种群规模、并行采样效率与方差控制等关键挑战，并给出在真实 LLM 微调场景下的工程实践与实验结果。其价值在于为 LLM 后训练提供了一条与 RL 正交的技术路线，尤其适用于奖励信号难以转化为可微目标、或需要直接优化非可微评价指标的场景，对研究者和工程团队探索 RLHF 之外的微调范式具有参考意义。",
+  "tags": [
+    "LLM",
+    "Evolution Strategies",
+    "Fine-tuning",
+    "Reinforcement Learning"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:55Z",
+  "collected_at": "2026-12-12T01:13:45Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "进化策略作为无梯度黑箱优化方法，可作为强化学习微调 LLM 的替代或补充路径",
+      "论文聚焦 ES 在 LLM 规模下的可扩展性挑战，如扰动维度、种群规模与方差控制",
+      "ES 特别适合奖励信号不可微或难以转化为策略梯度的微调任务",
+      "为 LLM 后训练提供了与 RLHF/PPO 正交的技术路线，值得在工程实践中对比验证"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

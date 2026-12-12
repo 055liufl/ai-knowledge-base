@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261212-127",
+  "title": "GUIDE: Error-Guided Masking for Diffusion Refinement of Autoregressive Drafts",
+  "source_url": "https://arxiv.org/abs/2612.16051",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出了一种名为 GUIDE 的错误引导掩码方法，用于改进自回归草稿的扩散精炼过程。在语言模型解决数学问题时，早期的错误会传播到最终答案。现有的 SpecRef 方法通过隐藏草稿中的部分内容让扩散模型填充修复，但会编辑每个草稿并隐藏大部分内容，既给编辑器留出修复空间，也带来正确性风险。GUIDE 旨在解决两个关键问题：编辑器应重写哪些 token，以及如何平衡修复与保留正确内容。该方法通过错误引导的掩码策略，更精准地定位需要修复的部分，从而提升扩散精炼的效率和准确性。这项研究值得关注，因为它针对 LLM 推理中的错误传播问题提出了更精细的修复机制，有望提高数学推理等复杂任务的可靠性，并为扩散模型与自回归模型的结合提供了新思路。",
+  "tags": [
+    "LLM",
+    "Diffusion",
+    "Speculative Refinement",
+    "Error Correction"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:18:23Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "早期错误会传播并影响最终答案，需要精准定位而非全面重写。",
+      "现有 SpecRef 方法隐藏过多内容，可能破坏正确部分，GUIDE 通过错误引导掩码减少风险。",
+      "扩散模型作为编辑器时，掩码策略应基于错误信号而非随机或固定比例。",
+      "该方法为自回归与扩散模型的混合推理提供了更可控的修复机制。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

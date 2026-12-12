@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261212-080",
+  "title": "Encoding Best-First Search for Temporal Planning into Reinforcement Learning (Extended Version)",
+  "source_url": "https://arxiv.org/abs/2612.17213",
+  "source_platform": "rss_ai_research",
+  "summary": "本文提出一种将最佳优先搜索（Best-First Search）编码为强化学习（RL）问题的方法，用于自动化时序规划（Temporal Planning）。近期研究通过强化学习学习领域特定的启发式函数：在训练实例上定义MDP，学习值函数，再将其转换为规划启发式，用于同分布的新问题。本文的核心创新在于设计了一种新的MDP公式，在训练阶段更紧密地捕捉最佳优先搜索的行为，从而学习到更有效的启发式。该方法将搜索过程本身作为学习目标，而非仅学习状态值，有望提升时序规划中启发式学习的质量和泛化能力。该工作属于AI规划与强化学习的交叉领域，对自动化规划社区具有参考价值，尤其关注如何利用RL改进经典规划中的搜索效率。",
+  "tags": [
+    "Reinforcement Learning",
+    "Temporal Planning",
+    "Heuristic Search",
+    "Automated Planning"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:16:50Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "将最佳优先搜索的行为编码为MDP，使强化学习直接优化搜索过程而非仅状态值函数。",
+      "学习到的值函数可转换为领域特定的规划启发式，用于同分布时序规划问题。",
+      "该方法有望提升时序规划中启发式学习的泛化性和搜索效率。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

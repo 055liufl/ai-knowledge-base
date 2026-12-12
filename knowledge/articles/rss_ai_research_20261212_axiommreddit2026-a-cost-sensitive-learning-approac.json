@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261212-084",
+  "title": "Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Identification",
+  "source_url": "https://arxiv.org/abs/2612.17253",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文介绍了 Axiom 团队在 HASOC 2026 共享任务 Task 3 - mReDDIT 中的系统提交方案。任务涉及多语言后悔检测（Regret Detection）和领域识别（Domain Identification），作者将其建模为两个解耦的序列分类任务，并针对不同语言使用特定的基础编码器：英语采用 XLM-RoBERTa，图卢语采用 MuRIL。针对数据集中严重的类别不平衡问题（“无后悔”实例远多于“行动”和“不行动”），作者引入了代价敏感学习（cost-sensitive learning）方法。该工作值得关注的原因在于：它展示了如何通过语言特定的预训练模型和代价敏感策略，有效处理多语言社交媒体文本中的细粒度情感/心理状态分类问题，对多语言 NLP 和类别不平衡学习具有实践参考价值。",
+  "tags": [
+    "Multilingual NLP",
+    "Text Classification",
+    "Class Imbalance",
+    "Cost-Sensitive Learning"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:16:59Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "针对多语言任务采用语言特定的预训练编码器（XLM-RoBERTa 用于英语，MuRIL 用于图卢语）能更有效地捕捉语言特征。",
+      "将后悔检测和领域识别解耦为两个独立的序列分类任务，简化了问题建模并可能提升各自性能。",
+      "代价敏感学习是应对严重类别不平衡（如“无后悔”样本占主导）的有效策略，可缓解模型对多数类的偏向。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

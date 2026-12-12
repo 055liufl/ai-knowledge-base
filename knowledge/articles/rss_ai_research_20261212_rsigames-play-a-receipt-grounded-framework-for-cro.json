@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261212-068",
+  "title": "RSIGames-Play: A Receipt-Grounded Framework for Cross-Episode Game Learning, Execution Contracts, and Reproducibility Boundaries",
+  "source_url": "https://arxiv.org/abs/2612.17004",
+  "source_platform": "rss_ai_research",
+  "summary": "RSIGames-Play 是一个开源框架，旨在解决语言模型智能体在实时游戏中跨回合学习时出现的“归因错误”问题。论文指出，LLM 游戏智能体可能犯两类错误：一是选择错误动作，二是误以为某个动作已经发生，而游戏实际执行了其他操作。跨回合学习会放大第二类错误，因为从错误归因的结果中提炼出的规则会污染后续所有回合。该框架通过双函数适配器连接不同游戏，并引入“执行契约”与“可复现性边界”的概念，要求智能体对游戏状态变化的判断必须基于可验证的“收据”（receipt），从而约束跨回合知识蒸馏的可靠性。这项工作值得关注，因为它直面 LLM 智能体在交互式环境中“幻觉动作”这一被忽视但影响深远的问题，将软件工程中的契约与可复现性思想引入游戏智能体学习，为构建更可信、可审计的智能体学习循环提供了方法论和开源工具。",
+  "tags": [
+    "Agent",
+    "LLM",
+    "Game AI",
+    "Reproducibility"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:16:25Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "LLM 游戏智能体的核心风险不只是选错动作，更是错误归因动作是否发生，后者会通过跨回合学习持续放大。",
+      "框架用“收据”约束智能体对状态变化的判断，将执行契约与可复现性边界引入智能体学习循环。",
+      "双函数适配器设计使同一学习框架可跨不同游戏复用，提升实验的可比性与可审计性。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

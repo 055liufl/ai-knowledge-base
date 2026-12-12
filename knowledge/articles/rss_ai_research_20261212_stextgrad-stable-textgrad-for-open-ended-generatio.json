@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261212-125",
+  "title": "STextGrad: Stable TextGrad for Open-Ended Generation via Textual Gradient Magnitudes and Batch Gradient Accumulation",
+  "source_url": "https://arxiv.org/abs/2612.16044",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文针对 TextGrad 在开放式文本生成任务中小批量优化时出现的不稳定问题展开研究。TextGrad 将提示优化类比为随机梯度下降，在问答和代码生成等任务上表现良好，但在开放式生成场景下，小批量会导致优化动态不稳定，尤其体现在提示长度上。增大批量虽可缓解不稳定，但可能带来其他问题。作者提出 STextGrad，通过引入文本梯度幅值（Textual Gradient Magnitudes）和批量梯度累积（Batch Gradient Accumulation）来稳定优化过程。这项工作值得关注，因为它揭示了 TextGrad 在更广泛生成任务中的局限性，并提供了针对性的稳定化方案，对提示优化技术的实际部署具有参考价值。",
+  "tags": [
+    "Prompt Optimization",
+    "TextGrad",
+    "Open-Ended Generation",
+    "Optimization Stability"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:18:19Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "TextGrad 在小批量开放式文本生成中优化不稳定，提示长度是显著指标。",
+      "增大批量可缓解不稳定，但可能牺牲其他性能或效率。",
+      "STextGrad 通过文本梯度幅值和批量梯度累积提升优化稳定性。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

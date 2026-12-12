@@ -1,0 +1,33 @@
+{
+  "id": "rss-ai-research-20261212-058",
+  "title": "When Gradient Agreement Misleads: Cross-Domain Transfer for Parameter-Efficient Adaptation of Grounding DINO",
+  "source_url": "https://arxiv.org/abs/2612.16824",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究了在Grounding DINO-T模型上进行参数高效微调时，跨域迁移场景下梯度一致性（Gradient Agreement）指标可能产生的误导。作者通过36个冻结梯度探针和60次LoRA运行发现，目标一致性（T-Agree）虽能产生可重复的模块内排序，但在跨模块分配共享适配器预算时表现不佳，仅将2.4%的预算分配给视觉骨干网络。而迁移一致性（Transfer）方法改善了目标平均性能。这项工作揭示了梯度一致性作为预算分配指标的局限性，对多模块参数高效迁移学习具有重要指导意义，值得关注。",
+  "tags": [
+    "LoRA",
+    "参数高效微调",
+    "跨域迁移",
+    "Grounding DINO",
+    "梯度分析"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:16:06Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "梯度一致性指标在模块内排序有效，但跨模块分配共享适配器预算时可能产生误导。",
+      "目标一致性（T-Agree）仅将2.4%的适配器预算分配给视觉骨干网络，导致预算分配失衡。",
+      "迁移一致性（Transfer）方法能改善目标平均性能，优于单纯的目标一致性。",
+      "跨域迁移场景下，参数高效微调的预算分配需要更鲁棒的指标。"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

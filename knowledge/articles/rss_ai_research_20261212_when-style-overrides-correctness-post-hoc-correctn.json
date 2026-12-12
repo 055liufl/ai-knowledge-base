@@ -1,0 +1,32 @@
+{
+  "id": "rss-ai-research-20261212-023",
+  "title": "When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models",
+  "source_url": "https://arxiv.org/abs/2612.16238",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文研究标量奖励模型（Reward Model）中风格与正确性信号冲突的问题：当模型将正确性、风格等多种线索压缩为单一分数时，风格可能压过正确性，导致错误但表达精美的回答排名高于正确答案。作者指出，现有的事后修正方法通常需要识别并抑制与偏差相关的信号，可能破坏有用的偏好信息。论文提出利用可验证的正确性监督来强化正确性，而不必显式消除风格信号，从而在保留偏好信息的同时提升奖励模型对正确性的敏感度。该工作对 RLHF 与奖励模型对齐流程具有实际意义，因为奖励模型的排序偏差会直接影响下游策略优化质量，值得关注奖励建模、对齐与评估的研究者和工程师阅读。",
+  "tags": [
+    "Reward Model",
+    "RLHF",
+    "Alignment",
+    "LLM Evaluation"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:14:58Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "标量奖励模型将正确性与风格压缩为单一分数，二者冲突时风格可能压过正确性，造成错误但精美的回答排名更高",
+      "现有事后修正方法依赖识别并抑制偏差信号，可能损害有用的偏好信息",
+      "论文提出用可验证的正确性监督直接强化正确性信号，而非显式消除风格偏差",
+      "奖励模型的排序偏差会传导至下游策略优化，影响对齐质量"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}

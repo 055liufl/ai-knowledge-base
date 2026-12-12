@@ -1,0 +1,31 @@
+{
+  "id": "rss-ai-research-20261212-118",
+  "title": "LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine",
+  "source_url": "https://arxiv.org/abs/2612.15928",
+  "source_platform": "rss_ai_research",
+  "summary": "LoopBit 提出了一种将稠密预训练语言模型转换为低比特循环模型的方法，无需从头训练循环结构。针对低于 2 比特每权重的蒸馏模型在长链推理任务上性能骤降的问题（如 1.30GB 的三值 Qwen3.5-4B 保留 86% 的 bf16 核心分数但仅 29% 的 AIME 分数），LoopBit 通过蒸馏将稠密检查点转换为低比特循环模型，利用循环层在不增加比特数的情况下增加计算量，并让循环学习精炼表示。该方法有望在极低比特量化下恢复长链推理能力，对边缘部署和高效推理具有重要意义。",
+  "tags": [
+    "低比特量化",
+    "循环模型",
+    "知识蒸馏",
+    "LLM推理"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:18:05Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "低于2比特的蒸馏模型在长链推理任务上性能严重下降，而循环层可增加计算量而不增加比特数。",
+      "LoopBit通过蒸馏将稠密检查点转换为低比特循环模型，无需从头预训练循环结构。",
+      "该方法旨在让循环学习精炼表示，从而在极低比特下恢复推理能力。"
+    ],
+    "tech_category": "model",
+    "audience": "researcher"
+  },
+  "version": 1
+}

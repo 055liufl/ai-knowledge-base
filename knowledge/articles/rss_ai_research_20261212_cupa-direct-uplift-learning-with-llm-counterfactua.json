@@ -1,0 +1,33 @@
+{
+  "id": "rss-ai-research-20261212-018",
+  "title": "CUPA: Direct Uplift Learning with LLM Counterfactual Profiles for Advertiser Rebate Allocation",
+  "source_url": "https://arxiv.org/abs/2612.16098",
+  "source_platform": "rss_ai_research",
+  "summary": "该论文提出 CUPA（Counterfactual Uplift Prediction for Advertisers），面向广告平台中较少被研究的广告主侧激励场景：平台通过返点（rebate）激励广告主采纳预算增加建议。传统 uplift modeling 主要服务于面向消费者的优惠券、折扣、返现等促销，而广告主侧激励存在样本稀疏、干预成本高、反事实不可观测等挑战。CUPA 的核心思路是利用大语言模型生成广告主的反事实画像（counterfactual profiles），在缺乏真实反事实标签的情况下直接进行 uplift 学习，从而识别哪些广告主在获得返点后最可能提高预算。该工作将 LLM 的语义理解与因果推断中的 uplift 建模结合，为平台激励预算的精准分配提供了新范式，对广告变现、增长营销和因果机器学习交叉领域具有参考价值，尤其适合关注预算分配 ROI 的广告平台工程与研究团队。",
+  "tags": [
+    "Uplift Modeling",
+    "LLM",
+    "Causal Inference",
+    "AdTech",
+    "Counterfactual Learning"
+  ],
+  "author": null,
+  "published_at": "2026-12-12T01:12:57Z",
+  "collected_at": "2026-12-12T01:14:49Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "将 LLM 生成的反事实画像引入 uplift 建模，缓解广告主侧激励场景中反事实标签缺失的问题",
+      "把研究视角从消费者侧促销转向广告主侧返点激励，填补了平台激励分配研究的空白",
+      "直接 uplift 学习有助于在有限激励预算下精准定位预算敏感型广告主，提升返点 ROI",
+      "LLM 语义画像与因果效应估计的结合，为小样本、高成本干预场景提供了可迁移的方法论"
+    ],
+    "tech_category": "research",
+    "audience": "researcher"
+  },
+  "version": 1
+}
