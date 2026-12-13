@@ -1,0 +1,31 @@
+{
+  "id": "rss-company-blog-20261213-135",
+  "title": "Smol2Operator: Post-Training GUI Agents for Computer Use",
+  "source_url": "https://huggingface.co/blog/smol2operator",
+  "source_platform": "rss_company_blog",
+  "summary": "Smol2Operator 是 Hugging Face 发布的一篇技术博客，介绍如何通过后训练（post-training）将小型语言模型（SmolLM2）转化为能够操作图形用户界面（GUI）的智能体，用于计算机使用任务。该方法基于 SmolVLM2 视觉语言模型，结合监督微调（SFT）和直接偏好优化（DPO），在合成 GUI 交互数据上进行训练，使模型学会点击、输入、滚动等基本操作。博客详细展示了数据生成流程、训练配置和评估结果，在多个 GUI 基准测试（如 ScreenSpot）上取得了有竞争力的表现，且模型尺寸仅 2.2B 参数，可在消费级硬件上运行。这项工作降低了构建 GUI 智能体的门槛，为开发者提供了可复现的轻量级方案，并推动了计算机使用智能体的民主化进程。",
+  "tags": [
+    "GUI Agent",
+    "Post-Training",
+    "VLM",
+    "SmolLM2"
+  ],
+  "author": null,
+  "published_at": "2026-12-13T23:31:08Z",
+  "collected_at": "2026-12-13T23:35:53Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "小型视觉语言模型（2.2B）通过后训练即可获得实用的 GUI 操作能力，无需依赖超大模型。",
+      "合成数据生成与两阶段训练（SFT + DPO）是提升 GUI 智能体性能的有效策略。",
+      "该方案完全开源且可在消费级硬件上运行，显著降低了 GUI 智能体的开发门槛。"
+    ],
+    "tech_category": "research",
+    "audience": "developer"
+  },
+  "version": 1
+}

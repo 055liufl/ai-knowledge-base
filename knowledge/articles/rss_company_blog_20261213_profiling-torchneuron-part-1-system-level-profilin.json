@@ -1,0 +1,31 @@
+{
+  "id": "rss-company-blog-20261213-023",
+  "title": "Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium.",
+  "source_url": "https://huggingface.co/blog/amazon/profiling-torchneuron-part-1",
+  "source_platform": "rss_company_blog",
+  "summary": "本文是 Hugging Face 博客上关于 TorchNeuron 性能分析系列的第一部分，重点介绍在 AWS Trainium 芯片上进行系统级性能分析的方法。TorchNeuron 是 PyTorch 与 AWS Neuron SDK 的集成，用于在 Trainium 和 Inferentia 上高效运行深度学习模型。文章详细讲解了如何使用 Neuron 工具链（如 neuron-profile、neuron-monitor）收集系统级指标（CPU、内存、加速器利用率、通信等），并分析模型在 Trainium 上的执行瓶颈。这对于希望在 AWS 定制芯片上优化大模型训练和推理的开发者具有重要参考价值，因为系统级 profiling 是定位性能问题、提升吞吐和降低延迟的关键步骤。本文提供了实用的操作指南和最佳实践，有助于开发者充分利用 Trainium 的硬件潜力。",
+  "tags": [
+    "AWS Trainium",
+    "PyTorch",
+    "性能分析",
+    "深度学习"
+  ],
+  "author": null,
+  "published_at": "2026-12-13T23:31:08Z",
+  "collected_at": "2026-12-13T23:32:46Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "系统级 profiling 是优化 Trainium 上模型性能的基础，需结合 Neuron 工具链全面监控硬件指标。",
+      "TorchNeuron 将 PyTorch 模型编译到 Trainium，理解其执行流程有助于定位瓶颈。",
+      "文章提供了实用的 profiling 步骤和工具使用示例，可直接应用于实际调优场景。"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}

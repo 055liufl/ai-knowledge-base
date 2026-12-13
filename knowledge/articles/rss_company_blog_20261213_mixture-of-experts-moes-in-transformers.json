@@ -1,0 +1,32 @@
+{
+  "id": "rss-company-blog-20261213-094",
+  "title": "Mixture of Experts (MoEs) in Transformers",
+  "source_url": "https://huggingface.co/blog/moe-transformers",
+  "source_platform": "rss_company_blog",
+  "summary": "本文是 Hugging Face 博客上关于 Transformer 中混合专家（MoE）技术的介绍性文章。MoE 通过将前馈网络替换为多个专家网络，并引入路由机制，使模型在推理时仅激活部分参数，从而在保持计算成本可控的同时大幅提升模型容量。文章可能涵盖 MoE 的基本原理、路由策略（如 Top-k 路由）、负载均衡问题、训练挑战以及实际应用案例（如 Switch Transformer、GShard 等）。MoE 已成为扩展大模型规模的关键技术之一，被广泛应用于 GPT-4、Mixtral 等先进模型中，对于理解现代大模型架构和高效训练具有重要意义。本文适合开发者、研究者和产品经理快速了解 MoE 的核心概念与优势。",
+  "tags": [
+    "MoE",
+    "Transformer",
+    "LLM",
+    "模型架构"
+  ],
+  "author": null,
+  "published_at": "2026-12-13T23:31:08Z",
+  "collected_at": "2026-12-13T23:34:45Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "MoE 通过稀疏激活专家网络，在增加模型参数量的同时保持计算效率，实现模型容量与推理成本的解耦。",
+      "路由机制是 MoE 的核心，Top-k 路由和负载均衡损失是训练稳定性的关键。",
+      "MoE 已成功应用于 Switch Transformer、GShard 等模型，并成为 GPT-4 等商业模型的重要架构组件。",
+      "训练 MoE 面临专家负载不均衡、通信开销大等挑战，需要精心设计路由算法和并行策略。"
+    ],
+    "tech_category": "research",
+    "audience": "developer"
+  },
+  "version": 1
+}

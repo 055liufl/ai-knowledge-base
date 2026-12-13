@@ -1,0 +1,32 @@
+{
+  "id": "rss-company-blog-20261213-072",
+  "title": "vLLM V0 to V1: Correctness Before Corrections in RL",
+  "source_url": "https://huggingface.co/blog/ServiceNow-AI/correctness-before-corrections",
+  "source_platform": "rss_company_blog",
+  "summary": "本文是 ServiceNow AI 团队在 Hugging Face 博客上发布的技术文章，讨论 vLLM 从 V0 到 V1 版本演进过程中，在强化学习（RL）场景下对正确性（correctness）的优先考量。vLLM 作为高吞吐 LLM 推理引擎，被广泛用于 RLHF/RLVR 等训练流程中的 rollout 生成环节。文章指出，在将 vLLM 升级到 V1 架构时，团队发现若直接套用修正性补丁（corrections）而忽视底层正确性保证，会引入难以察觉的偏差，影响 RL 训练信号质量。因此作者主张“先正确、后修正”，即在 V1 中先确保推理结果与参考实现语义一致，再叠加性能优化与功能修正。该文对使用 vLLM 做 RL 训练基础设施的工程师具有直接参考价值，也揭示了推理引擎版本迁移中正确性验证的重要性。",
+  "tags": [
+    "vLLM",
+    "RL",
+    "推理引擎",
+    "LLM"
+  ],
+  "author": null,
+  "published_at": "2026-12-13T23:31:08Z",
+  "collected_at": "2026-12-13T23:34:08Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "在 RL 训练中，推理引擎的语义正确性比性能优化更优先，错误会污染训练信号",
+      "vLLM V0 到 V1 的迁移需要先建立正确性基线，再叠加修正与优化",
+      "rollout 生成环节的细微偏差在 RL 中会被放大，需专门验证",
+      "该经验对使用推理引擎做 RLHF/RLVR 的团队具有通用借鉴意义"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}

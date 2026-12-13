@@ -1,0 +1,32 @@
+{
+  "id": "rss-company-blog-20261213-132",
+  "title": "Accelerating Qwen3-8B Agent on Intel® Core™ Ultra with Depth-Pruned Draft Models",
+  "source_url": "https://huggingface.co/blog/intel-qwen3-agent",
+  "source_platform": "rss_company_blog",
+  "summary": "本文介绍了在 Intel Core Ultra 平台上加速 Qwen3-8B Agent 推理的优化方案，核心思路是采用深度剪枝（depth-pruned）的草稿模型（draft model）来构建推测解码（speculative decoding）流程。Qwen3-8B 作为具备工具调用能力的 Agent 模型，在端侧设备上运行时面临延迟瓶颈，而推测解码通过小模型快速生成候选 token、大模型并行验证的方式可显著提升吞吐。该方案的关键创新在于对草稿模型进行深度剪枝，在保留较高接受率的前提下大幅降低草稿模型的计算开销，从而在 Intel Core Ultra 的 CPU/GPU/NPU 异构算力上实现更优的端到端加速比。文章来自 Hugging Face 博客，由 Intel 团队发布，属于端侧 AI 推理优化的工程实践，对希望在本地设备部署 Agent 应用的开发者具有直接参考价值，也体现了端侧 Agent 推理加速这一当前热门方向的最新进展。",
+  "tags": [
+    "Speculative Decoding",
+    "Model Pruning",
+    "Edge AI",
+    "Inference Optimization",
+    "Agent"
+  ],
+  "author": null,
+  "published_at": "2026-12-13T23:31:08Z",
+  "collected_at": "2026-12-13T23:35:47Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "深度剪枝的草稿模型可在保持推测解码接受率的同时显著降低草稿阶段计算开销，是端侧加速的有效手段",
+      "Qwen3-8B 作为 Agent 模型在 Intel Core Ultra 上部署时，推测解码能有效缓解工具调用场景的推理延迟",
+      "该方案展示了在消费级异构硬件（CPU/GPU/NPU）上运行 8B 级 Agent 模型的可行性，推动端侧 Agent 落地"
+    ],
+    "tech_category": "infra",
+    "audience": "developer"
+  },
+  "version": 1
+}

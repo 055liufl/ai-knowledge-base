@@ -1,0 +1,32 @@
+{
+  "id": "rss-company-blog-20261213-022",
+  "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
+  "source_url": "https://huggingface.co/blog/microsoft/thinkingbox-training",
+  "source_platform": "rss_company_blog",
+  "summary": "该博客介绍了微软在 Hugging Face 上发布的 ThinkingBox 项目，核心思路是将数据库评分（database grading）转化为强化学习（RL）奖励信号，用于对智能体（Agent）进行后训练（post-training）。传统上，数据库任务的评估依赖人工或规则化打分，难以直接用于 RL 优化；ThinkingBox 通过构建可自动化的评分机制，把 Agent 在数据库操作任务中的表现（如 SQL 生成、查询执行、结果正确性）转换为可微或可优化的奖励，从而支持基于 RL 的迭代训练。这一方法值得关注的原因在于：它打通了「任务评估」与「模型训练」之间的闭环，使 Agent 能够在真实数据库环境中通过试错学习，而非仅依赖静态监督数据；同时，该工作开源在 Hugging Face 上，便于开发者复现和扩展，对构建数据密集型 Agent 应用（如数据分析、自动化运维、Text-to-SQL）具有实用价值。整体而言，这是将 RL 后训练范式从通用对话扩展到结构化数据操作场景的一次工程化尝试。",
+  "tags": [
+    "Agent",
+    "RL",
+    "Text-to-SQL",
+    "Post-Training"
+  ],
+  "author": null,
+  "published_at": "2026-12-13T23:31:08Z",
+  "collected_at": "2026-12-13T23:32:44Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "将数据库评分自动转化为 RL 奖励，打通了 Agent 评估与训练的闭环",
+      "使 Agent 能在真实数据库环境中通过试错学习，减少对静态监督数据的依赖",
+      "对 Text-to-SQL、数据分析等数据密集型 Agent 应用具有直接实用价值",
+      "开源在 Hugging Face 上，便于复现与二次开发"
+    ],
+    "tech_category": "research",
+    "audience": "developer"
+  },
+  "version": 1
+}

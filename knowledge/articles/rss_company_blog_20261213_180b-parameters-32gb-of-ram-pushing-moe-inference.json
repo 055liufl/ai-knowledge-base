@@ -1,0 +1,31 @@
+{
+  "id": "rss-company-blog-20261213-013",
+  "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+  "source_url": "https://huggingface.co/blog/moe-expert-streaming",
+  "source_platform": "rss_company_blog",
+  "summary": "本文介绍了如何利用Hugging Face Transformers库在仅32GB内存的机器上运行180B参数的混合专家（MoE）模型。通过专家流式加载（Expert Streaming）技术，将模型参数分块加载到内存中，按需加载专家模块，从而大幅降低内存占用。该方法基于PyTorch和Accelerate库，实现了在有限硬件资源下进行大模型推理，为资源受限场景提供了实用方案。文章详细说明了实现原理、性能优化和实际测试结果，展示了在消费级硬件上运行超大规模模型的可行性，对推动大模型民主化具有重要意义。",
+  "tags": [
+    "MoE",
+    "Transformers",
+    "推理优化",
+    "内存管理"
+  ],
+  "author": null,
+  "published_at": "2026-12-13T23:31:08Z",
+  "collected_at": "2026-12-13T23:32:29Z",
+  "status": "draft",
+  "priority": "medium",
+  "language": "en",
+  "retry_count": 0,
+  "metrics": {},
+  "ai_analysis": {
+    "key_insights": [
+      "专家流式加载技术通过动态加载MoE模型中的专家模块，显著降低内存需求，使180B模型在32GB RAM上运行成为可能。",
+      "该方法基于Hugging Face Transformers和Accelerate实现，易于集成到现有工作流，但可能增加推理延迟。",
+      "为资源受限环境提供了大模型推理的实用方案，推动了大规模模型的民主化应用。"
+    ],
+    "tech_category": "tool",
+    "audience": "developer"
+  },
+  "version": 1
+}
